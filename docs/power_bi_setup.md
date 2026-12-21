@@ -1,0 +1,2 @@
+# Power BI setup
+Native `.pbix` creation requires Power BI Desktop, which is unavailable in this environment. In Desktop, import `data/processed/order_lines.csv` and `data/raw/orders.csv`, paste `powerbi/queries.m` into Power Query, create Date and dimension tables, then paste `powerbi/measures.dax`. Relate FactOrders (1) to FactSales (*) by order ID. Importing the generated CSVs is required before use.

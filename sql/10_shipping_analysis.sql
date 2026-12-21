@@ -1,0 +1,1 @@
+SELECT ShipperID,COUNT(*) shipped_orders,AVG(CASE WHEN ShipmentStatus='Late' THEN 1.0 ELSE 0 END) late_shipment_rate,AVG(ShippingDays) avg_shipping_days FROM FactOrders WHERE ShippedDate IS NOT NULL GROUP BY 1;

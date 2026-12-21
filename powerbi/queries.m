@@ -1,0 +1,1 @@
+let Source = Csv.Document(File.Contents("data/processed/order_lines.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]), Promoted=Table.PromoteHeaders(Source,[PromoteAllScalars=true]), Typed=Table.TransformColumnTypes(Promoted,{{"order_id",Int64.Type},{"quantity",Int64.Type},{"unit_price",type number},{"discount",type number},{"revenue",Currency.Type}}) in Typed

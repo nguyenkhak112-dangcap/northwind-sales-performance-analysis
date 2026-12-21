@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env*
+*.db
+data/raw/*.csv
+data/processed/order_lines.csv
+__pycache__/
+work/
