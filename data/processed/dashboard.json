@@ -212634,6 +212634,728 @@
       true
     ]
   },
+  "monthly": [
+    {
+      "month": "2012-01",
+      "revenue": 1969240.69,
+      "lines": 2730
+    },
+    {
+      "month": "2012-02",
+      "revenue": 1911111.3,
+      "lines": 2535
+    },
+    {
+      "month": "2012-03",
+      "revenue": 2742207.25,
+      "lines": 3666
+    },
+    {
+      "month": "2012-04",
+      "revenue": 2945191.44,
+      "lines": 3978
+    },
+    {
+      "month": "2012-05",
+      "revenue": 2890681.22,
+      "lines": 3900
+    },
+    {
+      "month": "2012-06",
+      "revenue": 3112388.23,
+      "lines": 4134
+    },
+    {
+      "month": "2012-07",
+      "revenue": 3607519.55,
+      "lines": 4875
+    },
+    {
+      "month": "2012-08",
+      "revenue": 3487261.73,
+      "lines": 4836
+    },
+    {
+      "month": "2012-09",
+      "revenue": 3577307.81,
+      "lines": 4914
+    },
+    {
+      "month": "2012-10",
+      "revenue": 3920937.72,
+      "lines": 5421
+    },
+    {
+      "month": "2012-11",
+      "revenue": 4502657.92,
+      "lines": 6045
+    },
+    {
+      "month": "2012-12",
+      "revenue": 3709594.24,
+      "lines": 4992
+    },
+    {
+      "month": "2013-01",
+      "revenue": 1881924.32,
+      "lines": 2622
+    },
+    {
+      "month": "2013-02",
+      "revenue": 2866973.73,
+      "lines": 3876
+    },
+    {
+      "month": "2013-03",
+      "revenue": 2553766.87,
+      "lines": 3420
+    },
+    {
+      "month": "2013-04",
+      "revenue": 2554672.14,
+      "lines": 3420
+    },
+    {
+      "month": "2013-05",
+      "revenue": 2745396.36,
+      "lines": 3838
+    },
+    {
+      "month": "2013-06",
+      "revenue": 3244745.99,
+      "lines": 4446
+    },
+    {
+      "month": "2013-07",
+      "revenue": 3335427.51,
+      "lines": 4560
+    },
+    {
+      "month": "2013-08",
+      "revenue": 3390436.83,
+      "lines": 4598
+    },
+    {
+      "month": "2013-09",
+      "revenue": 3364442.4,
+      "lines": 4560
+    },
+    {
+      "month": "2013-10",
+      "revenue": 3509908.24,
+      "lines": 4750
+    },
+    {
+      "month": "2013-11",
+      "revenue": 3808733.88,
+      "lines": 5168
+    },
+    {
+      "month": "2013-12",
+      "revenue": 4027991.32,
+      "lines": 5434
+    },
+    {
+      "month": "2014-01",
+      "revenue": 2135229.54,
+      "lines": 2847
+    },
+    {
+      "month": "2014-02",
+      "revenue": 2097823.58,
+      "lines": 2886
+    },
+    {
+      "month": "2014-03",
+      "revenue": 2858197.35,
+      "lines": 3822
+    },
+    {
+      "month": "2014-04",
+      "revenue": 3021450.98,
+      "lines": 4095
+    },
+    {
+      "month": "2014-05",
+      "revenue": 2854451.54,
+      "lines": 4017
+    },
+    {
+      "month": "2014-06",
+      "revenue": 3333068.87,
+      "lines": 4524
+    },
+    {
+      "month": "2014-07",
+      "revenue": 2806064.66,
+      "lines": 3822
+    },
+    {
+      "month": "2014-08",
+      "revenue": 3631340.8,
+      "lines": 4914
+    },
+    {
+      "month": "2014-09",
+      "revenue": 3248339.47,
+      "lines": 4407
+    },
+    {
+      "month": "2014-10",
+      "revenue": 3628647.9,
+      "lines": 4914
+    },
+    {
+      "month": "2014-11",
+      "revenue": 4927038.89,
+      "lines": 6513
+    },
+    {
+      "month": "2014-12",
+      "revenue": 3863228.25,
+      "lines": 5265
+    },
+    {
+      "month": "2015-01",
+      "revenue": 2148907.56,
+      "lines": 2888
+    },
+    {
+      "month": "2015-02",
+      "revenue": 2887009.29,
+      "lines": 3876
+    },
+    {
+      "month": "2015-03",
+      "revenue": 1981492.02,
+      "lines": 2698
+    },
+    {
+      "month": "2015-04",
+      "revenue": 2483409.59,
+      "lines": 3344
+    },
+    {
+      "month": "2015-05",
+      "revenue": 2242443.66,
+      "lines": 3078
+    },
+    {
+      "month": "2015-06",
+      "revenue": 3250568.42,
+      "lines": 4408
+    },
+    {
+      "month": "2015-07",
+      "revenue": 3504923.07,
+      "lines": 4712
+    },
+    {
+      "month": "2015-08",
+      "revenue": 3195597.83,
+      "lines": 4370
+    },
+    {
+      "month": "2015-09",
+      "revenue": 3651066.27,
+      "lines": 5016
+    },
+    {
+      "month": "2015-10",
+      "revenue": 4148820.11,
+      "lines": 5548
+    },
+    {
+      "month": "2015-11",
+      "revenue": 4341969.01,
+      "lines": 5852
+    },
+    {
+      "month": "2015-12",
+      "revenue": 3633940.72,
+      "lines": 4902
+    },
+    {
+      "month": "2016-01",
+      "revenue": 2259036.51,
+      "lines": 3042
+    },
+    {
+      "month": "2016-02",
+      "revenue": 2148380.54,
+      "lines": 2964
+    },
+    {
+      "month": "2016-03",
+      "revenue": 2525887.26,
+      "lines": 3432
+    },
+    {
+      "month": "2016-04",
+      "revenue": 2781104.47,
+      "lines": 3783
+    },
+    {
+      "month": "2016-05",
+      "revenue": 2627624.21,
+      "lines": 3549
+    },
+    {
+      "month": "2016-06",
+      "revenue": 2991513.09,
+      "lines": 4056
+    },
+    {
+      "month": "2016-07",
+      "revenue": 3084754.93,
+      "lines": 4212
+    },
+    {
+      "month": "2016-08",
+      "revenue": 3975950.38,
+      "lines": 5382
+    },
+    {
+      "month": "2016-09",
+      "revenue": 3388926.0,
+      "lines": 4719
+    },
+    {
+      "month": "2016-10",
+      "revenue": 4007886.4,
+      "lines": 5460
+    },
+    {
+      "month": "2016-11",
+      "revenue": 4810158.04,
+      "lines": 6513
+    },
+    {
+      "month": "2016-12",
+      "revenue": 3577286.49,
+      "lines": 4875
+    },
+    {
+      "month": "2017-01",
+      "revenue": 2257762.2,
+      "lines": 3078
+    },
+    {
+      "month": "2017-02",
+      "revenue": 2409191.66,
+      "lines": 3344
+    },
+    {
+      "month": "2017-03",
+      "revenue": 2598770.22,
+      "lines": 3572
+    },
+    {
+      "month": "2017-04",
+      "revenue": 2599997.76,
+      "lines": 3572
+    },
+    {
+      "month": "2017-05",
+      "revenue": 3130289.53,
+      "lines": 4256
+    },
+    {
+      "month": "2017-06",
+      "revenue": 2948466.34,
+      "lines": 4104
+    },
+    {
+      "month": "2017-07",
+      "revenue": 2782624.81,
+      "lines": 3762
+    },
+    {
+      "month": "2017-08",
+      "revenue": 3248514.54,
+      "lines": 4484
+    },
+    {
+      "month": "2017-09",
+      "revenue": 3176447.8,
+      "lines": 4256
+    },
+    {
+      "month": "2017-10",
+      "revenue": 3653311.9,
+      "lines": 4978
+    },
+    {
+      "month": "2017-11",
+      "revenue": 4100088.64,
+      "lines": 5548
+    },
+    {
+      "month": "2017-12",
+      "revenue": 4197286.6,
+      "lines": 5700
+    },
+    {
+      "month": "2018-01",
+      "revenue": 2457039.48,
+      "lines": 3354
+    },
+    {
+      "month": "2018-02",
+      "revenue": 2592987.31,
+      "lines": 3549
+    },
+    {
+      "month": "2018-03",
+      "revenue": 2510079.64,
+      "lines": 3393
+    },
+    {
+      "month": "2018-04",
+      "revenue": 2812674.84,
+      "lines": 3783
+    },
+    {
+      "month": "2018-05",
+      "revenue": 3103427.75,
+      "lines": 4212
+    },
+    {
+      "month": "2018-06",
+      "revenue": 3220089.13,
+      "lines": 4329
+    },
+    {
+      "month": "2018-07",
+      "revenue": 3379504.74,
+      "lines": 4602
+    },
+    {
+      "month": "2018-08",
+      "revenue": 3234133.76,
+      "lines": 4329
+    },
+    {
+      "month": "2018-09",
+      "revenue": 2907949.42,
+      "lines": 3861
+    },
+    {
+      "month": "2018-10",
+      "revenue": 3899054.38,
+      "lines": 5343
+    },
+    {
+      "month": "2018-11",
+      "revenue": 4700928.66,
+      "lines": 6474
+    },
+    {
+      "month": "2018-12",
+      "revenue": 3518075.38,
+      "lines": 4758
+    },
+    {
+      "month": "2019-01",
+      "revenue": 2089289.72,
+      "lines": 2812
+    },
+    {
+      "month": "2019-02",
+      "revenue": 1941436.87,
+      "lines": 2698
+    },
+    {
+      "month": "2019-03",
+      "revenue": 3070586.18,
+      "lines": 4180
+    },
+    {
+      "month": "2019-04",
+      "revenue": 3284864.34,
+      "lines": 4408
+    },
+    {
+      "month": "2019-05",
+      "revenue": 3065329.21,
+      "lines": 4180
+    },
+    {
+      "month": "2019-06",
+      "revenue": 2885057.56,
+      "lines": 3914
+    },
+    {
+      "month": "2019-07",
+      "revenue": 2736627.75,
+      "lines": 3800
+    },
+    {
+      "month": "2019-08",
+      "revenue": 3172300.84,
+      "lines": 4294
+    },
+    {
+      "month": "2019-09",
+      "revenue": 2881601.02,
+      "lines": 3990
+    },
+    {
+      "month": "2019-10",
+      "revenue": 4066919.49,
+      "lines": 5472
+    },
+    {
+      "month": "2019-11",
+      "revenue": 4357999.92,
+      "lines": 5966
+    },
+    {
+      "month": "2019-12",
+      "revenue": 3597512.15,
+      "lines": 4940
+    },
+    {
+      "month": "2020-01",
+      "revenue": 2333291.76,
+      "lines": 3159
+    },
+    {
+      "month": "2020-02",
+      "revenue": 2128791.49,
+      "lines": 2925
+    },
+    {
+      "month": "2020-03",
+      "revenue": 1879680.01,
+      "lines": 2613
+    },
+    {
+      "month": "2020-04",
+      "revenue": 3421461.29,
+      "lines": 4602
+    },
+    {
+      "month": "2020-05",
+      "revenue": 3295443.95,
+      "lines": 4524
+    },
+    {
+      "month": "2020-06",
+      "revenue": 3383038.7,
+      "lines": 4563
+    },
+    {
+      "month": "2020-07",
+      "revenue": 3202127.89,
+      "lines": 4407
+    },
+    {
+      "month": "2020-08",
+      "revenue": 3041681.91,
+      "lines": 4134
+    },
+    {
+      "month": "2020-09",
+      "revenue": 3970492.0,
+      "lines": 5343
+    },
+    {
+      "month": "2020-10",
+      "revenue": 3985118.35,
+      "lines": 5460
+    },
+    {
+      "month": "2020-11",
+      "revenue": 4453526.83,
+      "lines": 6162
+    },
+    {
+      "month": "2020-12",
+      "revenue": 3036478.49,
+      "lines": 4095
+    },
+    {
+      "month": "2021-01",
+      "revenue": 2024259.53,
+      "lines": 2736
+    },
+    {
+      "month": "2021-02",
+      "revenue": 1935907.17,
+      "lines": 2622
+    },
+    {
+      "month": "2021-03",
+      "revenue": 2448410.47,
+      "lines": 3268
+    },
+    {
+      "month": "2021-04",
+      "revenue": 3295971.28,
+      "lines": 4484
+    },
+    {
+      "month": "2021-05",
+      "revenue": 3201518.98,
+      "lines": 4370
+    },
+    {
+      "month": "2021-06",
+      "revenue": 3532765.34,
+      "lines": 4788
+    },
+    {
+      "month": "2021-07",
+      "revenue": 3586313.78,
+      "lines": 4788
+    },
+    {
+      "month": "2021-08",
+      "revenue": 2704155.11,
+      "lines": 3724
+    },
+    {
+      "month": "2021-09",
+      "revenue": 3167461.64,
+      "lines": 4256
+    },
+    {
+      "month": "2021-10",
+      "revenue": 3919897.92,
+      "lines": 5358
+    },
+    {
+      "month": "2021-11",
+      "revenue": 4241621.6,
+      "lines": 5852
+    },
+    {
+      "month": "2021-12",
+      "revenue": 3235371.18,
+      "lines": 4408
+    },
+    {
+      "month": "2022-01",
+      "revenue": 2203238.61,
+      "lines": 3003
+    },
+    {
+      "month": "2022-02",
+      "revenue": 2331854.64,
+      "lines": 3198
+    },
+    {
+      "month": "2022-03",
+      "revenue": 2355510.14,
+      "lines": 3198
+    },
+    {
+      "month": "2022-04",
+      "revenue": 3111562.38,
+      "lines": 4173
+    },
+    {
+      "month": "2022-05",
+      "revenue": 3196668.72,
+      "lines": 4407
+    },
+    {
+      "month": "2022-06",
+      "revenue": 3405456.73,
+      "lines": 4680
+    },
+    {
+      "month": "2022-07",
+      "revenue": 3673971.81,
+      "lines": 4992
+    },
+    {
+      "month": "2022-08",
+      "revenue": 3617910.71,
+      "lines": 4953
+    },
+    {
+      "month": "2022-09",
+      "revenue": 2927402.06,
+      "lines": 4056
+    },
+    {
+      "month": "2022-10",
+      "revenue": 4217186.1,
+      "lines": 5772
+    },
+    {
+      "month": "2022-11",
+      "revenue": 3868031.26,
+      "lines": 5343
+    },
+    {
+      "month": "2022-12",
+      "revenue": 3087095.8,
+      "lines": 4212
+    },
+    {
+      "month": "2023-01",
+      "revenue": 2235851.93,
+      "lines": 3078
+    },
+    {
+      "month": "2023-02",
+      "revenue": 2126143.78,
+      "lines": 2964
+    },
+    {
+      "month": "2023-03",
+      "revenue": 2181057.81,
+      "lines": 2964
+    },
+    {
+      "month": "2023-04",
+      "revenue": 2728319.14,
+      "lines": 3686
+    },
+    {
+      "month": "2023-05",
+      "revenue": 3160869.54,
+      "lines": 4370
+    },
+    {
+      "month": "2023-06",
+      "revenue": 2999060.16,
+      "lines": 4066
+    },
+    {
+      "month": "2023-07",
+      "revenue": 3722324.18,
+      "lines": 5054
+    },
+    {
+      "month": "2023-08",
+      "revenue": 3375831.13,
+      "lines": 4598
+    },
+    {
+      "month": "2023-09",
+      "revenue": 3223367.73,
+      "lines": 4370
+    },
+    {
+      "month": "2023-10",
+      "revenue": 3961922.05,
+      "lines": 5358
+    },
+    {
+      "month": "2023-11",
+      "revenue": 4162486.41,
+      "lines": 5700
+    },
+    {
+      "month": "2023-12",
+      "revenue": 3299309.79,
+      "lines": 4446
+    }
+  ],
   "products": [
     {
       "product": "Beverages Product 5",
@@ -213156,6 +213878,586 @@
       "category": "Confections",
       "revenue": 788709.48,
       "quantity": 105888
+    }
+  ],
+  "customers": [
+    {
+      "customer": "Customer 091",
+      "country": "Italy",
+      "revenue": 5659768.42,
+      "orders": 200
+    },
+    {
+      "customer": "Customer 011",
+      "country": "Norway",
+      "revenue": 5517326.6,
+      "orders": 194
+    },
+    {
+      "customer": "Customer 075",
+      "country": "Finland",
+      "revenue": 5508526.27,
+      "orders": 196
+    },
+    {
+      "customer": "Customer 005",
+      "country": "Canada",
+      "revenue": 5503705.83,
+      "orders": 192
+    },
+    {
+      "customer": "Customer 033",
+      "country": "Finland",
+      "revenue": 5400517.72,
+      "orders": 190
+    },
+    {
+      "customer": "Customer 074",
+      "country": "Norway",
+      "revenue": 5392519.41,
+      "orders": 190
+    },
+    {
+      "customer": "Customer 034",
+      "country": "Austria",
+      "revenue": 5380056.86,
+      "orders": 189
+    },
+    {
+      "customer": "Customer 010",
+      "country": "Denmark",
+      "revenue": 5376185.12,
+      "orders": 190
+    },
+    {
+      "customer": "Customer 056",
+      "country": "Belgium",
+      "revenue": 5358801.66,
+      "orders": 189
+    },
+    {
+      "customer": "Customer 051",
+      "country": "Sweden",
+      "revenue": 5356334.2,
+      "orders": 191
+    },
+    {
+      "customer": "Customer 049",
+      "country": "Italy",
+      "revenue": 5355742.15,
+      "orders": 190
+    },
+    {
+      "customer": "Customer 021",
+      "country": "USA",
+      "revenue": 5311538.62,
+      "orders": 186
+    },
+    {
+      "customer": "Customer 015",
+      "country": "Switzerland",
+      "revenue": 5279168.65,
+      "orders": 187
+    },
+    {
+      "customer": "Customer 009",
+      "country": "Sweden",
+      "revenue": 5277502.91,
+      "orders": 185
+    },
+    {
+      "customer": "Customer 035",
+      "country": "Belgium",
+      "revenue": 5256432.67,
+      "orders": 186
+    },
+    {
+      "customer": "Customer 040",
+      "country": "Argentina",
+      "revenue": 5203948.32,
+      "orders": 183
+    },
+    {
+      "customer": "Customer 026",
+      "country": "Canada",
+      "revenue": 5198981.97,
+      "orders": 183
+    },
+    {
+      "customer": "Customer 060",
+      "country": "Poland",
+      "revenue": 5192730.44,
+      "orders": 183
+    },
+    {
+      "customer": "Customer 038",
+      "country": "Portugal",
+      "revenue": 5167919.29,
+      "orders": 183
+    },
+    {
+      "customer": "Customer 043",
+      "country": "Germany",
+      "revenue": 5156723.42,
+      "orders": 180
+    },
+    {
+      "customer": "Customer 008",
+      "country": "Spain",
+      "revenue": 5151657.76,
+      "orders": 184
+    },
+    {
+      "customer": "Customer 086",
+      "country": "France",
+      "revenue": 5134815.73,
+      "orders": 181
+    },
+    {
+      "customer": "Customer 062",
+      "country": "Japan",
+      "revenue": 5126685.19,
+      "orders": 180
+    },
+    {
+      "customer": "Customer 069",
+      "country": "Mexico",
+      "revenue": 5103529.77,
+      "orders": 181
+    },
+    {
+      "customer": "Customer 022",
+      "country": "Germany",
+      "revenue": 5098323.35,
+      "orders": 178
+    },
+    {
+      "customer": "Customer 080",
+      "country": "Portugal",
+      "revenue": 5094908.83,
+      "orders": 182
+    },
+    {
+      "customer": "Customer 058",
+      "country": "Ireland",
+      "revenue": 5091568.02,
+      "orders": 182
+    },
+    {
+      "customer": "Customer 017",
+      "country": "Portugal",
+      "revenue": 5090423.9,
+      "orders": 179
+    },
+    {
+      "customer": "Customer 036",
+      "country": "Switzerland",
+      "revenue": 5054430.28,
+      "orders": 180
+    },
+    {
+      "customer": "Customer 018",
+      "country": "Poland",
+      "revenue": 5044888.87,
+      "orders": 180
+    },
+    {
+      "customer": "Customer 079",
+      "country": "Ireland",
+      "revenue": 5041603.9,
+      "orders": 179
+    },
+    {
+      "customer": "Customer 072",
+      "country": "Sweden",
+      "revenue": 5039581.01,
+      "orders": 180
+    },
+    {
+      "customer": "Customer 037",
+      "country": "Ireland",
+      "revenue": 5010580.48,
+      "orders": 176
+    },
+    {
+      "customer": "Customer 061",
+      "country": "Argentina",
+      "revenue": 4975355.34,
+      "orders": 175
+    },
+    {
+      "customer": "Customer 076",
+      "country": "Austria",
+      "revenue": 4965852.39,
+      "orders": 175
+    },
+    {
+      "customer": "Customer 053",
+      "country": "Norway",
+      "revenue": 4934909.34,
+      "orders": 174
+    },
+    {
+      "customer": "Customer 054",
+      "country": "Finland",
+      "revenue": 4932431.95,
+      "orders": 173
+    },
+    {
+      "customer": "Customer 016",
+      "country": "Ireland",
+      "revenue": 4924238.76,
+      "orders": 173
+    },
+    {
+      "customer": "Customer 087",
+      "country": "UK",
+      "revenue": 4903332.82,
+      "orders": 174
+    },
+    {
+      "customer": "Customer 006",
+      "country": "Mexico",
+      "revenue": 4902430.31,
+      "orders": 171
+    },
+    {
+      "customer": "Customer 007",
+      "country": "Italy",
+      "revenue": 4894556.14,
+      "orders": 171
+    },
+    {
+      "customer": "Customer 081",
+      "country": "Poland",
+      "revenue": 4867984.58,
+      "orders": 173
+    },
+    {
+      "customer": "Customer 046",
+      "country": "Brazil",
+      "revenue": 4865840.52,
+      "orders": 171
+    },
+    {
+      "customer": "Customer 093",
+      "country": "Sweden",
+      "revenue": 4860439.12,
+      "orders": 170
+    },
+    {
+      "customer": "Customer 039",
+      "country": "Poland",
+      "revenue": 4856881.24,
+      "orders": 173
+    },
+    {
+      "customer": "Customer 071",
+      "country": "Spain",
+      "revenue": 4850820.91,
+      "orders": 172
+    },
+    {
+      "customer": "Customer 070",
+      "country": "Italy",
+      "revenue": 4839272.27,
+      "orders": 171
+    },
+    {
+      "customer": "Customer 023",
+      "country": "France",
+      "revenue": 4835725.26,
+      "orders": 173
+    },
+    {
+      "customer": "Customer 048",
+      "country": "Mexico",
+      "revenue": 4835133.79,
+      "orders": 171
+    },
+    {
+      "customer": "Customer 092",
+      "country": "Spain",
+      "revenue": 4830831.05,
+      "orders": 169
+    },
+    {
+      "customer": "Customer 078",
+      "country": "Switzerland",
+      "revenue": 4816575.12,
+      "orders": 170
+    },
+    {
+      "customer": "Customer 084",
+      "country": "USA",
+      "revenue": 4790718.44,
+      "orders": 168
+    },
+    {
+      "customer": "Customer 055",
+      "country": "Austria",
+      "revenue": 4789982.7,
+      "orders": 170
+    },
+    {
+      "customer": "Customer 025",
+      "country": "Brazil",
+      "revenue": 4789865.25,
+      "orders": 169
+    },
+    {
+      "customer": "Customer 064",
+      "country": "Germany",
+      "revenue": 4775539.66,
+      "orders": 172
+    },
+    {
+      "customer": "Customer 004",
+      "country": "Brazil",
+      "revenue": 4765368.71,
+      "orders": 166
+    },
+    {
+      "customer": "Customer 044",
+      "country": "France",
+      "revenue": 4764854.76,
+      "orders": 166
+    },
+    {
+      "customer": "Customer 047",
+      "country": "Canada",
+      "revenue": 4759806.8,
+      "orders": 168
+    },
+    {
+      "customer": "Customer 001",
+      "country": "Germany",
+      "revenue": 4758940.39,
+      "orders": 165
+    },
+    {
+      "customer": "Customer 024",
+      "country": "UK",
+      "revenue": 4757981.05,
+      "orders": 168
+    },
+    {
+      "customer": "Customer 019",
+      "country": "Argentina",
+      "revenue": 4757432.0,
+      "orders": 170
+    },
+    {
+      "customer": "Customer 067",
+      "country": "Brazil",
+      "revenue": 4747869.88,
+      "orders": 169
+    },
+    {
+      "customer": "Customer 089",
+      "country": "Canada",
+      "revenue": 4747164.7,
+      "orders": 166
+    },
+    {
+      "customer": "Customer 027",
+      "country": "Mexico",
+      "revenue": 4713517.0,
+      "orders": 167
+    },
+    {
+      "customer": "Customer 003",
+      "country": "UK",
+      "revenue": 4667122.75,
+      "orders": 164
+    },
+    {
+      "customer": "Customer 090",
+      "country": "Mexico",
+      "revenue": 4647827.9,
+      "orders": 165
+    },
+    {
+      "customer": "Customer 013",
+      "country": "Austria",
+      "revenue": 4629232.24,
+      "orders": 165
+    },
+    {
+      "customer": "Customer 041",
+      "country": "Japan",
+      "revenue": 4628720.54,
+      "orders": 162
+    },
+    {
+      "customer": "Customer 020",
+      "country": "Japan",
+      "revenue": 4625616.49,
+      "orders": 163
+    },
+    {
+      "customer": "Customer 085",
+      "country": "Germany",
+      "revenue": 4625122.96,
+      "orders": 164
+    },
+    {
+      "customer": "Customer 031",
+      "country": "Denmark",
+      "revenue": 4615194.52,
+      "orders": 165
+    },
+    {
+      "customer": "Customer 088",
+      "country": "Brazil",
+      "revenue": 4597776.83,
+      "orders": 163
+    },
+    {
+      "customer": "Customer 063",
+      "country": "USA",
+      "revenue": 4595990.18,
+      "orders": 164
+    },
+    {
+      "customer": "Customer 002",
+      "country": "France",
+      "revenue": 4587502.82,
+      "orders": 160
+    },
+    {
+      "customer": "Customer 068",
+      "country": "Canada",
+      "revenue": 4568074.3,
+      "orders": 163
+    },
+    {
+      "customer": "Customer 050",
+      "country": "Spain",
+      "revenue": 4557263.36,
+      "orders": 159
+    },
+    {
+      "customer": "Customer 083",
+      "country": "Japan",
+      "revenue": 4548624.42,
+      "orders": 163
+    },
+    {
+      "customer": "Customer 077",
+      "country": "Belgium",
+      "revenue": 4544478.68,
+      "orders": 162
+    },
+    {
+      "customer": "Customer 014",
+      "country": "Belgium",
+      "revenue": 4540920.22,
+      "orders": 160
+    },
+    {
+      "customer": "Customer 052",
+      "country": "Denmark",
+      "revenue": 4538330.56,
+      "orders": 162
+    },
+    {
+      "customer": "Customer 032",
+      "country": "Norway",
+      "revenue": 4497557.2,
+      "orders": 156
+    },
+    {
+      "customer": "Customer 029",
+      "country": "Spain",
+      "revenue": 4494328.62,
+      "orders": 160
+    },
+    {
+      "customer": "Customer 066",
+      "country": "UK",
+      "revenue": 4475120.34,
+      "orders": 157
+    },
+    {
+      "customer": "Customer 045",
+      "country": "UK",
+      "revenue": 4462404.89,
+      "orders": 158
+    },
+    {
+      "customer": "Customer 012",
+      "country": "Finland",
+      "revenue": 4438967.07,
+      "orders": 157
+    },
+    {
+      "customer": "Customer 030",
+      "country": "Sweden",
+      "revenue": 4411895.53,
+      "orders": 159
+    },
+    {
+      "customer": "Customer 059",
+      "country": "Portugal",
+      "revenue": 4387322.53,
+      "orders": 154
+    },
+    {
+      "customer": "Customer 057",
+      "country": "Switzerland",
+      "revenue": 4333279.54,
+      "orders": 154
+    },
+    {
+      "customer": "Customer 073",
+      "country": "Denmark",
+      "revenue": 4299048.57,
+      "orders": 152
+    },
+    {
+      "customer": "Customer 042",
+      "country": "USA",
+      "revenue": 4296696.95,
+      "orders": 152
+    },
+    {
+      "customer": "Customer 065",
+      "country": "France",
+      "revenue": 4253384.82,
+      "orders": 152
+    },
+    {
+      "customer": "Customer 082",
+      "country": "Argentina",
+      "revenue": 4199064.61,
+      "orders": 150
+    },
+    {
+      "customer": "Customer 028",
+      "country": "Italy",
+      "revenue": 4083547.87,
+      "orders": 143
+    }
+  ],
+  "shipping": [
+    {
+      "carrier": "Speedy Express",
+      "shippedOrders": 5286,
+      "lateRate": 0.2385546727203935,
+      "shippingDays": 5.803632236095346
+    },
+    {
+      "carrier": "Federal Shipping",
+      "shippedOrders": 5328,
+      "lateRate": 0.22090840840840842,
+      "shippingDays": 5.719782282282282
+    },
+    {
+      "carrier": "United Package",
+      "shippedOrders": 5386,
+      "lateRate": 0.22428518380987747,
+      "shippingDays": 5.738024507983662
     }
   ]
 }
