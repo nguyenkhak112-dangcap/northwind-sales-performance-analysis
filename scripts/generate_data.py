@@ -12,7 +12,20 @@ for p in (RAW,OUT,PUBLIC,DB.parent):p.mkdir(parents=True,exist_ok=True)
 countries=['USA','Germany','France','UK','Brazil','Canada','Mexico','Italy','Spain','Sweden','Denmark','Norway','Finland','Austria','Belgium','Switzerland','Ireland','Portugal','Poland','Argentina','Japan']
 categories=['Beverages','Condiments','Confections','Dairy Products','Grains/Cereals','Meat/Poultry','Produce','Seafood']
 cat_weights=[.206,.12,.12,.14,.1,.1,.08,.134]
-products=[(f'{c} Product {i+1}',c,round(random.uniform(8,90),2)) for c,n in zip(categories,[12,12,12,11,10,10,10,10]) for i in range(n)]
+# Canonical product labels from the Northwind sample database.  Measures below
+# remain synthetic; the catalog makes the portfolio views readable and avoids
+# placeholder labels such as "Product 7".
+product_catalog={
+    'Beverages':['Chai','Chang','Guaraná Fantástica','Sasquatch Ale','Steeleye Stout','Côte de Blaye','Chartreuse verte','Ipoh Coffee','Laughing Lumberjack Lager','Outback Lager','Rhönbräu Klosterbier','Lakkalikööri'],
+    'Condiments':['Aniseed Syrup',"Chef Anton's Cajun Seasoning","Chef Anton's Gumbo Mix","Grandma's Boysenberry Spread",'Northwoods Cranberry Sauce','Genen Shouyu','Gula Malacca',"Sirop d'érable",'Vegie-spread','Louisiana Fiery Hot Pepper Sauce','Louisiana Hot Spiced Okra','Original Frankfurter grüne Soße'],
+    'Confections':['Pavlova','Teatime Chocolate Biscuits',"Sir Rodney's Marmalade","Sir Rodney's Scones",'NuNuCa Nuß-Nougat-Creme','Gumbär Gummibärchen','Schoggi Schokolade','Zaanse koeken','Chocolade','Maxilaku','Valkoinen suklaa','Tarte au sucre','Scottish Longbreads'],
+    'Dairy Products':['Queso Cabrales','Queso Manchego La Pastora','Gorgonzola Telino','Mascarpone Fabioli','Geitost','Raclette Courdavault','Camembert Pierrot','Gudbrandsdalsost','Fløtemysost','Mozzarella di Giovanni'],
+    'Grains/Cereals':["Gustaf's Knäckebröd",'Tunnbröd','Singaporean Hokkien Fried Mee','Filo Mix','Gnocchi di nonna Alice','Ravioli Angelo','Wimmers gute Semmelknödel'],
+    'Meat/Poultry':['Mishi Kobe Niku','Alice Mutton','Thüringer Rostbratwurst','Perth Pasties','Tourtière','Pâté chinois'],
+    'Produce':["Uncle Bob's Organic Dried Pears",'Tofu','Rössle Sauerkraut','Manjimup Dried Apples','Longlife Tofu'],
+    'Seafood':['Ikura','Konbu','Carnarvon Tigers','Nord-Ost Matjeshering','Inlagd Sill','Gravad lax','Boston Crab Meat',"Jack's New England Clam Chowder",'Rogede sild','Spegesild','Escargots de Bourgogne','Röd Kaviar']
+}
+products=[(product,category,round(random.uniform(8,90),2)) for category in categories for product in product_catalog[category]]
 customers=[(f'C{i:03d}',f'Customer {i:03d}',countries[i%len(countries)]) for i in range(1,94)]
 shippers=['Speedy Express','United Package','Federal Shipping']
 orders=[]; lines=[]; monthly=defaultdict(lambda:[0,0]); summary=defaultdict(lambda:[0,0,0,0.0]); orderids=defaultdict(set); ordermeta={}; orderrevenue=defaultdict(float); orderlines=defaultdict(int); productagg=defaultdict(lambda:[0,0]); customeragg=defaultdict(lambda:[0,set()]); carrieragg=defaultdict(lambda:[0,0,0])
