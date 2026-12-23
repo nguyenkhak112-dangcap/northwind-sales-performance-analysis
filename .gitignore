@@ -6,3 +6,5 @@ data/raw/*.csv
 data/processed/order_lines.csv
 __pycache__/
 work/
+test-results/
+playwright-report/
