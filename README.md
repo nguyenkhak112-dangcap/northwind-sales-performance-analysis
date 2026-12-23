@@ -15,7 +15,20 @@ An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible
 The resume’s $448M, 16K+, 20.6% category share, and 23% values must be treated as targets, not assertions. Run the pipeline for exact figures. The current strict 16K+ statement does not pass because the generator produces exactly 16,000 orders.
 
 ## Architecture
-`Synthetic relational data -> Python validation -> SQLite FactOrders + FactSales -> JSON aggregates -> Next.js dashboard / Power BI import -> documented recommendations`
+```mermaid
+flowchart LR
+  A[Synthetic Northwind generator\nfixed seed] --> B[Python quality validation]
+  B --> C[SQLite: FactOrders + FactSales]
+  C --> D[Pre-aggregated dashboard JSON]
+  D --> E[Next.js dashboard on Vercel]
+  C --> F[Power BI import + DAX]
+  E --> G[Business recommendations]
+```
+
+## Dashboard
+The live dashboard has dedicated Executive, Sales, Product, Customer, Geographic, Shipping, Recommendations, and Methodology views. It supports Year/Country/Category filtering, reset, product search, CSV export, and a responsive mobile navigation drawer. Geographic bubbles use approximate country centroids and reflect revenue magnitude.
+
+Live URL: https://northwind-sales-performance-analysi.vercel.app/
 
 ## Run locally
 Node.js is installed, but this environment did not have npm available on PATH during build verification. Install Node.js LTS (which includes npm), reopen the terminal, then run:
@@ -27,6 +40,7 @@ python tests/validate_data.py
 npm run dev
 npm run build
 npm start
+npm run test:e2e
 ```
 
 Open `http://localhost:3000`. Use `npm run generate:data` and `npm run validate:data` as shortcuts. Vercel can deploy this repository without secrets after the npm build passes.
@@ -47,3 +61,6 @@ The public Microsoft Northwind sample schema is the structural inspiration: http
 
 ## Data limitations
 The data has simulated prices, demand, timing, and relationships. It cannot support claims about Northwind’s real operations, profitability, causality, customer behavior, inventory, returns, or delivery performance.
+
+## QA
+`tests/validate_data.py` validates identifiers, dates, quantities, discounts, revenue and reconciliation. Playwright checks sidebar navigation, product search and filter reset. Install the test browser once with `npx playwright install chromium` before running the UI suite.
