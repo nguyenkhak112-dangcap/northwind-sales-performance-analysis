@@ -26,7 +26,7 @@ flowchart LR
 ```
 
 ## Dashboard
-The live dashboard has dedicated Executive, Sales, Product, Customer, Geographic, Shipping, Recommendations, and Methodology views. It supports Year/Country/Category filtering, reset, product search, CSV export, and a responsive mobile navigation drawer. Geographic bubbles use approximate country centroids and reflect revenue magnitude.
+The live dashboard has dedicated Executive, Sales, Product, Customer, Geographic, Shipping, Recommendations, and Methodology views. It supports Year/Country/Category filtering, reset, product search, CSV export, and a responsive mobile navigation drawer. Geographic Analysis uses a country-boundary choropleth based on the World Atlas/Natural Earth dataset, with generated revenue encoded by color.
 
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 

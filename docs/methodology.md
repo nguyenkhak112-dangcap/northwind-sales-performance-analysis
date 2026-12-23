@@ -10,3 +10,6 @@ FactSales grain is one order-product line. FactOrders grain is one order. Dimens
 
 ## Limitations
 No cost, delivery confirmation, returns, inventory, or operational event timestamps exist. Late dispatch is not delivery lateness; association across carriers does not establish an internal cause.
+
+## Geographic visualization
+The web choropleth uses country boundaries from World Atlas (Natural Earth-derived). Country color encodes generated revenue; small dark markers are approximate country centroids. It is a visual aid, not a precise point-location dataset.
