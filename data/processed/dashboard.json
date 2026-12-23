@@ -213809,6 +213809,4628 @@
       "quantity": 95563
     }
   ],
+  "productYearly": [
+    {
+      "year": 2012,
+      "product": "Alice Mutton",
+      "revenue": 650115.59
+    },
+    {
+      "year": 2012,
+      "product": "Aniseed Syrup",
+      "revenue": 160879.66
+    },
+    {
+      "year": 2012,
+      "product": "Boston Crab Meat",
+      "revenue": 399784.87
+    },
+    {
+      "year": 2012,
+      "product": "Camembert Pierrot",
+      "revenue": 501200.86
+    },
+    {
+      "year": 2012,
+      "product": "Carnarvon Tigers",
+      "revenue": 541297.51
+    },
+    {
+      "year": 2012,
+      "product": "Chai",
+      "revenue": 163710.7
+    },
+    {
+      "year": 2012,
+      "product": "Chang",
+      "revenue": 199021.56
+    },
+    {
+      "year": 2012,
+      "product": "Chartreuse verte",
+      "revenue": 179242.62
+    },
+    {
+      "year": 2012,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 385090.86
+    },
+    {
+      "year": 2012,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 78361.37
+    },
+    {
+      "year": 2012,
+      "product": "Chocolade",
+      "revenue": 113544.32
+    },
+    {
+      "year": 2012,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 253942.81
+    },
+    {
+      "year": 2012,
+      "product": "Escargots de Bourgogne",
+      "revenue": 607417.9
+    },
+    {
+      "year": 2012,
+      "product": "Filo Mix",
+      "revenue": 692028.1
+    },
+    {
+      "year": 2012,
+      "product": "Fl\u00f8temysost",
+      "revenue": 822909.65
+    },
+    {
+      "year": 2012,
+      "product": "Geitost",
+      "revenue": 895696.9
+    },
+    {
+      "year": 2012,
+      "product": "Genen Shouyu",
+      "revenue": 245845.12
+    },
+    {
+      "year": 2012,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 367155.12
+    },
+    {
+      "year": 2012,
+      "product": "Gorgonzola Telino",
+      "revenue": 346738.35
+    },
+    {
+      "year": 2012,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 462811.64
+    },
+    {
+      "year": 2012,
+      "product": "Gravad lax",
+      "revenue": 239978.68
+    },
+    {
+      "year": 2012,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 612439.4
+    },
+    {
+      "year": 2012,
+      "product": "Gudbrandsdalsost",
+      "revenue": 770006.61
+    },
+    {
+      "year": 2012,
+      "product": "Gula Malacca",
+      "revenue": 516704.86
+    },
+    {
+      "year": 2012,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 712150.89
+    },
+    {
+      "year": 2012,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 696374.28
+    },
+    {
+      "year": 2012,
+      "product": "Ikura",
+      "revenue": 673356.04
+    },
+    {
+      "year": 2012,
+      "product": "Inlagd Sill",
+      "revenue": 405328.36
+    },
+    {
+      "year": 2012,
+      "product": "Ipoh Coffee",
+      "revenue": 344286.21
+    },
+    {
+      "year": 2012,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 176621.4
+    },
+    {
+      "year": 2012,
+      "product": "Konbu",
+      "revenue": 494441.37
+    },
+    {
+      "year": 2012,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 843312.17
+    },
+    {
+      "year": 2012,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 840294.21
+    },
+    {
+      "year": 2012,
+      "product": "Longlife Tofu",
+      "revenue": 427616.2
+    },
+    {
+      "year": 2012,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 512467.74
+    },
+    {
+      "year": 2012,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 341383.96
+    },
+    {
+      "year": 2012,
+      "product": "Manjimup Dried Apples",
+      "revenue": 779687.94
+    },
+    {
+      "year": 2012,
+      "product": "Mascarpone Fabioli",
+      "revenue": 197469.72
+    },
+    {
+      "year": 2012,
+      "product": "Maxilaku",
+      "revenue": 193238.64
+    },
+    {
+      "year": 2012,
+      "product": "Mishi Kobe Niku",
+      "revenue": 739752.57
+    },
+    {
+      "year": 2012,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 362530.23
+    },
+    {
+      "year": 2012,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 516809.62
+    },
+    {
+      "year": 2012,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 346611.34
+    },
+    {
+      "year": 2012,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 58462.29
+    },
+    {
+      "year": 2012,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 415514.63
+    },
+    {
+      "year": 2012,
+      "product": "Outback Lager",
+      "revenue": 661406.04
+    },
+    {
+      "year": 2012,
+      "product": "Pavlova",
+      "revenue": 143022.44
+    },
+    {
+      "year": 2012,
+      "product": "Perth Pasties",
+      "revenue": 886753.7
+    },
+    {
+      "year": 2012,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 531947.19
+    },
+    {
+      "year": 2012,
+      "product": "Queso Cabrales",
+      "revenue": 653927.31
+    },
+    {
+      "year": 2012,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 748211.84
+    },
+    {
+      "year": 2012,
+      "product": "Raclette Courdavault",
+      "revenue": 535260.12
+    },
+    {
+      "year": 2012,
+      "product": "Ravioli Angelo",
+      "revenue": 723517.57
+    },
+    {
+      "year": 2012,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 1004003.08
+    },
+    {
+      "year": 2012,
+      "product": "Rogede sild",
+      "revenue": 99588.54
+    },
+    {
+      "year": 2012,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 719163.88
+    },
+    {
+      "year": 2012,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 183276.14
+    },
+    {
+      "year": 2012,
+      "product": "Sasquatch Ale",
+      "revenue": 179226.67
+    },
+    {
+      "year": 2012,
+      "product": "Schoggi Schokolade",
+      "revenue": 263830.55
+    },
+    {
+      "year": 2012,
+      "product": "Scottish Longbreads",
+      "revenue": 437671.4
+    },
+    {
+      "year": 2012,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 754244.69
+    },
+    {
+      "year": 2012,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 436072.65
+    },
+    {
+      "year": 2012,
+      "product": "Sir Rodney's Scones",
+      "revenue": 491643.55
+    },
+    {
+      "year": 2012,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 119605.1
+    },
+    {
+      "year": 2012,
+      "product": "Spegesild",
+      "revenue": 126593.16
+    },
+    {
+      "year": 2012,
+      "product": "Steeleye Stout",
+      "revenue": 1161581.29
+    },
+    {
+      "year": 2012,
+      "product": "Tarte au sucre",
+      "revenue": 545996.26
+    },
+    {
+      "year": 2012,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 469397.75
+    },
+    {
+      "year": 2012,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1104163.16
+    },
+    {
+      "year": 2012,
+      "product": "Tofu",
+      "revenue": 209249.4
+    },
+    {
+      "year": 2012,
+      "product": "Tourti\u00e8re",
+      "revenue": 306374.39
+    },
+    {
+      "year": 2012,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 350071.07
+    },
+    {
+      "year": 2012,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 777027.92
+    },
+    {
+      "year": 2012,
+      "product": "Valkoinen suklaa",
+      "revenue": 536592.31
+    },
+    {
+      "year": 2012,
+      "product": "Vegie-spread",
+      "revenue": 335617.47
+    },
+    {
+      "year": 2012,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 1041744.65
+    },
+    {
+      "year": 2012,
+      "product": "Zaanse koeken",
+      "revenue": 515024.08
+    },
+    {
+      "year": 2013,
+      "product": "Alice Mutton",
+      "revenue": 648132.46
+    },
+    {
+      "year": 2013,
+      "product": "Aniseed Syrup",
+      "revenue": 158378.39
+    },
+    {
+      "year": 2013,
+      "product": "Boston Crab Meat",
+      "revenue": 369792.02
+    },
+    {
+      "year": 2013,
+      "product": "Camembert Pierrot",
+      "revenue": 468584.04
+    },
+    {
+      "year": 2013,
+      "product": "Carnarvon Tigers",
+      "revenue": 500572.43
+    },
+    {
+      "year": 2013,
+      "product": "Chai",
+      "revenue": 161709.73
+    },
+    {
+      "year": 2013,
+      "product": "Chang",
+      "revenue": 184626.43
+    },
+    {
+      "year": 2013,
+      "product": "Chartreuse verte",
+      "revenue": 182477.75
+    },
+    {
+      "year": 2013,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 404204.48
+    },
+    {
+      "year": 2013,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 77438.22
+    },
+    {
+      "year": 2013,
+      "product": "Chocolade",
+      "revenue": 97822.48
+    },
+    {
+      "year": 2013,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 265130.48
+    },
+    {
+      "year": 2013,
+      "product": "Escargots de Bourgogne",
+      "revenue": 604817.88
+    },
+    {
+      "year": 2013,
+      "product": "Filo Mix",
+      "revenue": 650011.71
+    },
+    {
+      "year": 2013,
+      "product": "Fl\u00f8temysost",
+      "revenue": 875839.7
+    },
+    {
+      "year": 2013,
+      "product": "Geitost",
+      "revenue": 863176.8
+    },
+    {
+      "year": 2013,
+      "product": "Genen Shouyu",
+      "revenue": 231096.12
+    },
+    {
+      "year": 2013,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 400294.71
+    },
+    {
+      "year": 2013,
+      "product": "Gorgonzola Telino",
+      "revenue": 391086.45
+    },
+    {
+      "year": 2013,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 449188.86
+    },
+    {
+      "year": 2013,
+      "product": "Gravad lax",
+      "revenue": 217447.05
+    },
+    {
+      "year": 2013,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 592855.92
+    },
+    {
+      "year": 2013,
+      "product": "Gudbrandsdalsost",
+      "revenue": 743336.49
+    },
+    {
+      "year": 2013,
+      "product": "Gula Malacca",
+      "revenue": 485702.37
+    },
+    {
+      "year": 2013,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 691742.64
+    },
+    {
+      "year": 2013,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 706052.59
+    },
+    {
+      "year": 2013,
+      "product": "Ikura",
+      "revenue": 642562.71
+    },
+    {
+      "year": 2013,
+      "product": "Inlagd Sill",
+      "revenue": 380181.2
+    },
+    {
+      "year": 2013,
+      "product": "Ipoh Coffee",
+      "revenue": 327441.92
+    },
+    {
+      "year": 2013,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 192045.08
+    },
+    {
+      "year": 2013,
+      "product": "Konbu",
+      "revenue": 449915.5
+    },
+    {
+      "year": 2013,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 785044.48
+    },
+    {
+      "year": 2013,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 881993.92
+    },
+    {
+      "year": 2013,
+      "product": "Longlife Tofu",
+      "revenue": 386389.31
+    },
+    {
+      "year": 2013,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 471692.28
+    },
+    {
+      "year": 2013,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 350914.96
+    },
+    {
+      "year": 2013,
+      "product": "Manjimup Dried Apples",
+      "revenue": 809907.02
+    },
+    {
+      "year": 2013,
+      "product": "Mascarpone Fabioli",
+      "revenue": 187968.32
+    },
+    {
+      "year": 2013,
+      "product": "Maxilaku",
+      "revenue": 174405.61
+    },
+    {
+      "year": 2013,
+      "product": "Mishi Kobe Niku",
+      "revenue": 723059.64
+    },
+    {
+      "year": 2013,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 327147.11
+    },
+    {
+      "year": 2013,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 450080.84
+    },
+    {
+      "year": 2013,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 319104.53
+    },
+    {
+      "year": 2013,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 59346.3
+    },
+    {
+      "year": 2013,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 396938.82
+    },
+    {
+      "year": 2013,
+      "product": "Outback Lager",
+      "revenue": 672891.62
+    },
+    {
+      "year": 2013,
+      "product": "Pavlova",
+      "revenue": 166106.43
+    },
+    {
+      "year": 2013,
+      "product": "Perth Pasties",
+      "revenue": 826588.96
+    },
+    {
+      "year": 2013,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 470805.28
+    },
+    {
+      "year": 2013,
+      "product": "Queso Cabrales",
+      "revenue": 660021.11
+    },
+    {
+      "year": 2013,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 860387.34
+    },
+    {
+      "year": 2013,
+      "product": "Raclette Courdavault",
+      "revenue": 535536.53
+    },
+    {
+      "year": 2013,
+      "product": "Ravioli Angelo",
+      "revenue": 776803.55
+    },
+    {
+      "year": 2013,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 978286.28
+    },
+    {
+      "year": 2013,
+      "product": "Rogede sild",
+      "revenue": 90611.39
+    },
+    {
+      "year": 2013,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 700878.98
+    },
+    {
+      "year": 2013,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 192854.89
+    },
+    {
+      "year": 2013,
+      "product": "Sasquatch Ale",
+      "revenue": 174989.48
+    },
+    {
+      "year": 2013,
+      "product": "Schoggi Schokolade",
+      "revenue": 239220.27
+    },
+    {
+      "year": 2013,
+      "product": "Scottish Longbreads",
+      "revenue": 466578.89
+    },
+    {
+      "year": 2013,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 738279.44
+    },
+    {
+      "year": 2013,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 403249.82
+    },
+    {
+      "year": 2013,
+      "product": "Sir Rodney's Scones",
+      "revenue": 518345.95
+    },
+    {
+      "year": 2013,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 117451.18
+    },
+    {
+      "year": 2013,
+      "product": "Spegesild",
+      "revenue": 120497.63
+    },
+    {
+      "year": 2013,
+      "product": "Steeleye Stout",
+      "revenue": 1077823.0
+    },
+    {
+      "year": 2013,
+      "product": "Tarte au sucre",
+      "revenue": 556433.39
+    },
+    {
+      "year": 2013,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 507842.4
+    },
+    {
+      "year": 2013,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 948384.12
+    },
+    {
+      "year": 2013,
+      "product": "Tofu",
+      "revenue": 197718.03
+    },
+    {
+      "year": 2013,
+      "product": "Tourti\u00e8re",
+      "revenue": 287659.9
+    },
+    {
+      "year": 2013,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 377585.24
+    },
+    {
+      "year": 2013,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 814610.1
+    },
+    {
+      "year": 2013,
+      "product": "Valkoinen suklaa",
+      "revenue": 531290.0
+    },
+    {
+      "year": 2013,
+      "product": "Vegie-spread",
+      "revenue": 315054.91
+    },
+    {
+      "year": 2013,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 961254.62
+    },
+    {
+      "year": 2013,
+      "product": "Zaanse koeken",
+      "revenue": 494701.16
+    },
+    {
+      "year": 2014,
+      "product": "Alice Mutton",
+      "revenue": 628878.31
+    },
+    {
+      "year": 2014,
+      "product": "Aniseed Syrup",
+      "revenue": 172217.49
+    },
+    {
+      "year": 2014,
+      "product": "Boston Crab Meat",
+      "revenue": 388086.33
+    },
+    {
+      "year": 2014,
+      "product": "Camembert Pierrot",
+      "revenue": 549198.12
+    },
+    {
+      "year": 2014,
+      "product": "Carnarvon Tigers",
+      "revenue": 567713.05
+    },
+    {
+      "year": 2014,
+      "product": "Chai",
+      "revenue": 169751.24
+    },
+    {
+      "year": 2014,
+      "product": "Chang",
+      "revenue": 201223.37
+    },
+    {
+      "year": 2014,
+      "product": "Chartreuse verte",
+      "revenue": 165193.73
+    },
+    {
+      "year": 2014,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 400690.73
+    },
+    {
+      "year": 2014,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 84353.98
+    },
+    {
+      "year": 2014,
+      "product": "Chocolade",
+      "revenue": 104931.09
+    },
+    {
+      "year": 2014,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 266911.59
+    },
+    {
+      "year": 2014,
+      "product": "Escargots de Bourgogne",
+      "revenue": 571356.91
+    },
+    {
+      "year": 2014,
+      "product": "Filo Mix",
+      "revenue": 699677.58
+    },
+    {
+      "year": 2014,
+      "product": "Fl\u00f8temysost",
+      "revenue": 783071.59
+    },
+    {
+      "year": 2014,
+      "product": "Geitost",
+      "revenue": 877469.97
+    },
+    {
+      "year": 2014,
+      "product": "Genen Shouyu",
+      "revenue": 262133.35
+    },
+    {
+      "year": 2014,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 410809.62
+    },
+    {
+      "year": 2014,
+      "product": "Gorgonzola Telino",
+      "revenue": 375194.65
+    },
+    {
+      "year": 2014,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 494865.78
+    },
+    {
+      "year": 2014,
+      "product": "Gravad lax",
+      "revenue": 222322.35
+    },
+    {
+      "year": 2014,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 622082.48
+    },
+    {
+      "year": 2014,
+      "product": "Gudbrandsdalsost",
+      "revenue": 773646.65
+    },
+    {
+      "year": 2014,
+      "product": "Gula Malacca",
+      "revenue": 547812.09
+    },
+    {
+      "year": 2014,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 703330.51
+    },
+    {
+      "year": 2014,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 691275.44
+    },
+    {
+      "year": 2014,
+      "product": "Ikura",
+      "revenue": 746126.47
+    },
+    {
+      "year": 2014,
+      "product": "Inlagd Sill",
+      "revenue": 392350.17
+    },
+    {
+      "year": 2014,
+      "product": "Ipoh Coffee",
+      "revenue": 325748.55
+    },
+    {
+      "year": 2014,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 185301.2
+    },
+    {
+      "year": 2014,
+      "product": "Konbu",
+      "revenue": 448833.41
+    },
+    {
+      "year": 2014,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 807989.47
+    },
+    {
+      "year": 2014,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 863670.73
+    },
+    {
+      "year": 2014,
+      "product": "Longlife Tofu",
+      "revenue": 404749.01
+    },
+    {
+      "year": 2014,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 552805.29
+    },
+    {
+      "year": 2014,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 358080.31
+    },
+    {
+      "year": 2014,
+      "product": "Manjimup Dried Apples",
+      "revenue": 826975.5
+    },
+    {
+      "year": 2014,
+      "product": "Mascarpone Fabioli",
+      "revenue": 186134.94
+    },
+    {
+      "year": 2014,
+      "product": "Maxilaku",
+      "revenue": 197539.29
+    },
+    {
+      "year": 2014,
+      "product": "Mishi Kobe Niku",
+      "revenue": 723026.9
+    },
+    {
+      "year": 2014,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 361615.6
+    },
+    {
+      "year": 2014,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 486730.32
+    },
+    {
+      "year": 2014,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 301142.65
+    },
+    {
+      "year": 2014,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 64556.77
+    },
+    {
+      "year": 2014,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 407483.02
+    },
+    {
+      "year": 2014,
+      "product": "Outback Lager",
+      "revenue": 661110.36
+    },
+    {
+      "year": 2014,
+      "product": "Pavlova",
+      "revenue": 148050.7
+    },
+    {
+      "year": 2014,
+      "product": "Perth Pasties",
+      "revenue": 831027.65
+    },
+    {
+      "year": 2014,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 555449.75
+    },
+    {
+      "year": 2014,
+      "product": "Queso Cabrales",
+      "revenue": 636684.37
+    },
+    {
+      "year": 2014,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 849187.2
+    },
+    {
+      "year": 2014,
+      "product": "Raclette Courdavault",
+      "revenue": 566305.14
+    },
+    {
+      "year": 2014,
+      "product": "Ravioli Angelo",
+      "revenue": 753575.29
+    },
+    {
+      "year": 2014,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 983167.33
+    },
+    {
+      "year": 2014,
+      "product": "Rogede sild",
+      "revenue": 102385.09
+    },
+    {
+      "year": 2014,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 770815.78
+    },
+    {
+      "year": 2014,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 187860.56
+    },
+    {
+      "year": 2014,
+      "product": "Sasquatch Ale",
+      "revenue": 187760.34
+    },
+    {
+      "year": 2014,
+      "product": "Schoggi Schokolade",
+      "revenue": 252435.16
+    },
+    {
+      "year": 2014,
+      "product": "Scottish Longbreads",
+      "revenue": 479225.57
+    },
+    {
+      "year": 2014,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 733919.45
+    },
+    {
+      "year": 2014,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 410428.6
+    },
+    {
+      "year": 2014,
+      "product": "Sir Rodney's Scones",
+      "revenue": 525102.39
+    },
+    {
+      "year": 2014,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 114772.05
+    },
+    {
+      "year": 2014,
+      "product": "Spegesild",
+      "revenue": 115411.18
+    },
+    {
+      "year": 2014,
+      "product": "Steeleye Stout",
+      "revenue": 1211028.54
+    },
+    {
+      "year": 2014,
+      "product": "Tarte au sucre",
+      "revenue": 518901.28
+    },
+    {
+      "year": 2014,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 506817.88
+    },
+    {
+      "year": 2014,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1020090.45
+    },
+    {
+      "year": 2014,
+      "product": "Tofu",
+      "revenue": 196993.52
+    },
+    {
+      "year": 2014,
+      "product": "Tourti\u00e8re",
+      "revenue": 294968.3
+    },
+    {
+      "year": 2014,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 352366.1
+    },
+    {
+      "year": 2014,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 779600.83
+    },
+    {
+      "year": 2014,
+      "product": "Valkoinen suklaa",
+      "revenue": 555562.12
+    },
+    {
+      "year": 2014,
+      "product": "Vegie-spread",
+      "revenue": 362860.3
+    },
+    {
+      "year": 2014,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 987273.35
+    },
+    {
+      "year": 2014,
+      "product": "Zaanse koeken",
+      "revenue": 499005.66
+    },
+    {
+      "year": 2015,
+      "product": "Alice Mutton",
+      "revenue": 617370.98
+    },
+    {
+      "year": 2015,
+      "product": "Aniseed Syrup",
+      "revenue": 162128.54
+    },
+    {
+      "year": 2015,
+      "product": "Boston Crab Meat",
+      "revenue": 428140.99
+    },
+    {
+      "year": 2015,
+      "product": "Camembert Pierrot",
+      "revenue": 468049.76
+    },
+    {
+      "year": 2015,
+      "product": "Carnarvon Tigers",
+      "revenue": 584996.34
+    },
+    {
+      "year": 2015,
+      "product": "Chai",
+      "revenue": 164291.69
+    },
+    {
+      "year": 2015,
+      "product": "Chang",
+      "revenue": 192586.56
+    },
+    {
+      "year": 2015,
+      "product": "Chartreuse verte",
+      "revenue": 164881.84
+    },
+    {
+      "year": 2015,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 414119.63
+    },
+    {
+      "year": 2015,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 74582.6
+    },
+    {
+      "year": 2015,
+      "product": "Chocolade",
+      "revenue": 108319.32
+    },
+    {
+      "year": 2015,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 237120.81
+    },
+    {
+      "year": 2015,
+      "product": "Escargots de Bourgogne",
+      "revenue": 594797.18
+    },
+    {
+      "year": 2015,
+      "product": "Filo Mix",
+      "revenue": 713084.67
+    },
+    {
+      "year": 2015,
+      "product": "Fl\u00f8temysost",
+      "revenue": 844850.1
+    },
+    {
+      "year": 2015,
+      "product": "Geitost",
+      "revenue": 872695.57
+    },
+    {
+      "year": 2015,
+      "product": "Genen Shouyu",
+      "revenue": 253535.31
+    },
+    {
+      "year": 2015,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 391082.84
+    },
+    {
+      "year": 2015,
+      "product": "Gorgonzola Telino",
+      "revenue": 360448.26
+    },
+    {
+      "year": 2015,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 427425.22
+    },
+    {
+      "year": 2015,
+      "product": "Gravad lax",
+      "revenue": 230885.96
+    },
+    {
+      "year": 2015,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 649043.76
+    },
+    {
+      "year": 2015,
+      "product": "Gudbrandsdalsost",
+      "revenue": 801061.45
+    },
+    {
+      "year": 2015,
+      "product": "Gula Malacca",
+      "revenue": 461771.85
+    },
+    {
+      "year": 2015,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 610980.14
+    },
+    {
+      "year": 2015,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 727465.29
+    },
+    {
+      "year": 2015,
+      "product": "Ikura",
+      "revenue": 643535.2
+    },
+    {
+      "year": 2015,
+      "product": "Inlagd Sill",
+      "revenue": 393991.95
+    },
+    {
+      "year": 2015,
+      "product": "Ipoh Coffee",
+      "revenue": 317586.78
+    },
+    {
+      "year": 2015,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 183652.34
+    },
+    {
+      "year": 2015,
+      "product": "Konbu",
+      "revenue": 465997.87
+    },
+    {
+      "year": 2015,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 770877.46
+    },
+    {
+      "year": 2015,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 875529.68
+    },
+    {
+      "year": 2015,
+      "product": "Longlife Tofu",
+      "revenue": 404915.18
+    },
+    {
+      "year": 2015,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 481610.19
+    },
+    {
+      "year": 2015,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 356211.26
+    },
+    {
+      "year": 2015,
+      "product": "Manjimup Dried Apples",
+      "revenue": 829937.05
+    },
+    {
+      "year": 2015,
+      "product": "Mascarpone Fabioli",
+      "revenue": 176147.36
+    },
+    {
+      "year": 2015,
+      "product": "Maxilaku",
+      "revenue": 198129.74
+    },
+    {
+      "year": 2015,
+      "product": "Mishi Kobe Niku",
+      "revenue": 693111.46
+    },
+    {
+      "year": 2015,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 344785.8
+    },
+    {
+      "year": 2015,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 469492.07
+    },
+    {
+      "year": 2015,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 312757.04
+    },
+    {
+      "year": 2015,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 55557.71
+    },
+    {
+      "year": 2015,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 385860.34
+    },
+    {
+      "year": 2015,
+      "product": "Outback Lager",
+      "revenue": 684121.72
+    },
+    {
+      "year": 2015,
+      "product": "Pavlova",
+      "revenue": 138051.41
+    },
+    {
+      "year": 2015,
+      "product": "Perth Pasties",
+      "revenue": 884070.58
+    },
+    {
+      "year": 2015,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 558290.41
+    },
+    {
+      "year": 2015,
+      "product": "Queso Cabrales",
+      "revenue": 596450.27
+    },
+    {
+      "year": 2015,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 816088.85
+    },
+    {
+      "year": 2015,
+      "product": "Raclette Courdavault",
+      "revenue": 515823.13
+    },
+    {
+      "year": 2015,
+      "product": "Ravioli Angelo",
+      "revenue": 796975.1
+    },
+    {
+      "year": 2015,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 949644.16
+    },
+    {
+      "year": 2015,
+      "product": "Rogede sild",
+      "revenue": 97769.65
+    },
+    {
+      "year": 2015,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 656455.19
+    },
+    {
+      "year": 2015,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 174536.44
+    },
+    {
+      "year": 2015,
+      "product": "Sasquatch Ale",
+      "revenue": 187129.92
+    },
+    {
+      "year": 2015,
+      "product": "Schoggi Schokolade",
+      "revenue": 262754.17
+    },
+    {
+      "year": 2015,
+      "product": "Scottish Longbreads",
+      "revenue": 442213.4
+    },
+    {
+      "year": 2015,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 732389.08
+    },
+    {
+      "year": 2015,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 405224.43
+    },
+    {
+      "year": 2015,
+      "product": "Sir Rodney's Scones",
+      "revenue": 460786.27
+    },
+    {
+      "year": 2015,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 105380.22
+    },
+    {
+      "year": 2015,
+      "product": "Spegesild",
+      "revenue": 116595.08
+    },
+    {
+      "year": 2015,
+      "product": "Steeleye Stout",
+      "revenue": 1197820.65
+    },
+    {
+      "year": 2015,
+      "product": "Tarte au sucre",
+      "revenue": 565958.74
+    },
+    {
+      "year": 2015,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 469429.67
+    },
+    {
+      "year": 2015,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 972239.82
+    },
+    {
+      "year": 2015,
+      "product": "Tofu",
+      "revenue": 190322.77
+    },
+    {
+      "year": 2015,
+      "product": "Tourti\u00e8re",
+      "revenue": 295031.84
+    },
+    {
+      "year": 2015,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 370367.03
+    },
+    {
+      "year": 2015,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 833807.9
+    },
+    {
+      "year": 2015,
+      "product": "Valkoinen suklaa",
+      "revenue": 532168.22
+    },
+    {
+      "year": 2015,
+      "product": "Vegie-spread",
+      "revenue": 376243.3
+    },
+    {
+      "year": 2015,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 932256.91
+    },
+    {
+      "year": 2015,
+      "product": "Zaanse koeken",
+      "revenue": 470226.39
+    },
+    {
+      "year": 2016,
+      "product": "Alice Mutton",
+      "revenue": 629863.8
+    },
+    {
+      "year": 2016,
+      "product": "Aniseed Syrup",
+      "revenue": 168598.37
+    },
+    {
+      "year": 2016,
+      "product": "Boston Crab Meat",
+      "revenue": 394462.31
+    },
+    {
+      "year": 2016,
+      "product": "Camembert Pierrot",
+      "revenue": 522387.58
+    },
+    {
+      "year": 2016,
+      "product": "Carnarvon Tigers",
+      "revenue": 566855.13
+    },
+    {
+      "year": 2016,
+      "product": "Chai",
+      "revenue": 167882.57
+    },
+    {
+      "year": 2016,
+      "product": "Chang",
+      "revenue": 202244.65
+    },
+    {
+      "year": 2016,
+      "product": "Chartreuse verte",
+      "revenue": 178794.83
+    },
+    {
+      "year": 2016,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 392226.83
+    },
+    {
+      "year": 2016,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 76980.21
+    },
+    {
+      "year": 2016,
+      "product": "Chocolade",
+      "revenue": 108225.29
+    },
+    {
+      "year": 2016,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 270279.09
+    },
+    {
+      "year": 2016,
+      "product": "Escargots de Bourgogne",
+      "revenue": 580291.89
+    },
+    {
+      "year": 2016,
+      "product": "Filo Mix",
+      "revenue": 681677.72
+    },
+    {
+      "year": 2016,
+      "product": "Fl\u00f8temysost",
+      "revenue": 852526.56
+    },
+    {
+      "year": 2016,
+      "product": "Geitost",
+      "revenue": 910410.94
+    },
+    {
+      "year": 2016,
+      "product": "Genen Shouyu",
+      "revenue": 253628.07
+    },
+    {
+      "year": 2016,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 383828.92
+    },
+    {
+      "year": 2016,
+      "product": "Gorgonzola Telino",
+      "revenue": 378534.4
+    },
+    {
+      "year": 2016,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 487532.31
+    },
+    {
+      "year": 2016,
+      "product": "Gravad lax",
+      "revenue": 233133.3
+    },
+    {
+      "year": 2016,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 594452.36
+    },
+    {
+      "year": 2016,
+      "product": "Gudbrandsdalsost",
+      "revenue": 778325.07
+    },
+    {
+      "year": 2016,
+      "product": "Gula Malacca",
+      "revenue": 517217.8
+    },
+    {
+      "year": 2016,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 605698.86
+    },
+    {
+      "year": 2016,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 684861.39
+    },
+    {
+      "year": 2016,
+      "product": "Ikura",
+      "revenue": 658492.84
+    },
+    {
+      "year": 2016,
+      "product": "Inlagd Sill",
+      "revenue": 406220.68
+    },
+    {
+      "year": 2016,
+      "product": "Ipoh Coffee",
+      "revenue": 347348.43
+    },
+    {
+      "year": 2016,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 188733.1
+    },
+    {
+      "year": 2016,
+      "product": "Konbu",
+      "revenue": 482644.66
+    },
+    {
+      "year": 2016,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 817304.1
+    },
+    {
+      "year": 2016,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 821811.2
+    },
+    {
+      "year": 2016,
+      "product": "Longlife Tofu",
+      "revenue": 365147.06
+    },
+    {
+      "year": 2016,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 545139.75
+    },
+    {
+      "year": 2016,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 320602.17
+    },
+    {
+      "year": 2016,
+      "product": "Manjimup Dried Apples",
+      "revenue": 816412.29
+    },
+    {
+      "year": 2016,
+      "product": "Mascarpone Fabioli",
+      "revenue": 194437.49
+    },
+    {
+      "year": 2016,
+      "product": "Maxilaku",
+      "revenue": 205573.17
+    },
+    {
+      "year": 2016,
+      "product": "Mishi Kobe Niku",
+      "revenue": 731404.79
+    },
+    {
+      "year": 2016,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 340488.98
+    },
+    {
+      "year": 2016,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 466782.34
+    },
+    {
+      "year": 2016,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 341336.39
+    },
+    {
+      "year": 2016,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 62194.23
+    },
+    {
+      "year": 2016,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 446416.32
+    },
+    {
+      "year": 2016,
+      "product": "Outback Lager",
+      "revenue": 739036.41
+    },
+    {
+      "year": 2016,
+      "product": "Pavlova",
+      "revenue": 149980.7
+    },
+    {
+      "year": 2016,
+      "product": "Perth Pasties",
+      "revenue": 855531.44
+    },
+    {
+      "year": 2016,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 492699.67
+    },
+    {
+      "year": 2016,
+      "product": "Queso Cabrales",
+      "revenue": 649923.21
+    },
+    {
+      "year": 2016,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 802605.92
+    },
+    {
+      "year": 2016,
+      "product": "Raclette Courdavault",
+      "revenue": 573601.63
+    },
+    {
+      "year": 2016,
+      "product": "Ravioli Angelo",
+      "revenue": 755140.28
+    },
+    {
+      "year": 2016,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 974262.06
+    },
+    {
+      "year": 2016,
+      "product": "Rogede sild",
+      "revenue": 91573.63
+    },
+    {
+      "year": 2016,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 801022.67
+    },
+    {
+      "year": 2016,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 202849.22
+    },
+    {
+      "year": 2016,
+      "product": "Sasquatch Ale",
+      "revenue": 186852.29
+    },
+    {
+      "year": 2016,
+      "product": "Schoggi Schokolade",
+      "revenue": 254776.08
+    },
+    {
+      "year": 2016,
+      "product": "Scottish Longbreads",
+      "revenue": 445178.11
+    },
+    {
+      "year": 2016,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 770978.36
+    },
+    {
+      "year": 2016,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 423671.6
+    },
+    {
+      "year": 2016,
+      "product": "Sir Rodney's Scones",
+      "revenue": 464317.98
+    },
+    {
+      "year": 2016,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 113487.26
+    },
+    {
+      "year": 2016,
+      "product": "Spegesild",
+      "revenue": 130292.72
+    },
+    {
+      "year": 2016,
+      "product": "Steeleye Stout",
+      "revenue": 1289828.22
+    },
+    {
+      "year": 2016,
+      "product": "Tarte au sucre",
+      "revenue": 550682.89
+    },
+    {
+      "year": 2016,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 504608.71
+    },
+    {
+      "year": 2016,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1021146.45
+    },
+    {
+      "year": 2016,
+      "product": "Tofu",
+      "revenue": 192465.65
+    },
+    {
+      "year": 2016,
+      "product": "Tourti\u00e8re",
+      "revenue": 308311.95
+    },
+    {
+      "year": 2016,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 343515.33
+    },
+    {
+      "year": 2016,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 754738.13
+    },
+    {
+      "year": 2016,
+      "product": "Valkoinen suklaa",
+      "revenue": 573519.57
+    },
+    {
+      "year": 2016,
+      "product": "Vegie-spread",
+      "revenue": 348466.13
+    },
+    {
+      "year": 2016,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 1014208.82
+    },
+    {
+      "year": 2016,
+      "product": "Zaanse koeken",
+      "revenue": 496853.58
+    },
+    {
+      "year": 2017,
+      "product": "Alice Mutton",
+      "revenue": 665422.0
+    },
+    {
+      "year": 2017,
+      "product": "Aniseed Syrup",
+      "revenue": 158035.34
+    },
+    {
+      "year": 2017,
+      "product": "Boston Crab Meat",
+      "revenue": 377069.14
+    },
+    {
+      "year": 2017,
+      "product": "Camembert Pierrot",
+      "revenue": 503692.34
+    },
+    {
+      "year": 2017,
+      "product": "Carnarvon Tigers",
+      "revenue": 510485.39
+    },
+    {
+      "year": 2017,
+      "product": "Chai",
+      "revenue": 155438.77
+    },
+    {
+      "year": 2017,
+      "product": "Chang",
+      "revenue": 183622.39
+    },
+    {
+      "year": 2017,
+      "product": "Chartreuse verte",
+      "revenue": 173790.32
+    },
+    {
+      "year": 2017,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 402637.56
+    },
+    {
+      "year": 2017,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 78000.17
+    },
+    {
+      "year": 2017,
+      "product": "Chocolade",
+      "revenue": 96200.04
+    },
+    {
+      "year": 2017,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 259335.61
+    },
+    {
+      "year": 2017,
+      "product": "Escargots de Bourgogne",
+      "revenue": 591302.98
+    },
+    {
+      "year": 2017,
+      "product": "Filo Mix",
+      "revenue": 685462.1
+    },
+    {
+      "year": 2017,
+      "product": "Fl\u00f8temysost",
+      "revenue": 802080.2
+    },
+    {
+      "year": 2017,
+      "product": "Geitost",
+      "revenue": 858962.3
+    },
+    {
+      "year": 2017,
+      "product": "Genen Shouyu",
+      "revenue": 217859.64
+    },
+    {
+      "year": 2017,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 382740.39
+    },
+    {
+      "year": 2017,
+      "product": "Gorgonzola Telino",
+      "revenue": 382706.22
+    },
+    {
+      "year": 2017,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 478312.82
+    },
+    {
+      "year": 2017,
+      "product": "Gravad lax",
+      "revenue": 213682.5
+    },
+    {
+      "year": 2017,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 584161.56
+    },
+    {
+      "year": 2017,
+      "product": "Gudbrandsdalsost",
+      "revenue": 794819.0
+    },
+    {
+      "year": 2017,
+      "product": "Gula Malacca",
+      "revenue": 534231.25
+    },
+    {
+      "year": 2017,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 587761.12
+    },
+    {
+      "year": 2017,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 662608.6
+    },
+    {
+      "year": 2017,
+      "product": "Ikura",
+      "revenue": 684752.21
+    },
+    {
+      "year": 2017,
+      "product": "Inlagd Sill",
+      "revenue": 416769.45
+    },
+    {
+      "year": 2017,
+      "product": "Ipoh Coffee",
+      "revenue": 326159.72
+    },
+    {
+      "year": 2017,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 181662.8
+    },
+    {
+      "year": 2017,
+      "product": "Konbu",
+      "revenue": 484762.15
+    },
+    {
+      "year": 2017,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 847964.23
+    },
+    {
+      "year": 2017,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 814758.15
+    },
+    {
+      "year": 2017,
+      "product": "Longlife Tofu",
+      "revenue": 387572.8
+    },
+    {
+      "year": 2017,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 502120.67
+    },
+    {
+      "year": 2017,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 316867.37
+    },
+    {
+      "year": 2017,
+      "product": "Manjimup Dried Apples",
+      "revenue": 787595.86
+    },
+    {
+      "year": 2017,
+      "product": "Mascarpone Fabioli",
+      "revenue": 188995.52
+    },
+    {
+      "year": 2017,
+      "product": "Maxilaku",
+      "revenue": 198495.9
+    },
+    {
+      "year": 2017,
+      "product": "Mishi Kobe Niku",
+      "revenue": 722953.58
+    },
+    {
+      "year": 2017,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 341346.39
+    },
+    {
+      "year": 2017,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 447981.43
+    },
+    {
+      "year": 2017,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 317728.47
+    },
+    {
+      "year": 2017,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 59798.18
+    },
+    {
+      "year": 2017,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 393803.28
+    },
+    {
+      "year": 2017,
+      "product": "Outback Lager",
+      "revenue": 699609.93
+    },
+    {
+      "year": 2017,
+      "product": "Pavlova",
+      "revenue": 141467.45
+    },
+    {
+      "year": 2017,
+      "product": "Perth Pasties",
+      "revenue": 864970.93
+    },
+    {
+      "year": 2017,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 526072.93
+    },
+    {
+      "year": 2017,
+      "product": "Queso Cabrales",
+      "revenue": 646231.21
+    },
+    {
+      "year": 2017,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 825864.22
+    },
+    {
+      "year": 2017,
+      "product": "Raclette Courdavault",
+      "revenue": 510774.34
+    },
+    {
+      "year": 2017,
+      "product": "Ravioli Angelo",
+      "revenue": 747953.53
+    },
+    {
+      "year": 2017,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 962810.97
+    },
+    {
+      "year": 2017,
+      "product": "Rogede sild",
+      "revenue": 92918.97
+    },
+    {
+      "year": 2017,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 741165.02
+    },
+    {
+      "year": 2017,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 177330.4
+    },
+    {
+      "year": 2017,
+      "product": "Sasquatch Ale",
+      "revenue": 191342.81
+    },
+    {
+      "year": 2017,
+      "product": "Schoggi Schokolade",
+      "revenue": 228945.94
+    },
+    {
+      "year": 2017,
+      "product": "Scottish Longbreads",
+      "revenue": 428742.4
+    },
+    {
+      "year": 2017,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 702525.55
+    },
+    {
+      "year": 2017,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 391011.97
+    },
+    {
+      "year": 2017,
+      "product": "Sir Rodney's Scones",
+      "revenue": 491099.31
+    },
+    {
+      "year": 2017,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 106312.56
+    },
+    {
+      "year": 2017,
+      "product": "Spegesild",
+      "revenue": 114845.6
+    },
+    {
+      "year": 2017,
+      "product": "Steeleye Stout",
+      "revenue": 1151302.14
+    },
+    {
+      "year": 2017,
+      "product": "Tarte au sucre",
+      "revenue": 625886.4
+    },
+    {
+      "year": 2017,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 486501.36
+    },
+    {
+      "year": 2017,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1001269.82
+    },
+    {
+      "year": 2017,
+      "product": "Tofu",
+      "revenue": 202974.59
+    },
+    {
+      "year": 2017,
+      "product": "Tourti\u00e8re",
+      "revenue": 287098.21
+    },
+    {
+      "year": 2017,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 384716.93
+    },
+    {
+      "year": 2017,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 719036.41
+    },
+    {
+      "year": 2017,
+      "product": "Valkoinen suklaa",
+      "revenue": 518600.87
+    },
+    {
+      "year": 2017,
+      "product": "Vegie-spread",
+      "revenue": 327090.73
+    },
+    {
+      "year": 2017,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 912068.25
+    },
+    {
+      "year": 2017,
+      "product": "Zaanse koeken",
+      "revenue": 511326.34
+    },
+    {
+      "year": 2018,
+      "product": "Alice Mutton",
+      "revenue": 681287.39
+    },
+    {
+      "year": 2018,
+      "product": "Aniseed Syrup",
+      "revenue": 171817.28
+    },
+    {
+      "year": 2018,
+      "product": "Boston Crab Meat",
+      "revenue": 444119.77
+    },
+    {
+      "year": 2018,
+      "product": "Camembert Pierrot",
+      "revenue": 482978.19
+    },
+    {
+      "year": 2018,
+      "product": "Carnarvon Tigers",
+      "revenue": 500962.74
+    },
+    {
+      "year": 2018,
+      "product": "Chai",
+      "revenue": 172049.16
+    },
+    {
+      "year": 2018,
+      "product": "Chang",
+      "revenue": 193930.2
+    },
+    {
+      "year": 2018,
+      "product": "Chartreuse verte",
+      "revenue": 179716.8
+    },
+    {
+      "year": 2018,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 424459.69
+    },
+    {
+      "year": 2018,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 78094.34
+    },
+    {
+      "year": 2018,
+      "product": "Chocolade",
+      "revenue": 104608.49
+    },
+    {
+      "year": 2018,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 259223.48
+    },
+    {
+      "year": 2018,
+      "product": "Escargots de Bourgogne",
+      "revenue": 588522.97
+    },
+    {
+      "year": 2018,
+      "product": "Filo Mix",
+      "revenue": 698876.72
+    },
+    {
+      "year": 2018,
+      "product": "Fl\u00f8temysost",
+      "revenue": 833928.67
+    },
+    {
+      "year": 2018,
+      "product": "Geitost",
+      "revenue": 921194.46
+    },
+    {
+      "year": 2018,
+      "product": "Genen Shouyu",
+      "revenue": 243495.13
+    },
+    {
+      "year": 2018,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 408644.5
+    },
+    {
+      "year": 2018,
+      "product": "Gorgonzola Telino",
+      "revenue": 391598.87
+    },
+    {
+      "year": 2018,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 458804.0
+    },
+    {
+      "year": 2018,
+      "product": "Gravad lax",
+      "revenue": 209444.4
+    },
+    {
+      "year": 2018,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 624284.59
+    },
+    {
+      "year": 2018,
+      "product": "Gudbrandsdalsost",
+      "revenue": 843230.11
+    },
+    {
+      "year": 2018,
+      "product": "Gula Malacca",
+      "revenue": 546578.32
+    },
+    {
+      "year": 2018,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 608263.0
+    },
+    {
+      "year": 2018,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 678435.62
+    },
+    {
+      "year": 2018,
+      "product": "Ikura",
+      "revenue": 647378.4
+    },
+    {
+      "year": 2018,
+      "product": "Inlagd Sill",
+      "revenue": 359305.1
+    },
+    {
+      "year": 2018,
+      "product": "Ipoh Coffee",
+      "revenue": 333809.18
+    },
+    {
+      "year": 2018,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 162519.65
+    },
+    {
+      "year": 2018,
+      "product": "Konbu",
+      "revenue": 465580.05
+    },
+    {
+      "year": 2018,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 806573.31
+    },
+    {
+      "year": 2018,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 833683.68
+    },
+    {
+      "year": 2018,
+      "product": "Longlife Tofu",
+      "revenue": 414975.58
+    },
+    {
+      "year": 2018,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 520203.26
+    },
+    {
+      "year": 2018,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 350064.93
+    },
+    {
+      "year": 2018,
+      "product": "Manjimup Dried Apples",
+      "revenue": 778965.31
+    },
+    {
+      "year": 2018,
+      "product": "Mascarpone Fabioli",
+      "revenue": 181977.92
+    },
+    {
+      "year": 2018,
+      "product": "Maxilaku",
+      "revenue": 198434.73
+    },
+    {
+      "year": 2018,
+      "product": "Mishi Kobe Niku",
+      "revenue": 706394.39
+    },
+    {
+      "year": 2018,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 354604.31
+    },
+    {
+      "year": 2018,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 508789.92
+    },
+    {
+      "year": 2018,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 333680.06
+    },
+    {
+      "year": 2018,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 58081.13
+    },
+    {
+      "year": 2018,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 369402.68
+    },
+    {
+      "year": 2018,
+      "product": "Outback Lager",
+      "revenue": 696619.98
+    },
+    {
+      "year": 2018,
+      "product": "Pavlova",
+      "revenue": 152955.24
+    },
+    {
+      "year": 2018,
+      "product": "Perth Pasties",
+      "revenue": 910059.83
+    },
+    {
+      "year": 2018,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 542217.09
+    },
+    {
+      "year": 2018,
+      "product": "Queso Cabrales",
+      "revenue": 639139.96
+    },
+    {
+      "year": 2018,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 843271.17
+    },
+    {
+      "year": 2018,
+      "product": "Raclette Courdavault",
+      "revenue": 574752.07
+    },
+    {
+      "year": 2018,
+      "product": "Ravioli Angelo",
+      "revenue": 785712.06
+    },
+    {
+      "year": 2018,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 964516.0
+    },
+    {
+      "year": 2018,
+      "product": "Rogede sild",
+      "revenue": 92791.43
+    },
+    {
+      "year": 2018,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 729036.1
+    },
+    {
+      "year": 2018,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 177014.59
+    },
+    {
+      "year": 2018,
+      "product": "Sasquatch Ale",
+      "revenue": 192469.98
+    },
+    {
+      "year": 2018,
+      "product": "Schoggi Schokolade",
+      "revenue": 236880.29
+    },
+    {
+      "year": 2018,
+      "product": "Scottish Longbreads",
+      "revenue": 485441.36
+    },
+    {
+      "year": 2018,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 746385.24
+    },
+    {
+      "year": 2018,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 410388.85
+    },
+    {
+      "year": 2018,
+      "product": "Sir Rodney's Scones",
+      "revenue": 506531.7
+    },
+    {
+      "year": 2018,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 114013.48
+    },
+    {
+      "year": 2018,
+      "product": "Spegesild",
+      "revenue": 131964.66
+    },
+    {
+      "year": 2018,
+      "product": "Steeleye Stout",
+      "revenue": 1154798.98
+    },
+    {
+      "year": 2018,
+      "product": "Tarte au sucre",
+      "revenue": 553636.62
+    },
+    {
+      "year": 2018,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 500686.37
+    },
+    {
+      "year": 2018,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1055664.33
+    },
+    {
+      "year": 2018,
+      "product": "Tofu",
+      "revenue": 198302.68
+    },
+    {
+      "year": 2018,
+      "product": "Tourti\u00e8re",
+      "revenue": 322353.48
+    },
+    {
+      "year": 2018,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 365208.95
+    },
+    {
+      "year": 2018,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 760733.99
+    },
+    {
+      "year": 2018,
+      "product": "Valkoinen suklaa",
+      "revenue": 500834.69
+    },
+    {
+      "year": 2018,
+      "product": "Vegie-spread",
+      "revenue": 340855.65
+    },
+    {
+      "year": 2018,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 979535.34
+    },
+    {
+      "year": 2018,
+      "product": "Zaanse koeken",
+      "revenue": 542153.21
+    },
+    {
+      "year": 2019,
+      "product": "Alice Mutton",
+      "revenue": 596275.32
+    },
+    {
+      "year": 2019,
+      "product": "Aniseed Syrup",
+      "revenue": 169009.07
+    },
+    {
+      "year": 2019,
+      "product": "Boston Crab Meat",
+      "revenue": 405867.0
+    },
+    {
+      "year": 2019,
+      "product": "Camembert Pierrot",
+      "revenue": 497106.43
+    },
+    {
+      "year": 2019,
+      "product": "Carnarvon Tigers",
+      "revenue": 526774.94
+    },
+    {
+      "year": 2019,
+      "product": "Chai",
+      "revenue": 158020.73
+    },
+    {
+      "year": 2019,
+      "product": "Chang",
+      "revenue": 181117.09
+    },
+    {
+      "year": 2019,
+      "product": "Chartreuse verte",
+      "revenue": 180103.73
+    },
+    {
+      "year": 2019,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 409279.85
+    },
+    {
+      "year": 2019,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 75770.56
+    },
+    {
+      "year": 2019,
+      "product": "Chocolade",
+      "revenue": 96960.02
+    },
+    {
+      "year": 2019,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 254973.0
+    },
+    {
+      "year": 2019,
+      "product": "Escargots de Bourgogne",
+      "revenue": 567396.43
+    },
+    {
+      "year": 2019,
+      "product": "Filo Mix",
+      "revenue": 695309.05
+    },
+    {
+      "year": 2019,
+      "product": "Fl\u00f8temysost",
+      "revenue": 854310.5
+    },
+    {
+      "year": 2019,
+      "product": "Geitost",
+      "revenue": 907528.51
+    },
+    {
+      "year": 2019,
+      "product": "Genen Shouyu",
+      "revenue": 236109.12
+    },
+    {
+      "year": 2019,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 352092.37
+    },
+    {
+      "year": 2019,
+      "product": "Gorgonzola Telino",
+      "revenue": 368282.53
+    },
+    {
+      "year": 2019,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 484324.01
+    },
+    {
+      "year": 2019,
+      "product": "Gravad lax",
+      "revenue": 221964.28
+    },
+    {
+      "year": 2019,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 576642.21
+    },
+    {
+      "year": 2019,
+      "product": "Gudbrandsdalsost",
+      "revenue": 791954.94
+    },
+    {
+      "year": 2019,
+      "product": "Gula Malacca",
+      "revenue": 451377.2
+    },
+    {
+      "year": 2019,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 669282.96
+    },
+    {
+      "year": 2019,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 654277.67
+    },
+    {
+      "year": 2019,
+      "product": "Ikura",
+      "revenue": 625557.72
+    },
+    {
+      "year": 2019,
+      "product": "Inlagd Sill",
+      "revenue": 386784.54
+    },
+    {
+      "year": 2019,
+      "product": "Ipoh Coffee",
+      "revenue": 324317.12
+    },
+    {
+      "year": 2019,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 174881.47
+    },
+    {
+      "year": 2019,
+      "product": "Konbu",
+      "revenue": 469737.62
+    },
+    {
+      "year": 2019,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 804766.86
+    },
+    {
+      "year": 2019,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 864193.05
+    },
+    {
+      "year": 2019,
+      "product": "Longlife Tofu",
+      "revenue": 383261.82
+    },
+    {
+      "year": 2019,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 524026.73
+    },
+    {
+      "year": 2019,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 327420.31
+    },
+    {
+      "year": 2019,
+      "product": "Manjimup Dried Apples",
+      "revenue": 812478.66
+    },
+    {
+      "year": 2019,
+      "product": "Mascarpone Fabioli",
+      "revenue": 182910.82
+    },
+    {
+      "year": 2019,
+      "product": "Maxilaku",
+      "revenue": 184778.02
+    },
+    {
+      "year": 2019,
+      "product": "Mishi Kobe Niku",
+      "revenue": 663493.25
+    },
+    {
+      "year": 2019,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 358277.39
+    },
+    {
+      "year": 2019,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 494531.41
+    },
+    {
+      "year": 2019,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 294873.22
+    },
+    {
+      "year": 2019,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 59705.51
+    },
+    {
+      "year": 2019,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 423671.89
+    },
+    {
+      "year": 2019,
+      "product": "Outback Lager",
+      "revenue": 686467.8
+    },
+    {
+      "year": 2019,
+      "product": "Pavlova",
+      "revenue": 161570.9
+    },
+    {
+      "year": 2019,
+      "product": "Perth Pasties",
+      "revenue": 791258.88
+    },
+    {
+      "year": 2019,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 519588.98
+    },
+    {
+      "year": 2019,
+      "product": "Queso Cabrales",
+      "revenue": 675731.65
+    },
+    {
+      "year": 2019,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 862771.11
+    },
+    {
+      "year": 2019,
+      "product": "Raclette Courdavault",
+      "revenue": 533600.06
+    },
+    {
+      "year": 2019,
+      "product": "Ravioli Angelo",
+      "revenue": 757127.27
+    },
+    {
+      "year": 2019,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 1017641.86
+    },
+    {
+      "year": 2019,
+      "product": "Rogede sild",
+      "revenue": 95065.41
+    },
+    {
+      "year": 2019,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 722649.72
+    },
+    {
+      "year": 2019,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 188270.87
+    },
+    {
+      "year": 2019,
+      "product": "Sasquatch Ale",
+      "revenue": 190508.39
+    },
+    {
+      "year": 2019,
+      "product": "Schoggi Schokolade",
+      "revenue": 265782.4
+    },
+    {
+      "year": 2019,
+      "product": "Scottish Longbreads",
+      "revenue": 422526.71
+    },
+    {
+      "year": 2019,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 802215.43
+    },
+    {
+      "year": 2019,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 399216.59
+    },
+    {
+      "year": 2019,
+      "product": "Sir Rodney's Scones",
+      "revenue": 491295.26
+    },
+    {
+      "year": 2019,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 106948.29
+    },
+    {
+      "year": 2019,
+      "product": "Spegesild",
+      "revenue": 113147.69
+    },
+    {
+      "year": 2019,
+      "product": "Steeleye Stout",
+      "revenue": 1150859.71
+    },
+    {
+      "year": 2019,
+      "product": "Tarte au sucre",
+      "revenue": 523278.78
+    },
+    {
+      "year": 2019,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 453526.44
+    },
+    {
+      "year": 2019,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 973932.12
+    },
+    {
+      "year": 2019,
+      "product": "Tofu",
+      "revenue": 197967.2
+    },
+    {
+      "year": 2019,
+      "product": "Tourti\u00e8re",
+      "revenue": 291157.58
+    },
+    {
+      "year": 2019,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 345966.94
+    },
+    {
+      "year": 2019,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 838943.96
+    },
+    {
+      "year": 2019,
+      "product": "Valkoinen suklaa",
+      "revenue": 582428.42
+    },
+    {
+      "year": 2019,
+      "product": "Vegie-spread",
+      "revenue": 339147.85
+    },
+    {
+      "year": 2019,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 967571.27
+    },
+    {
+      "year": 2019,
+      "product": "Zaanse koeken",
+      "revenue": 472952.59
+    },
+    {
+      "year": 2020,
+      "product": "Alice Mutton",
+      "revenue": 666343.78
+    },
+    {
+      "year": 2020,
+      "product": "Aniseed Syrup",
+      "revenue": 156008.3
+    },
+    {
+      "year": 2020,
+      "product": "Boston Crab Meat",
+      "revenue": 357656.22
+    },
+    {
+      "year": 2020,
+      "product": "Camembert Pierrot",
+      "revenue": 486238.34
+    },
+    {
+      "year": 2020,
+      "product": "Carnarvon Tigers",
+      "revenue": 553264.97
+    },
+    {
+      "year": 2020,
+      "product": "Chai",
+      "revenue": 171734.52
+    },
+    {
+      "year": 2020,
+      "product": "Chang",
+      "revenue": 193412.47
+    },
+    {
+      "year": 2020,
+      "product": "Chartreuse verte",
+      "revenue": 167425.19
+    },
+    {
+      "year": 2020,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 401094.17
+    },
+    {
+      "year": 2020,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 78440.75
+    },
+    {
+      "year": 2020,
+      "product": "Chocolade",
+      "revenue": 102500.89
+    },
+    {
+      "year": 2020,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 271044.41
+    },
+    {
+      "year": 2020,
+      "product": "Escargots de Bourgogne",
+      "revenue": 573167.9
+    },
+    {
+      "year": 2020,
+      "product": "Filo Mix",
+      "revenue": 706654.32
+    },
+    {
+      "year": 2020,
+      "product": "Fl\u00f8temysost",
+      "revenue": 817867.56
+    },
+    {
+      "year": 2020,
+      "product": "Geitost",
+      "revenue": 995036.04
+    },
+    {
+      "year": 2020,
+      "product": "Genen Shouyu",
+      "revenue": 245208.99
+    },
+    {
+      "year": 2020,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 389490.57
+    },
+    {
+      "year": 2020,
+      "product": "Gorgonzola Telino",
+      "revenue": 387511.54
+    },
+    {
+      "year": 2020,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 504807.03
+    },
+    {
+      "year": 2020,
+      "product": "Gravad lax",
+      "revenue": 216150.2
+    },
+    {
+      "year": 2020,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 632800.38
+    },
+    {
+      "year": 2020,
+      "product": "Gudbrandsdalsost",
+      "revenue": 819976.42
+    },
+    {
+      "year": 2020,
+      "product": "Gula Malacca",
+      "revenue": 491177.57
+    },
+    {
+      "year": 2020,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 660504.55
+    },
+    {
+      "year": 2020,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 685224.54
+    },
+    {
+      "year": 2020,
+      "product": "Ikura",
+      "revenue": 633453.26
+    },
+    {
+      "year": 2020,
+      "product": "Inlagd Sill",
+      "revenue": 458379.24
+    },
+    {
+      "year": 2020,
+      "product": "Ipoh Coffee",
+      "revenue": 320286.84
+    },
+    {
+      "year": 2020,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 202233.15
+    },
+    {
+      "year": 2020,
+      "product": "Konbu",
+      "revenue": 462946.24
+    },
+    {
+      "year": 2020,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 829279.12
+    },
+    {
+      "year": 2020,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 842804.28
+    },
+    {
+      "year": 2020,
+      "product": "Longlife Tofu",
+      "revenue": 396769.84
+    },
+    {
+      "year": 2020,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 506400.82
+    },
+    {
+      "year": 2020,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 353955.49
+    },
+    {
+      "year": 2020,
+      "product": "Manjimup Dried Apples",
+      "revenue": 768578.56
+    },
+    {
+      "year": 2020,
+      "product": "Mascarpone Fabioli",
+      "revenue": 182229.44
+    },
+    {
+      "year": 2020,
+      "product": "Maxilaku",
+      "revenue": 181379.66
+    },
+    {
+      "year": 2020,
+      "product": "Mishi Kobe Niku",
+      "revenue": 766328.36
+    },
+    {
+      "year": 2020,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 365379.28
+    },
+    {
+      "year": 2020,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 494248.86
+    },
+    {
+      "year": 2020,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 312504.87
+    },
+    {
+      "year": 2020,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 55539.42
+    },
+    {
+      "year": 2020,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 409291.2
+    },
+    {
+      "year": 2020,
+      "product": "Outback Lager",
+      "revenue": 751209.01
+    },
+    {
+      "year": 2020,
+      "product": "Pavlova",
+      "revenue": 138737.12
+    },
+    {
+      "year": 2020,
+      "product": "Perth Pasties",
+      "revenue": 843784.51
+    },
+    {
+      "year": 2020,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 505495.48
+    },
+    {
+      "year": 2020,
+      "product": "Queso Cabrales",
+      "revenue": 649488.8
+    },
+    {
+      "year": 2020,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 889328.28
+    },
+    {
+      "year": 2020,
+      "product": "Raclette Courdavault",
+      "revenue": 539973.79
+    },
+    {
+      "year": 2020,
+      "product": "Ravioli Angelo",
+      "revenue": 734647.78
+    },
+    {
+      "year": 2020,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 995927.02
+    },
+    {
+      "year": 2020,
+      "product": "Rogede sild",
+      "revenue": 95593.82
+    },
+    {
+      "year": 2020,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 707909.49
+    },
+    {
+      "year": 2020,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 187724.46
+    },
+    {
+      "year": 2020,
+      "product": "Sasquatch Ale",
+      "revenue": 193269.98
+    },
+    {
+      "year": 2020,
+      "product": "Schoggi Schokolade",
+      "revenue": 244894.6
+    },
+    {
+      "year": 2020,
+      "product": "Scottish Longbreads",
+      "revenue": 456150.37
+    },
+    {
+      "year": 2020,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 810490.79
+    },
+    {
+      "year": 2020,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 402013.39
+    },
+    {
+      "year": 2020,
+      "product": "Sir Rodney's Scones",
+      "revenue": 497325.35
+    },
+    {
+      "year": 2020,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 114191.84
+    },
+    {
+      "year": 2020,
+      "product": "Spegesild",
+      "revenue": 126325.43
+    },
+    {
+      "year": 2020,
+      "product": "Steeleye Stout",
+      "revenue": 1211958.66
+    },
+    {
+      "year": 2020,
+      "product": "Tarte au sucre",
+      "revenue": 614369.68
+    },
+    {
+      "year": 2020,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 493689.06
+    },
+    {
+      "year": 2020,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1032533.03
+    },
+    {
+      "year": 2020,
+      "product": "Tofu",
+      "revenue": 207395.47
+    },
+    {
+      "year": 2020,
+      "product": "Tourti\u00e8re",
+      "revenue": 307057.24
+    },
+    {
+      "year": 2020,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 381197.08
+    },
+    {
+      "year": 2020,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 778003.9
+    },
+    {
+      "year": 2020,
+      "product": "Valkoinen suklaa",
+      "revenue": 548300.92
+    },
+    {
+      "year": 2020,
+      "product": "Vegie-spread",
+      "revenue": 351154.94
+    },
+    {
+      "year": 2020,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 898598.07
+    },
+    {
+      "year": 2020,
+      "product": "Zaanse koeken",
+      "revenue": 507654.68
+    },
+    {
+      "year": 2021,
+      "product": "Alice Mutton",
+      "revenue": 652537.07
+    },
+    {
+      "year": 2021,
+      "product": "Aniseed Syrup",
+      "revenue": 174359.18
+    },
+    {
+      "year": 2021,
+      "product": "Boston Crab Meat",
+      "revenue": 422388.26
+    },
+    {
+      "year": 2021,
+      "product": "Camembert Pierrot",
+      "revenue": 469799.07
+    },
+    {
+      "year": 2021,
+      "product": "Carnarvon Tigers",
+      "revenue": 542957.22
+    },
+    {
+      "year": 2021,
+      "product": "Chai",
+      "revenue": 159608.31
+    },
+    {
+      "year": 2021,
+      "product": "Chang",
+      "revenue": 193372.19
+    },
+    {
+      "year": 2021,
+      "product": "Chartreuse verte",
+      "revenue": 181219.43
+    },
+    {
+      "year": 2021,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 361928.59
+    },
+    {
+      "year": 2021,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 72505.82
+    },
+    {
+      "year": 2021,
+      "product": "Chocolade",
+      "revenue": 102779.04
+    },
+    {
+      "year": 2021,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 251017.91
+    },
+    {
+      "year": 2021,
+      "product": "Escargots de Bourgogne",
+      "revenue": 641796.86
+    },
+    {
+      "year": 2021,
+      "product": "Filo Mix",
+      "revenue": 666386.02
+    },
+    {
+      "year": 2021,
+      "product": "Fl\u00f8temysost",
+      "revenue": 868058.59
+    },
+    {
+      "year": 2021,
+      "product": "Geitost",
+      "revenue": 870406.45
+    },
+    {
+      "year": 2021,
+      "product": "Genen Shouyu",
+      "revenue": 233887.29
+    },
+    {
+      "year": 2021,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 405792.72
+    },
+    {
+      "year": 2021,
+      "product": "Gorgonzola Telino",
+      "revenue": 365021.54
+    },
+    {
+      "year": 2021,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 474351.36
+    },
+    {
+      "year": 2021,
+      "product": "Gravad lax",
+      "revenue": 247138.53
+    },
+    {
+      "year": 2021,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 631074.91
+    },
+    {
+      "year": 2021,
+      "product": "Gudbrandsdalsost",
+      "revenue": 734304.65
+    },
+    {
+      "year": 2021,
+      "product": "Gula Malacca",
+      "revenue": 479554.3
+    },
+    {
+      "year": 2021,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 657115.07
+    },
+    {
+      "year": 2021,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 686780.11
+    },
+    {
+      "year": 2021,
+      "product": "Ikura",
+      "revenue": 630200.71
+    },
+    {
+      "year": 2021,
+      "product": "Inlagd Sill",
+      "revenue": 410319.26
+    },
+    {
+      "year": 2021,
+      "product": "Ipoh Coffee",
+      "revenue": 339334.76
+    },
+    {
+      "year": 2021,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 195084.27
+    },
+    {
+      "year": 2021,
+      "product": "Konbu",
+      "revenue": 453311.46
+    },
+    {
+      "year": 2021,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 797183.72
+    },
+    {
+      "year": 2021,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 798512.13
+    },
+    {
+      "year": 2021,
+      "product": "Longlife Tofu",
+      "revenue": 348378.5
+    },
+    {
+      "year": 2021,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 423005.31
+    },
+    {
+      "year": 2021,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 299773.52
+    },
+    {
+      "year": 2021,
+      "product": "Manjimup Dried Apples",
+      "revenue": 787973.65
+    },
+    {
+      "year": 2021,
+      "product": "Mascarpone Fabioli",
+      "revenue": 189071.33
+    },
+    {
+      "year": 2021,
+      "product": "Maxilaku",
+      "revenue": 199122.69
+    },
+    {
+      "year": 2021,
+      "product": "Mishi Kobe Niku",
+      "revenue": 743706.13
+    },
+    {
+      "year": 2021,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 349492.09
+    },
+    {
+      "year": 2021,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 469301.33
+    },
+    {
+      "year": 2021,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 304399.17
+    },
+    {
+      "year": 2021,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 56977.33
+    },
+    {
+      "year": 2021,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 410907.16
+    },
+    {
+      "year": 2021,
+      "product": "Outback Lager",
+      "revenue": 720241.33
+    },
+    {
+      "year": 2021,
+      "product": "Pavlova",
+      "revenue": 157570.3
+    },
+    {
+      "year": 2021,
+      "product": "Perth Pasties",
+      "revenue": 824806.04
+    },
+    {
+      "year": 2021,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 482858.64
+    },
+    {
+      "year": 2021,
+      "product": "Queso Cabrales",
+      "revenue": 609728.68
+    },
+    {
+      "year": 2021,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 838282.18
+    },
+    {
+      "year": 2021,
+      "product": "Raclette Courdavault",
+      "revenue": 524376.6
+    },
+    {
+      "year": 2021,
+      "product": "Ravioli Angelo",
+      "revenue": 745159.99
+    },
+    {
+      "year": 2021,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 1056482.48
+    },
+    {
+      "year": 2021,
+      "product": "Rogede sild",
+      "revenue": 101712.72
+    },
+    {
+      "year": 2021,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 684412.57
+    },
+    {
+      "year": 2021,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 190364.9
+    },
+    {
+      "year": 2021,
+      "product": "Sasquatch Ale",
+      "revenue": 178224.73
+    },
+    {
+      "year": 2021,
+      "product": "Schoggi Schokolade",
+      "revenue": 250728.59
+    },
+    {
+      "year": 2021,
+      "product": "Scottish Longbreads",
+      "revenue": 480504.55
+    },
+    {
+      "year": 2021,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 742453.75
+    },
+    {
+      "year": 2021,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 417625.57
+    },
+    {
+      "year": 2021,
+      "product": "Sir Rodney's Scones",
+      "revenue": 496753.16
+    },
+    {
+      "year": 2021,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 104374.65
+    },
+    {
+      "year": 2021,
+      "product": "Spegesild",
+      "revenue": 125850.63
+    },
+    {
+      "year": 2021,
+      "product": "Steeleye Stout",
+      "revenue": 1163731.44
+    },
+    {
+      "year": 2021,
+      "product": "Tarte au sucre",
+      "revenue": 548758.47
+    },
+    {
+      "year": 2021,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 439404.91
+    },
+    {
+      "year": 2021,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 925754.66
+    },
+    {
+      "year": 2021,
+      "product": "Tofu",
+      "revenue": 201125.43
+    },
+    {
+      "year": 2021,
+      "product": "Tourti\u00e8re",
+      "revenue": 307973.29
+    },
+    {
+      "year": 2021,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 341352.36
+    },
+    {
+      "year": 2021,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 757587.07
+    },
+    {
+      "year": 2021,
+      "product": "Valkoinen suklaa",
+      "revenue": 521519.78
+    },
+    {
+      "year": 2021,
+      "product": "Vegie-spread",
+      "revenue": 364692.32
+    },
+    {
+      "year": 2021,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 923052.41
+    },
+    {
+      "year": 2021,
+      "product": "Zaanse koeken",
+      "revenue": 484990.5
+    },
+    {
+      "year": 2022,
+      "product": "Alice Mutton",
+      "revenue": 630345.5
+    },
+    {
+      "year": 2022,
+      "product": "Aniseed Syrup",
+      "revenue": 166529.74
+    },
+    {
+      "year": 2022,
+      "product": "Boston Crab Meat",
+      "revenue": 376023.6
+    },
+    {
+      "year": 2022,
+      "product": "Camembert Pierrot",
+      "revenue": 482113.41
+    },
+    {
+      "year": 2022,
+      "product": "Carnarvon Tigers",
+      "revenue": 571568.49
+    },
+    {
+      "year": 2022,
+      "product": "Chai",
+      "revenue": 174489.46
+    },
+    {
+      "year": 2022,
+      "product": "Chang",
+      "revenue": 194876.89
+    },
+    {
+      "year": 2022,
+      "product": "Chartreuse verte",
+      "revenue": 171880.96
+    },
+    {
+      "year": 2022,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 411456.98
+    },
+    {
+      "year": 2022,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 78819.94
+    },
+    {
+      "year": 2022,
+      "product": "Chocolade",
+      "revenue": 111208.75
+    },
+    {
+      "year": 2022,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 273022.89
+    },
+    {
+      "year": 2022,
+      "product": "Escargots de Bourgogne",
+      "revenue": 585265.48
+    },
+    {
+      "year": 2022,
+      "product": "Filo Mix",
+      "revenue": 688166.93
+    },
+    {
+      "year": 2022,
+      "product": "Fl\u00f8temysost",
+      "revenue": 859977.93
+    },
+    {
+      "year": 2022,
+      "product": "Geitost",
+      "revenue": 980581.73
+    },
+    {
+      "year": 2022,
+      "product": "Genen Shouyu",
+      "revenue": 240495.16
+    },
+    {
+      "year": 2022,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 387625.57
+    },
+    {
+      "year": 2022,
+      "product": "Gorgonzola Telino",
+      "revenue": 379608.99
+    },
+    {
+      "year": 2022,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 500546.38
+    },
+    {
+      "year": 2022,
+      "product": "Gravad lax",
+      "revenue": 215073.87
+    },
+    {
+      "year": 2022,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 633387.95
+    },
+    {
+      "year": 2022,
+      "product": "Gudbrandsdalsost",
+      "revenue": 785316.1
+    },
+    {
+      "year": 2022,
+      "product": "Gula Malacca",
+      "revenue": 522519.28
+    },
+    {
+      "year": 2022,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 688604.79
+    },
+    {
+      "year": 2022,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 684426.02
+    },
+    {
+      "year": 2022,
+      "product": "Ikura",
+      "revenue": 694407.76
+    },
+    {
+      "year": 2022,
+      "product": "Inlagd Sill",
+      "revenue": 419987.05
+    },
+    {
+      "year": 2022,
+      "product": "Ipoh Coffee",
+      "revenue": 316815.71
+    },
+    {
+      "year": 2022,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 206359.96
+    },
+    {
+      "year": 2022,
+      "product": "Konbu",
+      "revenue": 515314.97
+    },
+    {
+      "year": 2022,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 852795.69
+    },
+    {
+      "year": 2022,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 782946.52
+    },
+    {
+      "year": 2022,
+      "product": "Longlife Tofu",
+      "revenue": 408508.16
+    },
+    {
+      "year": 2022,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 521436.43
+    },
+    {
+      "year": 2022,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 308275.73
+    },
+    {
+      "year": 2022,
+      "product": "Manjimup Dried Apples",
+      "revenue": 789838.33
+    },
+    {
+      "year": 2022,
+      "product": "Mascarpone Fabioli",
+      "revenue": 184180.39
+    },
+    {
+      "year": 2022,
+      "product": "Maxilaku",
+      "revenue": 192101.29
+    },
+    {
+      "year": 2022,
+      "product": "Mishi Kobe Niku",
+      "revenue": 677977.03
+    },
+    {
+      "year": 2022,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 373272.8
+    },
+    {
+      "year": 2022,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 496512.34
+    },
+    {
+      "year": 2022,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 333769.2
+    },
+    {
+      "year": 2022,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 63351.32
+    },
+    {
+      "year": 2022,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 422207.73
+    },
+    {
+      "year": 2022,
+      "product": "Outback Lager",
+      "revenue": 661473.62
+    },
+    {
+      "year": 2022,
+      "product": "Pavlova",
+      "revenue": 152840.25
+    },
+    {
+      "year": 2022,
+      "product": "Perth Pasties",
+      "revenue": 898368.08
+    },
+    {
+      "year": 2022,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 556007.74
+    },
+    {
+      "year": 2022,
+      "product": "Queso Cabrales",
+      "revenue": 650920.4
+    },
+    {
+      "year": 2022,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 758592.44
+    },
+    {
+      "year": 2022,
+      "product": "Raclette Courdavault",
+      "revenue": 552061.43
+    },
+    {
+      "year": 2022,
+      "product": "Ravioli Angelo",
+      "revenue": 775233.81
+    },
+    {
+      "year": 2022,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 1008397.62
+    },
+    {
+      "year": 2022,
+      "product": "Rogede sild",
+      "revenue": 103785.45
+    },
+    {
+      "year": 2022,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 712292.89
+    },
+    {
+      "year": 2022,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 182686.55
+    },
+    {
+      "year": 2022,
+      "product": "Sasquatch Ale",
+      "revenue": 194736.97
+    },
+    {
+      "year": 2022,
+      "product": "Schoggi Schokolade",
+      "revenue": 254867.82
+    },
+    {
+      "year": 2022,
+      "product": "Scottish Longbreads",
+      "revenue": 458847.05
+    },
+    {
+      "year": 2022,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 786972.62
+    },
+    {
+      "year": 2022,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 388637.49
+    },
+    {
+      "year": 2022,
+      "product": "Sir Rodney's Scones",
+      "revenue": 496871.46
+    },
+    {
+      "year": 2022,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 120161.36
+    },
+    {
+      "year": 2022,
+      "product": "Spegesild",
+      "revenue": 127697.78
+    },
+    {
+      "year": 2022,
+      "product": "Steeleye Stout",
+      "revenue": 1282811.99
+    },
+    {
+      "year": 2022,
+      "product": "Tarte au sucre",
+      "revenue": 571244.78
+    },
+    {
+      "year": 2022,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 483096.98
+    },
+    {
+      "year": 2022,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 933897.81
+    },
+    {
+      "year": 2022,
+      "product": "Tofu",
+      "revenue": 210019.89
+    },
+    {
+      "year": 2022,
+      "product": "Tourti\u00e8re",
+      "revenue": 294991.07
+    },
+    {
+      "year": 2022,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 352039.59
+    },
+    {
+      "year": 2022,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 764437.0
+    },
+    {
+      "year": 2022,
+      "product": "Valkoinen suklaa",
+      "revenue": 584946.03
+    },
+    {
+      "year": 2022,
+      "product": "Vegie-spread",
+      "revenue": 340974.59
+    },
+    {
+      "year": 2022,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 923204.77
+    },
+    {
+      "year": 2022,
+      "product": "Zaanse koeken",
+      "revenue": 539015.26
+    },
+    {
+      "year": 2023,
+      "product": "Alice Mutton",
+      "revenue": 652491.6
+    },
+    {
+      "year": 2023,
+      "product": "Aniseed Syrup",
+      "revenue": 165130.35
+    },
+    {
+      "year": 2023,
+      "product": "Boston Crab Meat",
+      "revenue": 415896.13
+    },
+    {
+      "year": 2023,
+      "product": "Camembert Pierrot",
+      "revenue": 469174.32
+    },
+    {
+      "year": 2023,
+      "product": "Carnarvon Tigers",
+      "revenue": 567650.63
+    },
+    {
+      "year": 2023,
+      "product": "Chai",
+      "revenue": 163876.7
+    },
+    {
+      "year": 2023,
+      "product": "Chang",
+      "revenue": 187752.64
+    },
+    {
+      "year": 2023,
+      "product": "Chartreuse verte",
+      "revenue": 168068.38
+    },
+    {
+      "year": 2023,
+      "product": "Chef Anton's Cajun Seasoning",
+      "revenue": 389169.7
+    },
+    {
+      "year": 2023,
+      "product": "Chef Anton's Gumbo Mix",
+      "revenue": 77480.06
+    },
+    {
+      "year": 2023,
+      "product": "Chocolade",
+      "revenue": 103812.86
+    },
+    {
+      "year": 2023,
+      "product": "C\u00f4te de Blaye",
+      "revenue": 268659.41
+    },
+    {
+      "year": 2023,
+      "product": "Escargots de Bourgogne",
+      "revenue": 563786.84
+    },
+    {
+      "year": 2023,
+      "product": "Filo Mix",
+      "revenue": 683452.13
+    },
+    {
+      "year": 2023,
+      "product": "Fl\u00f8temysost",
+      "revenue": 832200.2
+    },
+    {
+      "year": 2023,
+      "product": "Geitost",
+      "revenue": 885530.14
+    },
+    {
+      "year": 2023,
+      "product": "Genen Shouyu",
+      "revenue": 228721.97
+    },
+    {
+      "year": 2023,
+      "product": "Gnocchi di nonna Alice",
+      "revenue": 398409.88
+    },
+    {
+      "year": 2023,
+      "product": "Gorgonzola Telino",
+      "revenue": 335725.03
+    },
+    {
+      "year": 2023,
+      "product": "Grandma's Boysenberry Spread",
+      "revenue": 451084.79
+    },
+    {
+      "year": 2023,
+      "product": "Gravad lax",
+      "revenue": 223661.88
+    },
+    {
+      "year": 2023,
+      "product": "Guaran\u00e1 Fant\u00e1stica",
+      "revenue": 586993.41
+    },
+    {
+      "year": 2023,
+      "product": "Gudbrandsdalsost",
+      "revenue": 747115.91
+    },
+    {
+      "year": 2023,
+      "product": "Gula Malacca",
+      "revenue": 455708.23
+    },
+    {
+      "year": 2023,
+      "product": "Gumb\u00e4r Gummib\u00e4rchen",
+      "revenue": 660400.01
+    },
+    {
+      "year": 2023,
+      "product": "Gustaf's Kn\u00e4ckebr\u00f6d",
+      "revenue": 712557.9
+    },
+    {
+      "year": 2023,
+      "product": "Ikura",
+      "revenue": 650068.17
+    },
+    {
+      "year": 2023,
+      "product": "Inlagd Sill",
+      "revenue": 406367.93
+    },
+    {
+      "year": 2023,
+      "product": "Ipoh Coffee",
+      "revenue": 323106.1
+    },
+    {
+      "year": 2023,
+      "product": "Jack's New England Clam Chowder",
+      "revenue": 196786.96
+    },
+    {
+      "year": 2023,
+      "product": "Konbu",
+      "revenue": 426456.96
+    },
+    {
+      "year": 2023,
+      "product": "Lakkalik\u00f6\u00f6ri",
+      "revenue": 848641.22
+    },
+    {
+      "year": 2023,
+      "product": "Laughing Lumberjack Lager",
+      "revenue": 814068.33
+    },
+    {
+      "year": 2023,
+      "product": "Longlife Tofu",
+      "revenue": 381850.38
+    },
+    {
+      "year": 2023,
+      "product": "Louisiana Fiery Hot Pepper Sauce",
+      "revenue": 506771.7
+    },
+    {
+      "year": 2023,
+      "product": "Louisiana Hot Spiced Okra",
+      "revenue": 328788.28
+    },
+    {
+      "year": 2023,
+      "product": "Manjimup Dried Apples",
+      "revenue": 773873.66
+    },
+    {
+      "year": 2023,
+      "product": "Mascarpone Fabioli",
+      "revenue": 176058.38
+    },
+    {
+      "year": 2023,
+      "product": "Maxilaku",
+      "revenue": 190778.86
+    },
+    {
+      "year": 2023,
+      "product": "Mishi Kobe Niku",
+      "revenue": 703166.04
+    },
+    {
+      "year": 2023,
+      "product": "Mozzarella di Giovanni",
+      "revenue": 337502.71
+    },
+    {
+      "year": 2023,
+      "product": "Nord-Ost Matjeshering",
+      "revenue": 468646.78
+    },
+    {
+      "year": 2023,
+      "product": "Northwoods Cranberry Sauce",
+      "revenue": 330192.68
+    },
+    {
+      "year": 2023,
+      "product": "NuNuCa Nu\u00df-Nougat-Creme",
+      "revenue": 56662.18
+    },
+    {
+      "year": 2023,
+      "product": "Original Frankfurter gr\u00fcne So\u00dfe",
+      "revenue": 417056.54
+    },
+    {
+      "year": 2023,
+      "product": "Outback Lager",
+      "revenue": 632541.87
+    },
+    {
+      "year": 2023,
+      "product": "Pavlova",
+      "revenue": 137815.38
+    },
+    {
+      "year": 2023,
+      "product": "Perth Pasties",
+      "revenue": 875363.38
+    },
+    {
+      "year": 2023,
+      "product": "P\u00e2t\u00e9 chinois",
+      "revenue": 501555.97
+    },
+    {
+      "year": 2023,
+      "product": "Queso Cabrales",
+      "revenue": 690148.83
+    },
+    {
+      "year": 2023,
+      "product": "Queso Manchego La Pastora",
+      "revenue": 850326.73
+    },
+    {
+      "year": 2023,
+      "product": "Raclette Courdavault",
+      "revenue": 576749.51
+    },
+    {
+      "year": 2023,
+      "product": "Ravioli Angelo",
+      "revenue": 739556.54
+    },
+    {
+      "year": 2023,
+      "product": "Rh\u00f6nbr\u00e4u Klosterbier",
+      "revenue": 1003227.24
+    },
+    {
+      "year": 2023,
+      "product": "Rogede sild",
+      "revenue": 101738.15
+    },
+    {
+      "year": 2023,
+      "product": "R\u00f6d Kaviar",
+      "revenue": 690275.9
+    },
+    {
+      "year": 2023,
+      "product": "R\u00f6ssle Sauerkraut",
+      "revenue": 189488.03
+    },
+    {
+      "year": 2023,
+      "product": "Sasquatch Ale",
+      "revenue": 181318.2
+    },
+    {
+      "year": 2023,
+      "product": "Schoggi Schokolade",
+      "revenue": 236376.6
+    },
+    {
+      "year": 2023,
+      "product": "Scottish Longbreads",
+      "revenue": 441250.87
+    },
+    {
+      "year": 2023,
+      "product": "Singaporean Hokkien Fried Mee",
+      "revenue": 745220.21
+    },
+    {
+      "year": 2023,
+      "product": "Sir Rodney's Marmalade",
+      "revenue": 389340.14
+    },
+    {
+      "year": 2023,
+      "product": "Sir Rodney's Scones",
+      "revenue": 546587.74
+    },
+    {
+      "year": 2023,
+      "product": "Sirop d'\u00e9rable",
+      "revenue": 115643.23
+    },
+    {
+      "year": 2023,
+      "product": "Spegesild",
+      "revenue": 109673.56
+    },
+    {
+      "year": 2023,
+      "product": "Steeleye Stout",
+      "revenue": 1229259.15
+    },
+    {
+      "year": 2023,
+      "product": "Tarte au sucre",
+      "revenue": 572922.41
+    },
+    {
+      "year": 2023,
+      "product": "Teatime Chocolate Biscuits",
+      "revenue": 442900.85
+    },
+    {
+      "year": 2023,
+      "product": "Th\u00fcringer Rostbratwurst",
+      "revenue": 1007588.71
+    },
+    {
+      "year": 2023,
+      "product": "Tofu",
+      "revenue": 218524.67
+    },
+    {
+      "year": 2023,
+      "product": "Tourti\u00e8re",
+      "revenue": 284566.73
+    },
+    {
+      "year": 2023,
+      "product": "Tunnbr\u00f6d",
+      "revenue": 377105.38
+    },
+    {
+      "year": 2023,
+      "product": "Uncle Bob's Organic Dried Pears",
+      "revenue": 751984.61
+    },
+    {
+      "year": 2023,
+      "product": "Valkoinen suklaa",
+      "revenue": 579037.74
+    },
+    {
+      "year": 2023,
+      "product": "Vegie-spread",
+      "revenue": 333332.13
+    },
+    {
+      "year": 2023,
+      "product": "Wimmers gute Semmelkn\u00f6del",
+      "revenue": 868700.17
+    },
+    {
+      "year": 2023,
+      "product": "Zaanse koeken",
+      "revenue": 508108.39
+    }
+  ],
   "customers": [
     {
       "customer": "Customer 036",
