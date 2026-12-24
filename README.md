@@ -16,12 +16,11 @@ This BI project analyzes 631,400 order lines and 16,400 orders across 93 custome
 
 ## 🛠️ Skills Showcased
 
-- **Data modeling and SQL:** two SQLite fact tables linked by `order_id`, with customer, product, shipper and date dimensions derived for analysis.
-- **Data engineering and validation:** a deterministic Python generator, compact BI snapshots and reconciliation checks across orders and order lines.
-- **Data visualization:** KPI trends, category comparisons, choropleth maps, scatter plots, customer segmentation and dispatch distributions.
-- **Interactive reporting:** shared filters, map selection, navigation to detailed records, pagination and filtered CSV export.
-- **Business analysis:** revenue concentration, modeled margin, customer risk and an action watchlist based on the selected data.
-- **Power BI concepts:** a measure dictionary with DAX-style calculation patterns and a separate Power BI modeling guide. The published dashboard is a Next.js web application; this repository does not include a generated PBIX report.
+- **SQL & modeling:** SQLite fact tables and derived dimensions.
+- **Data preparation & validation:** Python generation and reconciliation checks.
+- **Visualization & analysis:** KPI trends, maps, customer and fulfillment insights.
+- **Interactive reporting:** filters, detail navigation and CSV export.
+- **Power BI concepts:** DAX-style measure examples; the dashboard is a web application, not a PBIX report.
 
 ## 🚀 Usage
 
@@ -61,46 +60,6 @@ Inspect the physical SQLite relationship and proposed dimensions, search and exp
 
 ![Data Model and Details dashboard](docs/screenshots/data-model-details.png)
 
-## 🧰 Tools & Project Structure
-
-The dashboard is built with **Next.js, React, TypeScript and Recharts**. Python and SQLite are used for the synthetic data pipeline; the map uses [Natural Earth](https://www.naturalearthdata.com/) boundaries.
-
-| Path | Purpose |
-| --- | --- |
-| `app/`, `lib/` | Dashboard interface and filter-aware calculations |
-| `public/bi-data.json.gz`, `public/bi-lines.json.gz` | Published synthetic BI snapshot and order lines |
-| `scripts/` | Synthetic data generation, BI asset preparation and screenshot capture |
-| `sql/` | SQL analysis examples |
-| `powerbi/`, `docs/` | Power BI examples, methodology and supporting documentation |
-| `tests/` | Data reconciliation and browser tests |
-
-The physical SQLite source contains `FactOrders` and `FactSales`. Product, customer, shipper and date dimensions in the diagram are derived or proposed; they are not separate physical SQLite tables.
-
-## 💻 Run Locally
-
-Requires Node.js and npm. The tracked compressed snapshot is sufficient to run the website:
-
-```bash
-npm ci
-npm run dev
-```
-
-Open `http://localhost:3000`. To build the application:
-
-```bash
-npm run build
-```
-
-Install Chromium in the local Playwright browsers directory and run the UI tests. For PowerShell:
-
-```powershell
-$env:PLAYWRIGHT_BROWSERS_PATH = '0'
-npx playwright install chromium
-npm run test:e2e
-```
-
-The optional `python scripts/generate_data.py` regenerates synthetic source data and can overwrite generated local data. To reproduce the screenshots, start the local app and run `node scripts/capture_screenshots.cjs`.
-
 ## 📌 Data Definitions & Limitations
 
 - **Revenue:** sum of stored line revenue after discount. **Average order value:** revenue divided by distinct orders.
@@ -108,7 +67,7 @@ The optional `python scripts/generate_data.py` regenerates synthetic source data
 - **Margin:** revenue less simulated product costs, divided by revenue; it is not actual profitability.
 - **Warehouse processing:** separate picking and packing timestamps are unavailable. Delivery dates and transit times are simulated.
 - **Customer tiers:** ranked by selected revenue; the VIP watchlist uses illustrative review thresholds. Retention requires a selected year.
-- **Source:** the public [Microsoft Northwind sample schema](https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) inspired the structure. The records in this project are generated, not an upstream extract.
+- **Source:** the [Microsoft Northwind sample schema](https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) inspired the structure. Records are generated, not an upstream extract; map boundaries come from [Natural Earth](https://www.naturalearthdata.com/).
 
 These simulated results should not be used to infer real operational performance, causation or customer behavior.
 
