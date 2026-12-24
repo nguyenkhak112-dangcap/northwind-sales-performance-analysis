@@ -1,10 +1,16 @@
 # Data validation report
-Run `python tests/validate_data.py` after generating the data. Checks cover order key uniqueness, positive quantities, discount range, date chronology, positive revenue, and reconciliation with `kpi_summary.json`.
 
-|Resume target|Actual calculated value|Status|Explanation|
-|---|---:|---|---|
-|609K+ lines|616,000|Pass|Synthetic benchmark|
-|16K+ orders|16,000|Fail (strictly not 16K+)|Use “16,000 orders”|
-|$448M revenue|$452,899,497|Fail|Use $452.9M after reviewing generation|
-|93 customers / 21 countries / 3 carriers|93 / 21 / 3|Pass|Generation parameters|
-|20.6% Beverages / 23% late|17.05% Beverages / 22.79% late|Fail / informational|Use the calculated values; lateness is configured synthetic behavior|
+Run `python tests/validate_data.py` and `python tests/validate_bi_data.py` after generating the data. The checks reconcile the website assets to the local SQLite facts, check chronology and dispatch status, and verify the scenario targets.
+
+| Metric | Calculated synthetic value |
+|---|---:|
+| Order lines | 631,400 |
+| Orders | 16,400 |
+| Stored line revenue | $455,298,652.09 |
+| Customers / countries / carriers | 93 / 21 / 3 |
+| Late dispatch | 4,309 orders (26.3%) |
+| Federal Shipping late dispatch | 1,622 / 5,408 (30.0%) |
+| Speedy Express late dispatch | 1,047 / 5,511 (19.0%) |
+| Mean simulated transit | 4.5 days |
+
+The carrier rates and delivery durations were deliberately engineered as synthetic scenario assumptions. They are not evidence of real-world performance.

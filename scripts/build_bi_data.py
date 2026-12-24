@@ -22,7 +22,7 @@ def build():
             info = order_details[row['order_id']]
             orders.append([row['order_id'], row['order_date'], row['required_date'],
                            row['shipped_date'], row['customer_id'], info['customer'],
-                           info['country'], row['shipper'], row['shipping_days'], row['shipment_status']])
+                           info['country'], row['shipper'], row['shipping_days'], row['shipment_status'], row['delivered_date']])
         categories = [r[0] for r in db.execute('SELECT DISTINCT category FROM FactSales ORDER BY category')]
         products = [list(r) for r in db.execute('SELECT DISTINCT product, category FROM FactSales ORDER BY product')]
         cat_index = {name: i for i, name in enumerate(categories)}

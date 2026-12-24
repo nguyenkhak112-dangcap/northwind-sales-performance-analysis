@@ -30,7 +30,7 @@ customers=[(f'C{i:03d}',f'Customer {i:03d}',countries[i%len(countries)]) for i i
 shippers=['Speedy Express','United Package','Federal Shipping']
 orders=[]; lines=[]; monthly=defaultdict(lambda:[0,0]); summary=defaultdict(lambda:[0,0,0,0.0]); orderids=defaultdict(set); ordermeta={}; orderrevenue=defaultdict(float); orderlines=defaultdict(int); productagg=defaultdict(lambda:[0,0]); productyearagg=defaultdict(float); customeragg=defaultdict(lambda:[0,set()]); carrieragg=defaultdict(lambda:[0,0,0])
 start=date(2012,1,1)
-for oid in range(10001,26001):
+for oid in range(10001,26401):
     # seasonal distribution across exactly 2012-2023
     year=2012+(oid-10001)%12; month=random.choices(range(1,13),weights=[6,6,7,8,8,9,9,9,9,11,12,10])[0]
     od=date(year,month,random.randint(1,27)); cust=random.choice(customers); shipper=random.choice(shippers); req=od+timedelta(days=random.randint(5,10)); late=random.random()<.23; sd=req+timedelta(days=random.randint(1,4)) if late else od+timedelta(days=random.randint(2,7));
@@ -45,18 +45,39 @@ for oid in range(10001,26001):
         orderids[key].add(oid)
         monthly[f'{year}-{month:02d}'][0]+=revenue;monthly[f'{year}-{month:02d}'][1]+=1; productagg[p[0]][0]+=revenue;productagg[p[0]][1]+=qty; productyearagg[(year,p[0])]+=revenue
         customeragg[cust[0]][0]+=revenue; customeragg[cust[0]][1].add(oid)
-# scale is deliberately not forced to resume; generated scale is validation truth
-with open(RAW/'orders.csv','w',newline='',encoding='utf8') as f: w=csv.writer(f);w.writerow(['order_id','customer_id','shipper','order_date','required_date','shipped_date','shipping_days','shipment_status']);w.writerows(orders)
+# Calibrate the synthetic scenario after generating orders. Selection is seeded
+# independently of sales generation so historic sales stay reproducible. The
+# dates and status flags are kept consistent; these are not real observations.
+scenario_rng=random.Random(20261222)
+late_ids=set()
+for carrier,rate in [('Federal Shipping',.30),('Speedy Express',.19)]:
+    ids=[o[0] for o in orders if o[2]==carrier]
+    scenario_rng.shuffle(ids)
+    late_ids.update(ids[:round(len(ids)*rate)])
+transit_ids=[o[0] for o in orders];scenario_rng.shuffle(transit_ids)
+long_transit=set(transit_ids[:len(transit_ids)//2])
+ordermeta={};carrieragg=defaultdict(lambda:[0,0,0]);normalized=[]
+for oid,cid,carrier,od,req,shipped,days,status in orders:
+    order_date=date.fromisoformat(od);due=date.fromisoformat(req);ship=date.fromisoformat(shipped)
+    target=oid in late_ids if carrier in ('Federal Shipping','Speedy Express') else ship>due
+    if target and ship<=due: ship=due+timedelta(days=1)
+    if not target and ship>due: ship=due
+    days=(ship-order_date).days; delivered=ship+timedelta(days=5 if oid in long_transit else 4)
+    status='Late' if target else 'On time'
+    normalized.append((oid,cid,carrier,od,req,ship.isoformat(),days,status,delivered.isoformat()))
+    ordermeta[oid]=(days,target);carrieragg[carrier][0]+=1;carrieragg[carrier][1]+=int(target);carrieragg[carrier][2]+=days
+orders=normalized
+with open(RAW/'orders.csv','w',newline='',encoding='utf8') as f: w=csv.writer(f);w.writerow(['order_id','customer_id','shipper','order_date','required_date','shipped_date','shipping_days','shipment_status','delivered_date']);w.writerows(orders)
 with open(OUT/'order_lines.csv','w',newline='',encoding='utf8') as f: w=csv.writer(f);w.writerow(['order_id','product','category','quantity','unit_price','discount','revenue']);w.writerows(lines)
-conn=sqlite3.connect(DB);cur=conn.cursor();cur.executescript('DROP TABLE IF EXISTS FactSales; DROP TABLE IF EXISTS FactOrders; CREATE TABLE FactOrders(order_id INTEGER PRIMARY KEY,customer_id TEXT,shipper TEXT,order_date TEXT,required_date TEXT,shipped_date TEXT,shipping_days INTEGER,shipment_status TEXT); CREATE TABLE FactSales(order_id INTEGER,product TEXT,category TEXT,quantity INTEGER,unit_price REAL,discount REAL,revenue REAL, FOREIGN KEY(order_id) REFERENCES FactOrders(order_id));')
-cur.executemany('INSERT INTO FactOrders VALUES(?,?,?,?,?,?,?,?)',orders);cur.executemany('INSERT INTO FactSales VALUES(?,?,?,?,?,?,?)',lines);conn.commit()
+conn=sqlite3.connect(DB);cur=conn.cursor();cur.executescript('DROP TABLE IF EXISTS FactSales; DROP TABLE IF EXISTS FactOrders; CREATE TABLE FactOrders(order_id INTEGER PRIMARY KEY,customer_id TEXT,shipper TEXT,order_date TEXT,required_date TEXT,shipped_date TEXT,shipping_days INTEGER,shipment_status TEXT,delivered_date TEXT); CREATE TABLE FactSales(order_id INTEGER,product TEXT,category TEXT,quantity INTEGER,unit_price REAL,discount REAL,revenue REAL, FOREIGN KEY(order_id) REFERENCES FactOrders(order_id));')
+cur.executemany('INSERT INTO FactOrders VALUES(?,?,?,?,?,?,?,?,?)',orders);cur.executemany('INSERT INTO FactSales VALUES(?,?,?,?,?,?,?)',lines);conn.commit()
 filters=[]
 for (y,co,ca),(rev,linecount,latecount,days) in summary.items():
     # Exact order-level KPIs, retained independently from the line revenue aggregate.
     ids=orderids[(y,co,ca)]; count=len(ids); avgdays=sum(ordermeta[i][0] for i in ids)/count; late=sum(ordermeta[i][1] for i in ids)/count
     filters.append({'year':y,'country':co,'category':ca,'revenue':round(rev,2),'orders':count,'lateRate':late,'shippingDays':avgdays,'orderIds':sorted(ids)})
 customer_lookup={x[0]:x[1:] for x in customers}
-order_details=[{'id':oid,'date':od,'customer':customer_lookup[cid][0],'country':customer_lookup[cid][1],'carrier':shipper,'revenue':round(orderrevenue[oid],2),'lines':orderlines[oid],'shippingDays':days,'status':status} for oid,cid,shipper,od,req,sd,days,status in orders]
+order_details=[{'id':oid,'date':od,'customer':customer_lookup[cid][0],'country':customer_lookup[cid][1],'carrier':shipper,'revenue':round(orderrevenue[oid],2),'lines':orderlines[oid],'shippingDays':days,'status':status,'deliveredDate':delivered} for oid,cid,shipper,od,req,sd,days,status,delivered in orders]
 dashboard={'years':list(range(2012,2024)),'countries':countries,'categories':categories,'filters':filters,'orderMetrics':{str(k):[v[0],v[1]] for k,v in ordermeta.items()},'monthly':[{'month':k,'revenue':round(v[0],2),'lines':v[1]} for k,v in sorted(monthly.items())],'products':[{'product':k,'category':next(p[1] for p in products if p[0]==k),'revenue':round(v[0],2),'quantity':v[1]} for k,v in sorted(productagg.items(),key=lambda x:-x[1][0]) ],'productYearly':[{'year':year,'product':product,'revenue':round(revenue,2)} for (year,product),revenue in sorted(productyearagg.items())],'customers':[{'customer':next(x[1] for x in customers if x[0]==k),'country':next(x[2] for x in customers if x[0]==k),'revenue':round(v[0],2),'orders':len(v[1])} for k,v in sorted(customeragg.items(),key=lambda x:-x[1][0])],'shipping':[{'carrier':k,'shippedOrders':v[0],'lateRate':v[1]/v[0],'shippingDays':v[2]/v[0]} for k,v in carrieragg.items()]}
 (PUBLIC/'order-details.json').write_text(json.dumps(order_details),encoding='utf8')
 from product_country_data import write_product_country_data

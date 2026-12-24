@@ -5,13 +5,14 @@ An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible
 ## Verified results
 |Metric|Calculated|
 |---|---:|
-|Stored line revenue|$444.1M|
-|Order lines|616,000|
-|Orders|16,000|
+|Stored line revenue|$455.3M|
+|Order lines|631,400|
+|Orders|16,400|
 |Customers / countries / carriers|93 / 21 / 3|
-|Late dispatch rate, date-derived|30.1% (4,808 orders)|
+|Late dispatch rate, date-derived|26.3% (4,309 orders)|
+|Synthetic transit time|4.5 days on average|
 
-The resume’s $448M, 16K+, 20.6% category share, and 23% values must be treated as targets, not assertions. Run the pipeline for exact figures. The current strict 16K+ statement does not pass because the generator produces exactly 16,000 orders.
+The design mockup and resume figures are not authoritative. Run the pipeline and validations for exact synthetic values.
 
 ## Architecture
 ```mermaid
@@ -27,7 +28,7 @@ flowchart LR
 ## Dashboard
 The website has five views: Executive Summary, Sales & Products, Fulfillment & Logistics, Customer Insights, and Data Model & Details. Shared filters cover year, country, category, carrier, discount and dispatch status. Charts and the map support filtering or drill-through; the details view searches, paginates and exports filtered order lines. The choropleth uses Natural Earth country boundaries.
 
-The reproducible synthetic SQLite database currently contains 616,000 lines across exactly 16,000 orders. The figures in design mockups are illustrative and are not used as hardcoded KPIs. Of these orders, 1,020 have a stored `shipment_status` inconsistent with their dates; the dashboard consistently uses shipped date after required date for late dispatch. There is no delivery date, warehouse milestone, or actual product cost, so delivery lateness, warehouse/transit times and actual margin cannot be inferred. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
+The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately calibrates Federal Shipping and Speedy Express to approximately 30% and 19% late dispatch; it also generates delivered dates with an overall 4.5-day mean transit time. These are engineered simulation assumptions, not measured performance or evidence of causation. Some previously generated dispatch dates were adjusted to meet those targets, and status flags now agree with the dates. There are no actual product costs or separate warehouse milestones, so profit and warehouse prep time remain unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
 
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 

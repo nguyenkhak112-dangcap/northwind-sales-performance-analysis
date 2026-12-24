@@ -18,6 +18,16 @@ with sqlite3.connect(ROOT / 'database/northwind.db') as db:
     assert len(lines) == count == sum(f[6] for f in data['facts'])
     assert sum(line[5] for line in lines) == revenue == sum(f[3] for f in data['facts'])
     assert len(data['orders']) == orders
+    assert orders == 16400
+    original_count,original_revenue=db.execute('SELECT COUNT(DISTINCT order_id), ROUND(SUM(revenue)*100) FROM FactSales WHERE order_id <= 26000').fetchone()
+    assert original_count == 16000 and original_revenue == 44413125052
     assert sum(o[3] > o[2] for o in data['orders']) == late
     assert sum((o[9] == 'Late') != (o[3] > o[2]) for o in data['orders']) == mismatched
+    assert mismatched == 0
+    assert db.execute('SELECT COUNT(*) FROM FactOrders WHERE shipped_date < order_date OR delivered_date < shipped_date OR delivered_date IS NULL').fetchone()[0] == 0
+    assert db.execute('SELECT AVG(julianday(delivered_date)-julianday(shipped_date)) FROM FactOrders').fetchone()[0] == 4.5
+    for carrier,target in [('Federal Shipping', .30), ('Speedy Express', .19)]:
+        rate=db.execute('SELECT AVG(shipped_date > required_date) FROM FactOrders WHERE shipper=?',(carrier,)).fetchone()[0]
+        assert abs(rate-target)<.0002, (carrier,rate)
+    assert all(o[10] for o in data['orders'])
     print(f'PASS {count:,} lines; ${revenue/100:,.2f} revenue; {orders:,} orders; {late:,} late; {mismatched:,} status differences')

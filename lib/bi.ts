@@ -1,12 +1,12 @@
-export type OrderRow = [number,string,string,string,string,string,string,string,number,string];
+export type OrderRow = [number,string,string,string,string,string,string,string,number,string,string];
 export type FactRow = [number,number,number,number,number,number,number,number];
 export type LineRow = [number,number,number,number,number,number];
 export type RawBI = {orders:OrderRow[]; categories:string[]; products:[string,string][]; facts:FactRow[]};
 export type Filters = {year:string; country:string; category:string; carrier:string; discount:string; status:string; segment:string; customer:string};
 export const defaultFilters:Filters={year:'All',country:'All',category:'All',carrier:'All',discount:'All',status:'All',segment:'All',customer:''};
 export type SelectedOrder={order:OrderRow; revenue:number;gross:number;discount:number;units:number;lines:number;late:boolean};
-type Group={name:string;revenue:number;gross:number;discount:number;units:number;lines:number;ids:Set<number>;lateIds:Set<number>};
-const makeGroup=(name:string):Group=>({name,revenue:0,gross:0,discount:0,units:0,lines:0,ids:new Set(),lateIds:new Set()});
+type Group={name:string;revenue:number;gross:number;discount:number;units:number;lines:number;days:number;ids:Set<number>;lateIds:Set<number>};
+const makeGroup=(name:string):Group=>({name,revenue:0,gross:0,discount:0,units:0,lines:0,days:0,ids:new Set(),lateIds:new Set()});
 export const money=(n:number)=>!Number.isFinite(n)?'—':n>=1e6?'$'+(n/1e6).toFixed(1)+'M':n>=1e3?'$'+(n/1e3).toFixed(1)+'K':'$'+n.toFixed(0);
 export const pct=(n:number|null)=>n===null||!Number.isFinite(n)?'—':(Math.round(n*1000+1e-9)/10).toFixed(1)+'%';
 export const number=(n:number)=>n.toLocaleString('en-US');
@@ -43,7 +43,7 @@ export function calculate(raw:RawBI,filters:Filters){
  for(const v of selected.values()){
   const o=v.order;
   for(const [map,name] of [[countries,o[6]],[years,o[1].slice(0,4)],[months,o[1].slice(0,7)],[carriers,o[7]],[customers,o[4]]] as [Map<string,Group>,string][]){
-   const a=group(map,name);a.revenue+=v.revenue;a.gross+=v.gross;a.discount+=v.discount;a.units+=v.units;a.lines+=v.lines;a.ids.add(o[0]);if(v.late)a.lateIds.add(o[0]);
+   const a=group(map,name);a.revenue+=v.revenue;a.gross+=v.gross;a.discount+=v.discount;a.units+=v.units;a.lines+=v.lines;a.days+=o[8];a.ids.add(o[0]);if(v.late)a.lateIds.add(o[0]);
   }
  }
  for(const [id,cat,discount,revenue,gross,units,lines,discAmount] of raw.facts){
@@ -51,8 +51,11 @@ export function calculate(raw:RawBI,filters:Filters){
   const name=raw.categories[cat],a=group(categories,name);a.revenue+=revenue/100;a.gross+=gross/100;a.discount+=discAmount/100;a.units+=units;a.lines+=lines;a.ids.add(id);if(v.late)a.lateIds.add(id);
   const month=v.order[1].slice(0,7),m=categoryMonthly.get(month)||{name:month};m[name]=Number(m[name]||0)+revenue/100;categoryMonthly.set(month,m);
  }
- const values=(map:Map<string,Group>)=>[...map.values()].map(x=>({...x,orders:x.ids.size,late:x.lateIds.size,rate:x.ids.size?x.lateIds.size/x.ids.size:0}));
+ const values=(map:Map<string,Group>)=>[...map.values()].map(x=>({...x,orders:x.ids.size,late:x.lateIds.size,rate:x.ids.size?x.lateIds.size/x.ids.size:0,avgDays:x.ids.size?x.days/x.ids.size:0}));
  const total=[...selected.values()],revenue=total.reduce((s,x)=>s+x.revenue,0),gross=total.reduce((s,x)=>s+x.gross,0),discount=total.reduce((s,x)=>s+x.discount,0),late=total.filter(x=>x.late).length;
+ const delivered=total.filter(v=>v.order[3]&&v.order[10]&&v.order[10]>=v.order[3]);
+ const avgTransit=delivered.length?delivered.reduce((s,v)=>s+(Date.parse(v.order[10])-Date.parse(v.order[3]))/86400000,0)/delivered.length:null;
+ const avgDispatchForDelivered=delivered.length?delivered.reduce((s,v)=>s+v.order[8],0)/delivered.length:null;
  const customerData=values(customers).map(x=>{const o=selected.get([...x.ids][0])!.order;return {...x,customer:o[5],country:o[6],tier:customerTier.get(x.name)||'—'}}).sort((a,b)=>b.revenue-a.revenue);
  const tiers=['Tier 1','Tier 2','Tier 3'].map(name=>({name,revenue:customerData.filter(c=>c.tier===name).reduce((s,c)=>s+c.revenue,0),customers:customerData.filter(c=>c.tier===name).length}));
  const hist=Array.from({length:5},(_,i)=>({name:`${i*20}–${(i+1)*20}%`,count:customerData.filter(c=>c.rate>=i*.2&&(i===4?c.rate<=1:c.rate<(i+1)*.2)).length}));
@@ -69,5 +72,5 @@ export function calculate(raw:RawBI,filters:Filters){
   const priorCustomers=new Set([...previous.values()].map(v=>v.order[4]).filter(id=>filters.segment==='All'||customerTier.get(id)===filters.segment)),currentCustomers=new Set(customerData.map(c=>c.name));
   if(priorCustomers.size)retention=[...priorCustomers].filter(id=>currentCustomers.has(id)).length/priorCustomers.size;
  }
- return {selected,revenue,gross,discount,units:total.reduce((s,x)=>s+x.units,0),lineCount:total.reduce((s,x)=>s+x.lines,0),orderCount:total.length,late,lateRate:total.length?late/total.length:0,statusMismatch:total.filter(x=>(x.order[9]==='Late')!==x.late).length,avgDays:total.length?total.reduce((s,x)=>s+x.order[8],0)/total.length:0,category:values(categories).sort((a,b)=>b.revenue-a.revenue),country:values(countries).sort((a,b)=>b.revenue-a.revenue),year:values(years).sort((a,b)=>a.name.localeCompare(b.name)),month:values(months).sort((a,b)=>a.name.localeCompare(b.name)),carrier:values(carriers).sort((a,b)=>a.name.localeCompare(b.name)),customers:customerData,tiers,hist,frequency,cohortYears,cohorts,categoryQuarterly:[...categoryQuarterly.values()].sort((a,b)=>String(a.name).localeCompare(String(b.name))),retention};
+ return {selected,revenue,gross,discount,units:total.reduce((s,x)=>s+x.units,0),lineCount:total.reduce((s,x)=>s+x.lines,0),orderCount:total.length,late,lateRate:total.length?late/total.length:0,statusMismatch:total.filter(x=>(x.order[9]==='Late')!==x.late).length,avgDays:total.length?total.reduce((s,x)=>s+x.order[8],0)/total.length:0,avgTransit,avgDispatchForDelivered,deliveredCount:delivered.length,category:values(categories).sort((a,b)=>b.revenue-a.revenue),country:values(countries).sort((a,b)=>b.revenue-a.revenue),year:values(years).sort((a,b)=>a.name.localeCompare(b.name)),month:values(months).sort((a,b)=>a.name.localeCompare(b.name)),carrier:values(carriers).sort((a,b)=>a.name.localeCompare(b.name)),customers:customerData,tiers,hist,frequency,cohortYears,cohorts,categoryQuarterly:[...categoryQuarterly.values()].sort((a,b)=>String(a.name).localeCompare(String(b.name))),retention};
 }
