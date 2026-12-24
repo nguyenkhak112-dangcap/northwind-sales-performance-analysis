@@ -47,3 +47,29 @@ test('line search and CSV export preserve detailed rows', async ({page}) => {
   expect(csv.split('\n')).toHaveLength(40);
   expect(csv).toContain('Order ID,Date,Customer,Country,Product');
 });
+
+test('requested chart scales, quarterly trend and map controls adapt to filters', async ({page}) => {
+  const trend=page.locator('section').filter({has:page.getByRole('heading',{name:'Revenue & Order Trend'})});
+  await expect(trend).toContainText('Revenue axis starts at $30M');
+  await expect(trend.locator('.recharts-yAxis').first()).toContainText('$30.0M');
+  const carrier=page.locator('section').filter({has:page.getByRole('heading',{name:'Dispatch by Carrier'})});
+  await expect(carrier.locator('.recharts-xAxis')).toContainText('Federal Shipping');
+  const map=page.locator('section').filter({has:page.getByRole('heading',{name:'Geographic Sales Distribution'})});
+  await expect(map.getByLabel('Map zoom')).toHaveText('170%');
+  await map.getByLabel('Zoom in map').click();
+  await expect(map.getByLabel('Map zoom')).toHaveText('200%');
+  await map.getByRole('button',{name:'Reset view'}).click();
+  await expect(map.getByLabel('Map zoom')).toHaveText('170%');
+  await page.getByLabel('Country',{exact:true}).selectOption('USA');
+  await expect(trend).toContainText('Revenue axis starts at $0');
+  await page.getByRole('button',{name:'Sales & Products'}).click();
+  await expect(page.getByRole('heading',{name:'Margin',exact:true})).toBeVisible();
+  await expect(page.getByText('Actual product costs are not present', {exact:false})).toBeVisible();
+  await expect(page.getByText('Order quarter')).toBeVisible();
+  await expect(page.getByLabel('Map zoom')).toHaveText('170%');
+  await page.getByRole('button',{name:'Reset filters'}).click();
+  const category=page.locator('section').filter({has:page.getByRole('heading',{name:'Category Performance Breakdown'})});
+  await expect(category).toContainText('Axis starts at $20M');
+  await expect(category.locator('.recharts-label-list text')).toHaveCount(8);
+  await expect(page.getByText('Product Insights')).toHaveCount(0);
+});
