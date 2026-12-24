@@ -23,13 +23,21 @@ async function main() {
     // The Next.js development indicator is not part of the dashboard.
     await page.addStyleTag({content:'nextjs-portal { display: none !important; }'});
     for (const [name, heading, filename] of pages) {
+      // Reset before measuring so each page is captured independently.
+      await page.setViewportSize({width:1680,height:1050});
       await page.locator('.bi-sidebar nav').getByRole('button',{name,exact:true}).click();
       await page.getByRole('heading',{name:heading,exact:true}).waitFor({state:'visible',timeout:30000});
       if (name === 'Data Model & Details') await page.locator('.bi-detail-table tbody tr').first().waitFor({timeout:30000});
       // Recharts animates after rendering; wait for the finished chart before capture.
       await page.waitForTimeout(2200);
+      // The dashboard shell fills the viewport even when its content is shorter.
+      // Resize the viewport to the content bottom so the sidebar footer remains
+      // visible without leaving a large empty region beneath the charts.
+      const height = await page.locator('.bi-content').evaluate(el=>Math.ceil(el.getBoundingClientRect().bottom + window.scrollY + 2));
+      await page.setViewportSize({width:1680,height:Math.max(500,height)});
+      await page.waitForTimeout(1600);
       await page.screenshot({path:path.join(output,filename),fullPage:true,animations:'disabled'});
-      console.log(`Captured ${name}: ${filename}`);
+      console.log(`Captured ${name}: ${filename} (${height}px high)`);
     }
   } finally {
     await browser.close();

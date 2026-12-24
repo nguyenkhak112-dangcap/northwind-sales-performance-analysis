@@ -1,32 +1,18 @@
 # Northwind Traders Sales Performance Analysis
 
-[View the interactive dashboard](https://northwind-sales-performance-analysi.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/dac-kha-nguyen-0332b3382)
+[View the interactive dashboard](https://northwind-sales-performance-analysi.vercel.app/)
+
+![Executive Summary dashboard](docs/screenshots/executive-summary.png)
 
 ## 🌟 Highlights
 
-- Explore sales, product, customer and fulfillment performance across **five interactive pages**.
-- Filter by year, country, category, carrier, discount and dispatch status; customer segmentation is available on Customer Insights.
-- Review annual KPI trends, a geographic sales map and a three-item action watchlist on the Executive Summary.
-- Investigate carrier performance, dispatch delays, customer concentration and revenue by product category.
-- Search order lines, export filtered results to CSV and explore a measure dictionary and data-quality checks.
+- Explore sales, products, customers and fulfillment across five interactive pages.
+- Filter results, review KPI trends and navigate from the map or action watchlist.
+- Search order lines, export filtered data and review KPI definitions and quality checks.
 
 ## ℹ️ Overview
 
-This business intelligence portfolio project turns an extended Northwind-style sales dataset into an interactive analysis experience. It brings together data generation, SQL modeling, validation and a web dashboard to support a journey from an executive overview to detailed order records.
-
-**The dataset is synthetic.** Values, customer assignments, costs, delivery dates and carrier delay patterns are simulated or calibrated for demonstration. They are not evidence of real Northwind business performance.
-
-| Dataset measure | Published snapshot |
-| --- | ---: |
-| Order lines | 631,400 |
-| Distinct orders | 16,400 |
-| Period | 2012–2023 |
-| Customers / countries / carriers | 93 / 21 / 3 |
-| Revenue | $435.7M |
-| Late dispatch | 26.3% · 4,313 orders |
-| Average simulated transit time | 4.5 days |
-
-Metrics change with dashboard filters. Revenue is summed from stored order-line values; late dispatch compares the shipped date with the required date for shipped orders.
+This BI project analyzes 631,400 order lines and 16,400 orders across 93 customers and 21 countries from 2012–2023. The Northwind-style dataset is **synthetic** and does not represent real business performance.
 
 ## 🛠️ Skills Showcased
 
@@ -50,8 +36,6 @@ Metrics change with dashboard filters. Revenue is summed from stored order-line 
 ### Executive Summary
 
 An executive view of revenue, orders, average order value, market reach and late dispatch, with annual trends, category comparisons, a country map and an action watchlist.
-
-![Executive Summary dashboard](docs/screenshots/executive-summary.png)
 
 ### Sales & Products
 
@@ -131,7 +115,5 @@ These simulated results should not be used to infer real operational performance
 ## 👤 Author
 
 **Dac Kha Nguyen**
-
-[LinkedIn](https://www.linkedin.com/in/dac-kha-nguyen-0332b3382) · [GitHub](https://github.com/nguyenkhak112-dangcap)
 
 An individual portfolio project focused on business intelligence, data modeling and interactive dashboard design.
