@@ -64,6 +64,15 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await expect(schema).toContainText('FactOrders');
   await expect(schema).toContainText('FactSales');
   await expect(schema).toContainText('order_id → order_id');
+  const diagram=schema.getByRole('img',{name:'Database relationship diagram'});
+  await expect(diagram.locator('.bi-schema-node.physical')).toHaveCount(2);
+  await expect(diagram.locator('.bi-schema-node.derived')).toHaveCount(4);
+  for(const name of ['Dim_Customers','Dim_Products','Dim_Shippers','Dim_Date']) await expect(diagram).toContainText(name);
+  await expect(schema).toContainText('not SQLite tables or foreign keys');
+  const sidebar=page.locator('.bi-sidebar-footer');
+  await expect(sidebar.getByRole('link',{name:'LinkedIn'})).toHaveAttribute('href','https://www.linkedin.com/in/dac-kha-nguyen-0332b3382');
+  await expect(sidebar.getByRole('link',{name:'GitHub'})).toHaveAttribute('href','https://github.com/nguyenkhak112-dangcap');
+  expect((await sidebar.getByRole('link').allTextContents()).map(x=>x.trim())).toEqual(['LinkedIn','GitHub']);
   await expect(details.locator('tbody tr')).toHaveCount(6,{timeout:30000});
   const [schemaBox,detailsBox]=await Promise.all([schema.boundingBox(),details.boundingBox()]);
   expect(Math.abs(schemaBox!.width-detailsBox!.width)).toBeLessThan(2);
