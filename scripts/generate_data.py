@@ -31,11 +31,16 @@ customers=[(f'C{i:03d}',f'Customer {i:03d}',countries[i%len(countries)]) for i i
 first_active={c[0]:2012+(i%6) for i,c in enumerate(customers)}
 eligible_customers={year:[c for c in customers if first_active[c[0]]<=year] for year in range(2012,2024)}
 shippers=['Speedy Express','United Package','Federal Shipping']
+year_weights=[.80,.87,.94,.99,1.03,.96,1.07,1.02,1.09,1.03,1.13,1.17]
+year_counts=[round(16400*w/sum(year_weights)) for w in year_weights[:-1]]
+year_counts.append(16400-sum(year_counts))
+order_years=[2012+i for i,n in enumerate(year_counts) for _ in range(n)]
+random.Random(20261224).shuffle(order_years)
 orders=[]; lines=[]; monthly=defaultdict(lambda:[0,0]); summary=defaultdict(lambda:[0,0,0,0.0]); orderids=defaultdict(set); ordermeta={}; orderrevenue=defaultdict(float); orderlines=defaultdict(int); productagg=defaultdict(lambda:[0,0]); productyearagg=defaultdict(float); customeragg=defaultdict(lambda:[0,set()]); carrieragg=defaultdict(lambda:[0,0,0])
 start=date(2012,1,1)
 for oid in range(10001,26401):
     # seasonal distribution across exactly 2012-2023
-    year=2012+(oid-10001)%12; month=random.choices(range(1,13),weights=[6,6,7,8,8,9,9,9,9,11,12,10])[0]
+    year=order_years[oid-10001]; month=random.choices(range(1,13),weights=[6,6,7,8,8,9,9,9,9,11,12,10])[0]
     od=date(year,month,random.randint(1,27)); cust=random.choice(customers)
     if first_active[cust[0]]>year:
         eligible=eligible_customers[year];cust=eligible[(int(cust[0][1:])+oid)%len(eligible)]

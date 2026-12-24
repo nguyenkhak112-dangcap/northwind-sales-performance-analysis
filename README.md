@@ -5,7 +5,7 @@ An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible
 ## Verified results
 |Metric|Calculated|
 |---|---:|
-|Stored line revenue|$434.7M|
+|Stored line revenue|$435.7M|
 |Order lines|631,400|
 |Orders|16,400|
 |Customers / countries / carriers|93 / 21 / 3|
@@ -28,7 +28,7 @@ flowchart LR
 ## Dashboard
 The website has five views: Executive Summary, Sales & Products, Fulfillment & Logistics, Customer Insights, and Data Model & Details. Shared filters cover year, country, category, carrier, discount and dispatch status. Charts and the map support filtering or drill-through; the details view searches, paginates and exports filtered order lines. The choropleth uses Natural Earth country boundaries.
 
-The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately varies category growth, seasonality and discount profiles, calibrates carrier late-dispatch rates, and generates delivery dates with an overall 4.5-day mean transit time. It also adds modeled unit costs, so the margin chart is a simulation rather than actual profitability. Customer risk weights are intentionally varied to demonstrate the customer distribution. These are engineered assumptions, not measured performance or evidence of causation; revenue changed when the synthetic sales scenario was regenerated. Separate warehouse event timestamps are unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
+The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately varies order counts by year, category growth, seasonality and discount profiles, calibrates carrier late-dispatch rates, and generates delivery dates with an overall 4.5-day mean transit time. It also adds modeled unit costs, so the margin chart is a simulation rather than actual profitability. Customer risk weights are intentionally varied to demonstrate the customer distribution. These are engineered assumptions, not measured performance or evidence of causation; revenue changed when the synthetic sales scenario was regenerated. Separate warehouse event timestamps are unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
 
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 

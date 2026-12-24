@@ -2,6 +2,7 @@
 import gzip
 import json
 import sqlite3
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,8 +18,18 @@ with sqlite3.connect(ROOT / 'database/northwind.db') as db:
         FROM FactOrders''').fetchone()
     assert len(lines) == count == sum(f[6] for f in data['facts'])
     assert sum(line[5] for line in lines) == revenue == sum(f[3] for f in data['facts'])
+    order_year={o[0]:o[1][:4] for o in data['orders']}
+    yearly=defaultdict(int)
+    for fact in data['facts']:
+        yearly[(order_year[fact[0]],data['categories'][fact[1]])]+=fact[3]
+    expected={(year,category):amount for year,category,amount in db.execute('''
+        SELECT substr(o.order_date,1,4),s.category,ROUND(SUM(s.revenue)*100)
+        FROM FactSales s JOIN FactOrders o USING(order_id) GROUP BY 1,2''')}
+    assert yearly == expected
     assert len(data['orders']) == orders
     assert orders == 16400
+    year_counts=[n for _,n in db.execute('SELECT substr(order_date,1,4), COUNT(*) FROM FactOrders GROUP BY 1')]
+    assert len(year_counts)==12 and len(set(year_counts))>=10 and max(year_counts)-min(year_counts)>400
     original_count=db.execute('SELECT COUNT(DISTINCT order_id) FROM FactSales WHERE order_id <= 26000').fetchone()[0]
     assert original_count == 16000
     cost=db.execute('SELECT ROUND(SUM(quantity*unit_cost)*100) FROM FactSales').fetchone()[0]

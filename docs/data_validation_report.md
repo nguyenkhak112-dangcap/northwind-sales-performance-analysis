@@ -6,7 +6,7 @@ Run `python tests/validate_data.py` and `python tests/validate_bi_data.py` after
 |---|---:|
 | Order lines | 631,400 |
 | Orders | 16,400 |
-| Stored line revenue | $434,699,449.84 |
+| Stored line revenue | $435,727,546.32 |
 | Customers / countries / carriers | 93 / 21 / 3 |
 | Late dispatch | 4,313 orders (26.3%) |
 | Federal Shipping late dispatch | 1,622 / 5,408 (30.0%) |
