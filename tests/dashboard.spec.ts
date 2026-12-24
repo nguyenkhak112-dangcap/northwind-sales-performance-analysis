@@ -100,6 +100,7 @@ test('requested chart scales, quarterly trend and map controls adapt to filters'
   await expect(page.getByText('Costs are synthetic.', {exact:false})).toBeVisible();
   const discountChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Discount vs Sales Volume'})});
   expect(await discountChart.locator('.recharts-scatter-symbol').count()).toBeGreaterThan(10);
+  await expect(discountChart.locator('.recharts-reference-line')).toHaveCount(1);
   const marginChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Margin by Category'})});
   await expect(marginChart.locator('.recharts-bar-rectangle')).toHaveCount(8);
   await expect(page.getByText('Order quarter')).toBeVisible();
