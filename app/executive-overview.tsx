@@ -25,7 +25,7 @@ export function ExecutiveKpis({view,trend,selectedYear}:{view:View;trend:View;se
   {label:'Global Reach',value:`${view.country.length} countries`,detail:`${number(view.customers.length)} active customers`,points:points(y=>y.activeCountries),format:n=>`${number(n)} countries`},
   {label:'Late Dispatch Rate',value:view.shippedCount?pct(view.lateRate):'—',detail:`${number(view.late)} orders dispatched late`,points:points(y=>y.shipped?y.rate:null),format:n=>pct(n),risk:true},
  ];
- return <div className="bi-kpis five">{metrics.map(m=><article key={m.label} className={'bi-kpi bi-kpi-with-trend'+(m.risk?' risk':'')}><span>{m.label}</span><div className="bi-kpi-metric"><strong>{m.value}</strong><Trend label={m.label} points={m.points} format={m.format}/></div><small>{m.detail}</small></article>)}</div>;
+ return <div className="bi-kpis five">{metrics.map(m=><article key={m.label} className={'bi-kpi bi-kpi-with-trend'+(m.risk?' risk':'')}><span>{m.label}</span><div className="bi-kpi-metric"><strong className={m.label==='Global Reach'?'bi-kpi-reach-value':undefined}>{m.value}</strong><Trend label={m.label} points={m.points} format={m.format}/></div><small>{m.detail}</small></article>)}</div>;
 }
 
 export function ActionWatchlist({view,navigate}:{view:View;navigate:(page:'Fulfillment & Logistics'|'Sales & Products'|'Business Insights')=>void}){
