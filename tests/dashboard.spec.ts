@@ -73,7 +73,16 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await expect(sidebar.getByRole('link',{name:'LinkedIn'})).toHaveAttribute('href','https://www.linkedin.com/in/dac-kha-nguyen-0332b3382');
   await expect(sidebar.getByRole('link',{name:'GitHub'})).toHaveAttribute('href','https://github.com/nguyenkhak112-dangcap');
   expect((await sidebar.getByRole('link').allTextContents()).map(x=>x.trim())).toEqual(['LinkedIn','GitHub']);
-  await expect(details.locator('tbody tr')).toHaveCount(6,{timeout:30000});
+  await expect(details.locator('tbody tr')).toHaveCount(9,{timeout:30000});
+  expect(await details.locator('.bi-detail-table').evaluate(el=>el.scrollHeight-el.clientHeight)).toBeLessThanOrEqual(0);
+  await expect(details).toContainText('One order can contain multiple lines');
+  await expect(details).toContainText('Showing 1–9 of 631,400 lines');
+  const ids=await details.locator('tbody tr td:first-child').allTextContents();
+  const products=await details.locator('tbody tr td:nth-child(4)').allTextContents();
+  expect(new Set(ids).size).toBe(1);
+  expect(new Set(products).size).toBeGreaterThan(1);
+  await details.getByRole('button',{name:'Next'}).click();
+  await expect(details).toContainText('Showing 10–18 of 631,400 lines');
   const [schemaBox,detailsBox]=await Promise.all([schema.boundingBox(),details.boundingBox()]);
   expect(Math.abs(schemaBox!.width-detailsBox!.width)).toBeLessThan(2);
 });
