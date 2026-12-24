@@ -20,6 +20,7 @@ test('annual KPI trends and action links follow the dashboard scope',async({page
  await expect(page.getByRole('button',{name:'Business Insights',exact:true})).toHaveCount(0);
  await expect(page.locator('.bi-heading p')).toHaveCount(0);
  expect(await page.locator('.bi-heading h1').evaluate(el=>getComputedStyle(el).fontSize)).toBe('23px');
+ expect(Number(await page.locator('.bi-heading h1').evaluate(el=>getComputedStyle(el).fontWeight))).toBeGreaterThanOrEqual(700);
  await page.getByLabel('Year',{exact:true}).selectOption('2019');
  await expect(revenueTrend).toHaveAttribute('aria-label',/2012 to 2019/);
  await page.getByLabel('Country',{exact:true}).selectOption('USA');

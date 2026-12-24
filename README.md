@@ -1,73 +1,137 @@
 # Northwind Traders Sales Performance Analysis
 
-An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible **Synthetic Extended Northwind Dataset**: an open Northwind-style schema extended with a fixed seed. It is not historical Northwind company data.
+[View the interactive dashboard](https://northwind-sales-performance-analysi.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/dac-kha-nguyen-0332b3382)
 
-## Verified results
-|Metric|Calculated|
-|---|---:|
-|Stored line revenue|$435.7M|
-|Order lines|631,400|
-|Orders|16,400|
-|Customers / countries / carriers|93 / 21 / 3|
-|Late dispatch rate, date-derived|26.3% (4,313 orders)|
-|Synthetic transit time|4.5 days on average|
+## 🌟 Highlights
 
-The design mockup and resume figures are not authoritative. Run the pipeline and validations for exact synthetic values.
+- Explore sales, product, customer and fulfillment performance across **five interactive pages**.
+- Filter by year, country, category, carrier, discount and dispatch status; customer segmentation is available on Customer Insights.
+- Review annual KPI trends, a geographic sales map and a three-item action watchlist on the Executive Summary.
+- Investigate carrier performance, dispatch delays, customer concentration and revenue by product category.
+- Search order lines, export filtered results to CSV and explore a measure dictionary and data-quality checks.
 
-## Architecture
-```mermaid
-flowchart LR
-  A[Synthetic Northwind generator\nfixed seed] --> B[Python quality validation]
-  B --> C[SQLite: FactOrders + FactSales]
-  C --> D[Pre-aggregated dashboard JSON]
-  D --> E[Next.js dashboard on Vercel]
-  C --> F[Power BI import + DAX]
-  E --> G[Business recommendations]
+## ℹ️ Overview
+
+This business intelligence portfolio project turns an extended Northwind-style sales dataset into an interactive analysis experience. It brings together data generation, SQL modeling, validation and a web dashboard to support a journey from an executive overview to detailed order records.
+
+**The dataset is synthetic.** Values, customer assignments, costs, delivery dates and carrier delay patterns are simulated or calibrated for demonstration. They are not evidence of real Northwind business performance.
+
+| Dataset measure | Published snapshot |
+| --- | ---: |
+| Order lines | 631,400 |
+| Distinct orders | 16,400 |
+| Period | 2012–2023 |
+| Customers / countries / carriers | 93 / 21 / 3 |
+| Revenue | $435.7M |
+| Late dispatch | 26.3% · 4,313 orders |
+| Average simulated transit time | 4.5 days |
+
+Metrics change with dashboard filters. Revenue is summed from stored order-line values; late dispatch compares the shipped date with the required date for shipped orders.
+
+## 🛠️ Skills Showcased
+
+- **Data modeling and SQL:** two SQLite fact tables linked by `order_id`, with customer, product, shipper and date dimensions derived for analysis.
+- **Data engineering and validation:** a deterministic Python generator, compact BI snapshots and reconciliation checks across orders and order lines.
+- **Data visualization:** KPI trends, category comparisons, choropleth maps, scatter plots, customer segmentation and dispatch distributions.
+- **Interactive reporting:** shared filters, map selection, navigation to detailed records, pagination and filtered CSV export.
+- **Business analysis:** revenue concentration, modeled margin, customer risk and an action watchlist based on the selected data.
+- **Power BI concepts:** a measure dictionary with DAX-style calculation patterns and a separate Power BI modeling guide. The published dashboard is a Next.js web application; this repository does not include a generated PBIX report.
+
+## 🚀 Usage
+
+1. Open the [live dashboard](https://northwind-sales-performance-analysi.vercel.app/).
+2. Start with **Executive Summary** to review headline KPIs, yearly trends and priority exceptions.
+3. Use the filters or select a country on the map to focus the analysis.
+4. Explore **Sales & Products**, **Fulfillment & Logistics** and **Customer Insights** for a deeper view.
+5. Open **Data Model & Details** to inspect the model, search order lines, review measure definitions or export filtered rows.
+
+## 📊 Dashboard Structure
+
+### Executive Summary
+
+An executive view of revenue, orders, average order value, market reach and late dispatch, with annual trends, category comparisons, a country map and an action watchlist.
+
+![Executive Summary dashboard](docs/screenshots/executive-summary.png)
+
+### Sales & Products
+
+Compare category revenue and markets, inspect yearly category trends, and explore the relationship between weighted discounts, volume and modeled margin.
+
+![Sales and Products dashboard](docs/screenshots/sales-products.png)
+
+### Fulfillment & Logistics
+
+Analyze carrier dispatch performance, simulated order-to-delivery timing, late dispatch by country and the distribution of dispatch delays.
+
+![Fulfillment and Logistics dashboard](docs/screenshots/fulfillment-logistics.png)
+
+### Customer Insights
+
+Explore customer revenue tiers, leading accounts, cohort activity, late-dispatch exposure and an illustrative VIP watchlist.
+
+![Customer Insights dashboard](docs/screenshots/customer-insights.png)
+
+### Data Model & Details
+
+Inspect the physical SQLite relationship and proposed dimensions, search and export order lines, and review the KPI dictionary and snapshot-wide data-quality checks. An order ID can appear on multiple rows because each row represents one order line.
+
+![Data Model and Details dashboard](docs/screenshots/data-model-details.png)
+
+## 🧰 Tools & Project Structure
+
+The dashboard is built with **Next.js, React, TypeScript and Recharts**. Python and SQLite are used for the synthetic data pipeline; the map uses [Natural Earth](https://www.naturalearthdata.com/) boundaries.
+
+| Path | Purpose |
+| --- | --- |
+| `app/`, `lib/` | Dashboard interface and filter-aware calculations |
+| `public/bi-data.json.gz`, `public/bi-lines.json.gz` | Published synthetic BI snapshot and order lines |
+| `scripts/` | Synthetic data generation, BI asset preparation and screenshot capture |
+| `sql/` | SQL analysis examples |
+| `powerbi/`, `docs/` | Power BI examples, methodology and supporting documentation |
+| `tests/` | Data reconciliation and browser tests |
+
+The physical SQLite source contains `FactOrders` and `FactSales`. Product, customer, shipper and date dimensions in the diagram are derived or proposed; they are not separate physical SQLite tables.
+
+## 💻 Run Locally
+
+Requires Node.js and npm. The tracked compressed snapshot is sufficient to run the website:
+
+```bash
+npm ci
+npm run dev
 ```
 
-## Dashboard
-The website has six views: Executive Summary, Sales & Products, Fulfillment & Logistics, Customer Insights, Business Insights, and Data Model & Details. Shared filters cover year, country, category, carrier, discount and dispatch status; Business Insights also offers illustrative risk and market-group filters. Charts and the map support filtering or drill-through; the details view searches, paginates nine lines at a time and exports filtered order lines. Each row is an order line, so one order ID may appear on multiple rows. The Business Insights report exports CSV. The choropleth uses Natural Earth country boundaries.
+Open `http://localhost:3000`. To build the application:
 
-See [Business Insights Power BI guide](docs/business-insights-powerbi.md) for the equivalent model, measures, layout and filter setup. No PBIX is generated by the website.
+```bash
+npm run build
+```
 
-The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately varies order counts by year, category growth, seasonality and discount profiles, calibrates carrier late-dispatch rates, and generates delivery dates with an overall 4.5-day mean transit time. It also adds modeled unit costs, so the margin chart is a simulation rather than actual profitability. Customer risk weights are intentionally varied to demonstrate the customer distribution. These are engineered assumptions, not measured performance or evidence of causation; revenue changed when the synthetic sales scenario was regenerated. Separate warehouse event timestamps are unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
-
-Fulfillment shows the distribution of days between required and shipped dates for late orders; it is a dispatch proxy, not a verified contractual SLA or delivery delay. The VIP watchlist uses Tier 1 within the selected scope, compares the latest selected year with its previous year, and flags >22% late dispatch or declining orders as illustrative review conditions. Data Quality checks cover the complete BI snapshot regardless of dashboard filters and report missing delivery dates, unmatched order-line keys, date and status checks, and lineage. Source refresh time and Power Query execution are not recorded.
-
-Live URL: https://northwind-sales-performance-analysi.vercel.app/
-
-## Run locally
-Install Node.js LTS and Python, then run:
+Install Chromium in the local Playwright browsers directory and run the UI tests. For PowerShell:
 
 ```powershell
-npm install
-python scripts/generate_data.py
-python tests/validate_data.py
-python tests/validate_bi_data.py
-npm run dev
-npm run build
-npm start
+$env:PLAYWRIGHT_BROWSERS_PATH = '0'
+npx playwright install chromium
 npm run test:e2e
 ```
 
-Open `http://localhost:3000`. Use `npm run generate:data` and `npm run validate:data` as shortcuts. Vercel can deploy this repository without secrets after the npm build passes.
+The optional `python scripts/generate_data.py` regenerates synthetic source data and can overwrite generated local data. To reproduce the screenshots, start the local app and run `node scripts/capture_screenshots.cjs`.
 
-## Project contents
-- `scripts/`: deterministic generation and SQLite population
-- `sql/`: documented SQL-analysis sequence
-- `data/processed/`: dashboard aggregates and KPI output
-- `powerbi/`: import query and DAX measures (no fake PBIX)
-- `app/`: responsive dashboard with filters, reset, product search, and CSV export
-- `docs/`: method, model, validation, Power BI setup, findings, and interview guide
+## 📌 Data Definitions & Limitations
 
-## KPI definitions
-Revenue is `Quantity × UnitPrice × (1 − Discount)`. Modeled product margin is `(revenue − quantity × simulated unit cost) / revenue`. Orders are distinct order IDs. Average order value is revenue/orders. Late dispatch is shipped date later than required date, among shipped orders only. It does not measure final customer delivery.
+- **Revenue:** sum of stored line revenue after discount. **Average order value:** revenue divided by distinct orders.
+- **Late dispatch:** shipped date after required date; it is a dispatch proxy, not verified delivery lateness or a contractual SLA breach.
+- **Margin:** revenue less simulated product costs, divided by revenue; it is not actual profitability.
+- **Warehouse processing:** separate picking and packing timestamps are unavailable. Delivery dates and transit times are simulated.
+- **Customer tiers:** ranked by selected revenue; the VIP watchlist uses illustrative review thresholds. Retention requires a selected year.
+- **Source:** the public [Microsoft Northwind sample schema](https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) inspired the structure. The records in this project are generated, not an upstream extract.
 
-## Source and license
-The public Microsoft Northwind sample schema is the structural inspiration: https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs. This repository distributes generated data rather than an upstream extract. Review the upstream license before reusing any source assets.
+These simulated results should not be used to infer real operational performance, causation or customer behavior.
 
-## Data limitations
-The data has simulated prices, demand, timing, and relationships. It cannot support claims about Northwind’s real operations, profitability, causality, customer behavior, inventory, returns, or delivery performance.
+## 👤 Author
 
-## QA
-`tests/validate_data.py` validates identifiers, dates, quantities, discounts, revenue and reconciliation. Playwright checks navigation, combined filter reconciliation, data limitations and detailed CSV export. Install the test browser once with `npx playwright install chromium` before running the UI suite.
+**Dac Kha Nguyen**
+
+[LinkedIn](https://www.linkedin.com/in/dac-kha-nguyen-0332b3382) · [GitHub](https://github.com/nguyenkhak112-dangcap)
+
+An individual portfolio project focused on business intelligence, data modeling and interactive dashboard design.
