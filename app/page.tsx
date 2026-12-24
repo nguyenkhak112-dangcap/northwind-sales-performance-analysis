@@ -5,10 +5,12 @@ import {ComposableMap,Geographies,Geography,useMapContext,ZoomableGroup} from 'r
 import {geoContains} from 'd3-geo';
 import {Download,RotateCcw,Truck,Package,Users,TrendingUp,Menu,X,Target,AlertTriangle,Percent,Linkedin,Plus,Minus,Maximize2,ArrowUpRight,ArrowDownRight,ArrowRight} from 'lucide-react';
 import data from '../data/processed/dashboard.json';
+import DashboardV2 from './dashboard-v2';
 type Row={year:number;country:string;category:string;revenue:number;orders:number;lateRate:number;shippingDays:number;orderIds:number[]};
 const money=(n:number)=>n>=1e6?'$'+(n/1e6).toFixed(1)+'M':n>=1e3?'$'+(n/1e3).toFixed(1)+'K':'$'+n.toFixed(0); const pct=(n:number)=>(n*100).toFixed(1)+'%';
 const pages=['Overview','Order Details','Other'];
-export default function Dashboard(){const [page,setPage]=useState(pages[0]),[year,setYear]=useState('All'),[country,setCountry]=useState('All'),[category,setCategory]=useState('All'),[search,setSearch]=useState(''),[navOpen,setNavOpen]=useState(false);
+export default function Dashboard(){return <DashboardV2/>}
+function LegacyDashboard(){const [page,setPage]=useState(pages[0]),[year,setYear]=useState('All'),[country,setCountry]=useState('All'),[category,setCategory]=useState('All'),[search,setSearch]=useState(''),[navOpen,setNavOpen]=useState(false);
  const rows=data.filters as Row[]; const filtered=useMemo(()=>rows.filter(r=>(year==='All'||String(r.year)===year)&&(country==='All'||r.country===country)&&(category==='All'||r.category===category)),[rows,year,country,category]);
  const k=useMemo(()=>{let rev=0;const ids=new Set<number>();const orderMetrics=data.orderMetrics as unknown as Record<string,[number,boolean]>;filtered.forEach(r=>{rev+=r.revenue;r.orderIds.forEach(id=>ids.add(id))});let late=0,days=0;ids.forEach(id=>{const m=orderMetrics[String(id)];days+=m[0];late+=m[1]?1:0});return {rev,orders:ids.size,late:ids.size?late/ids.size:0,days:ids.size?days/ids.size:0}},[filtered]);
  const by=(key:'year'|'country'|'category')=>Object.values(filtered.reduce((a:any,r:any)=>{const x=String(r[key]);(a[x]??={name:x,revenue:0,orders:0}).revenue+=r.revenue;(a[x].orders+=r.orders);return a},{}));

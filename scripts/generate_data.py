@@ -61,6 +61,8 @@ dashboard={'years':list(range(2012,2024)),'countries':countries,'categories':cat
 (PUBLIC/'order-details.json').write_text(json.dumps(order_details),encoding='utf8')
 from product_country_data import write_product_country_data
 write_product_country_data()
+from build_bi_data import build as build_bi_data
+build_bi_data()
 (OUT/'dashboard.json').write_text(json.dumps(dashboard,indent=2),encoding='utf8')
 total=cur.execute('SELECT SUM(revenue),COUNT(*),COUNT(DISTINCT order_id) FROM FactSales').fetchone();late=cur.execute("SELECT AVG(CASE WHEN shipment_status='Late' THEN 1.0 ELSE 0 END) FROM FactOrders").fetchone()[0]
 (OUT/'kpi_summary.json').write_text(json.dumps({'dataset':'Synthetic Extended Northwind Dataset','seed':20261221,'total_revenue':round(total[0],2),'line_items':total[1],'orders':total[2],'customers':93,'countries':21,'late_shipment_rate':round(late,4)},indent=2),encoding='utf8');conn.close();print('Generated',total)

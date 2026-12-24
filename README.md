@@ -5,12 +5,11 @@ An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible
 ## Verified results
 |Metric|Calculated|
 |---|---:|
-|Net sales revenue|$452.9M|
+|Stored line revenue|$444.1M|
 |Order lines|616,000|
 |Orders|16,000|
 |Customers / countries / carriers|93 / 21 / 3|
-|Late dispatch rate|22.8%|
-|Beverages revenue share|17.1%|
+|Late dispatch rate, date-derived|30.1% (4,808 orders)|
 
 The resume’s $448M, 16K+, 20.6% category share, and 23% values must be treated as targets, not assertions. Run the pipeline for exact figures. The current strict 16K+ statement does not pass because the generator produces exactly 16,000 orders.
 
@@ -26,17 +25,20 @@ flowchart LR
 ```
 
 ## Dashboard
-The live dashboard has dedicated Executive, Sales, Product, Customer, Geographic, Shipping, Recommendations, and Methodology views. It supports Year/Country/Category filtering, reset, product search, CSV export, and a responsive mobile navigation drawer. Geographic Analysis uses a country-boundary choropleth based on the World Atlas/Natural Earth dataset, with generated revenue encoded by color.
+The website has five views: Executive Summary, Sales & Products, Fulfillment & Logistics, Customer Insights, and Data Model & Details. Shared filters cover year, country, category, carrier, discount and dispatch status. Charts and the map support filtering or drill-through; the details view searches, paginates and exports filtered order lines. The choropleth uses Natural Earth country boundaries.
+
+The reproducible synthetic SQLite database currently contains 616,000 lines across exactly 16,000 orders. The figures in design mockups are illustrative and are not used as hardcoded KPIs. Of these orders, 1,020 have a stored `shipment_status` inconsistent with their dates; the dashboard consistently uses shipped date after required date for late dispatch. There is no delivery date, warehouse milestone, or actual product cost, so delivery lateness, warehouse/transit times and actual margin cannot be inferred. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
 
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 
 ## Run locally
-Node.js is installed, but this environment did not have npm available on PATH during build verification. Install Node.js LTS (which includes npm), reopen the terminal, then run:
+Install Node.js LTS and Python, then run:
 
 ```powershell
 npm install
 python scripts/generate_data.py
 python tests/validate_data.py
+python tests/validate_bi_data.py
 npm run dev
 npm run build
 npm start
@@ -63,4 +65,4 @@ The public Microsoft Northwind sample schema is the structural inspiration: http
 The data has simulated prices, demand, timing, and relationships. It cannot support claims about Northwind’s real operations, profitability, causality, customer behavior, inventory, returns, or delivery performance.
 
 ## QA
-`tests/validate_data.py` validates identifiers, dates, quantities, discounts, revenue and reconciliation. Playwright checks sidebar navigation, product search and filter reset. Install the test browser once with `npx playwright install chromium` before running the UI suite.
+`tests/validate_data.py` validates identifiers, dates, quantities, discounts, revenue and reconciliation. Playwright checks navigation, combined filter reconciliation, data limitations and detailed CSV export. Install the test browser once with `npx playwright install chromium` before running the UI suite.
