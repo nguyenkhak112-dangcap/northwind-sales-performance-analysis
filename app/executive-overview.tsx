@@ -28,7 +28,7 @@ export function ExecutiveKpis({view,trend,selectedYear}:{view:View;trend:View;se
  return <div className="bi-kpis five">{metrics.map(m=><article key={m.label} className={'bi-kpi bi-kpi-with-trend'+(m.risk?' risk':'')}><span>{m.label}</span><div className="bi-kpi-metric"><strong className={m.label==='Global Reach'?'bi-kpi-reach-value':undefined}>{m.value}</strong><Trend label={m.label} points={m.points} format={m.format}/></div><small>{m.detail}</small></article>)}</div>;
 }
 
-export function ActionWatchlist({view,navigate}:{view:View;navigate:(page:'Fulfillment & Logistics'|'Sales & Products'|'Business Insights')=>void}){
+export function ActionWatchlist({view,navigate}:{view:View;navigate:(page:'Fulfillment & Logistics'|'Sales & Products')=>void}){
  const carrier=(name:string)=>{const c=view.carrier.find(c=>c.name===name);return c&&c.shipped?pct(c.rate):'—'};
  const market=view.country[0],beverages=view.category.find(c=>c.name==='Beverages');
  const categoryRevenue=(name:string)=>{const c=view.category.find(c=>c.name===name);return c?money(c.revenue):'—'};
@@ -37,7 +37,7 @@ export function ActionWatchlist({view,navigate}:{view:View;navigate:(page:'Fulfi
  const rows=[
   {title:'Carrier dispatch risk',priority:maxRate>.22?'HIGH':'MEDIUM',description:`Federal Shipping ${carrier('Federal Shipping')} · United Package ${carrier('United Package')} · Speedy Express ${carrier('Speedy Express')} late`,action:'Review carrier SLA and warehouse handoff.',link:'View Fulfillment',page:'Fulfillment & Logistics' as const},
   {title:'Top market concentration',priority:marketShare!==null&&marketShare>.20?'HIGH':'MEDIUM',description:market?`${market.name} · ${money(market.revenue)} · ${pct(marketShare)} of revenue`:'No market data for this selection.',action:'Monitor sales in leading markets.',link:'View Sales & Products',page:'Sales & Products' as const},
-  {title:'Beverages dependency',priority:beverageShare!==null&&beverageShare>.20?'HIGH':'MEDIUM',description:`Beverages ${pct(beverageShare)} of revenue · Dairy Products ${categoryRevenue('Dairy Products')} · Confections ${categoryRevenue('Confections')}`,action:'Evaluate cross-sell opportunities.',link:'View Business Insights',page:'Business Insights' as const},
+  {title:'Beverages dependency',priority:beverageShare!==null&&beverageShare>.20?'HIGH':'MEDIUM',description:`Beverages ${pct(beverageShare)} of revenue · Dairy Products ${categoryRevenue('Dairy Products')} · Confections ${categoryRevenue('Confections')}`,action:'Evaluate cross-sell opportunities.',link:'Explore Sales & Products',page:'Sales & Products' as const},
  ];
  return <section className="bi-panel bi-action-watchlist"><div className="bi-panel-heading"><h2>Top Priority Exceptions / Action Watchlist</h2></div><div className="bi-actions">{rows.map(row=><article key={row.title} className="bi-action-row"><div className="bi-action-top"><b>{row.title}</b><span className={'bi-priority '+(row.priority==='HIGH'?'high':'review')}>{row.priority}</span></div><p>{row.description}</p><small>{row.action}</small><button onClick={()=>navigate(row.page)}>{row.link} →</button></article>)}</div></section>;
 }

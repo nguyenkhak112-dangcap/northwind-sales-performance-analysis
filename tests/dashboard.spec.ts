@@ -138,32 +138,6 @@ test('line search and CSV export preserve detailed rows', async ({page}) => {
   expect(csv).toContain('Order ID,Date,Customer,Country,Product');
 });
 
-test('business insight filters and report reconcile to the selected orders', async ({page})=>{
-  await page.getByRole('button',{name:'Business Insights',exact:true}).click();
-  await expect(page.getByRole('heading',{name:'Business Insights & Strategic Recommendations',exact:true})).toBeVisible();
-  await expect(page.locator('.bi-strategy-card')).toHaveCount(4);
-  await expect(page.getByRole('heading',{name:'Customer Risk Matrix'})).toBeVisible();
-  await expect(page.getByRole('heading',{name:'Category Growth & Margin Matrix'})).toBeVisible();
-  await expect(page.getByText('not approved targets',{exact:false})).toBeVisible();
-  await page.getByLabel('Analysis Scope',{exact:true}).selectOption('2023');
-  await page.getByLabel('Market Group',{exact:true}).selectOption('Core markets');
-  await page.getByLabel('Risk Tier',{exact:true}).selectOption('Higher (>22%)');
-  const dispatch=page.locator('.bi-strategy-card').filter({hasText:'Dispatch risk'});
-  await expect(dispatch).toContainText('47 late of 117');
-  await expect(page.locator('.bi-strategy-card').filter({hasText:'Core market exposure'})).toContainText('100.0%');
-  const download=page.waitForEvent('download');
-  await page.getByRole('button',{name:'Export report (CSV)'}).click();
-  const file=await download,csv=await readFile(await file.path(),'utf8');
-  expect(csv).toContain('3259881.09');
-  expect(csv).toContain('Not estimated');
-  expect(csv).toContain('Synthetic scenario');
-  await page.getByRole('button',{name:'Executive Summary'}).click();
-  await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('117');
-  await expect(page.locator('.bi-active-filter')).toContainText('riskTier');
-  await page.getByRole('button',{name:'Reset filters'}).click();
-  await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
-});
-
 test('requested chart scales, annual trend and map controls adapt to filters', async ({page}) => {
   const trend=page.locator('section').filter({has:page.getByRole('heading',{name:'Revenue & Order Trend'})});
   await expect(trend).not.toContainText('Revenue axis starts');

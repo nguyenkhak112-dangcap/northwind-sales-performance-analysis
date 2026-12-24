@@ -15,6 +15,11 @@ test('annual KPI trends and action links follow the dashboard scope',async({page
  await expect(watch).toContainText('Beverages');
  await expect(page.getByText('Revenue axis starts',{exact:false})).toHaveCount(0);
  await expect(page.locator('.bi-sidebar-footer')).not.toContainText('Reproducible snapshot');
+ await expect(page.locator('.bi-sidebar-footer')).toContainText(/Dac Kha Nguyen[\s\S]*LinkedIn/);
+ await expect(page.locator('.bi-sidebar nav button')).toHaveCount(5);
+ await expect(page.getByRole('button',{name:'Business Insights',exact:true})).toHaveCount(0);
+ await expect(page.locator('.bi-heading p')).toHaveCount(0);
+ expect(await page.locator('.bi-heading h1').evaluate(el=>getComputedStyle(el).fontSize)).toBe('23px');
  await page.getByLabel('Year',{exact:true}).selectOption('2019');
  await expect(revenueTrend).toHaveAttribute('aria-label',/2012 to 2019/);
  await page.getByLabel('Country',{exact:true}).selectOption('USA');
@@ -28,8 +33,9 @@ test('annual KPI trends and action links follow the dashboard scope',async({page
  await expect(page.getByRole('heading',{name:'Sales & Products',exact:true})).toBeVisible();
  await expect(page.getByText('Order year',{exact:true})).toHaveCount(0);
  await page.getByRole('button',{name:'Executive Summary'}).click();
- await watch.getByRole('button',{name:'View Business Insights'}).click();
- await expect(page.getByRole('heading',{name:'Business Insights & Strategic Recommendations',exact:true})).toBeVisible();
+ await watch.getByRole('button',{name:'Explore Sales & Products'}).click();
+ await expect(page.getByRole('heading',{name:'Sales & Products',exact:true})).toBeVisible();
+ await expect(page.locator('.bi-heading p')).toHaveCount(0);
  await page.getByRole('button',{name:'Data Model & Details'}).click();
  await expect(page.getByRole('heading',{name:'Measure & KPI Dictionary'})).toBeVisible();
  await expect(page.locator('.bi-dictionary tbody tr')).toHaveCount(23);
