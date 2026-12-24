@@ -71,5 +71,12 @@ test('requested chart scales, quarterly trend and map controls adapt to filters'
   const category=page.locator('section').filter({has:page.getByRole('heading',{name:'Category Performance Breakdown'})});
   await expect(category).toContainText('Axis starts at $20M');
   await expect(category.locator('.recharts-label-list text')).toHaveCount(8);
+  await expect(category.locator('.recharts-xAxis .recharts-cartesian-axis-tick').first()).toContainText('$20.0M');
+  const markets=page.locator('section').filter({has:page.getByRole('heading',{name:'Geographic Sales · Top Markets'})});
+  await expect(markets.locator('.recharts-xAxis .recharts-cartesian-axis-tick').first()).toContainText('$20.0M');
+  await expect(page.locator('.bi-series-key')).toContainText('Beverages');
+  await page.getByLabel('Year',{exact:true}).selectOption('2023');
+  const quarterly=page.locator('section').filter({has:page.getByRole('heading',{name:'Revenue Trend by Category'})});
+  for(const quarter of ['2023 Q1','2023 Q2','2023 Q3','2023 Q4']) await expect(quarterly.locator('.recharts-xAxis')).toContainText(quarter);
   await expect(page.getByText('Product Insights')).toHaveCount(0);
 });
