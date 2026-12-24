@@ -3,6 +3,7 @@ import gzip
 import json
 import sqlite3
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +41,21 @@ with sqlite3.connect(ROOT / 'database/northwind.db') as db:
     cohorts=db.execute('SELECT COUNT(DISTINCT first_year) FROM (SELECT MIN(substr(order_date,1,4)) first_year FROM FactOrders GROUP BY customer_id)').fetchone()[0]
     assert cohorts == 6
     assert sum(o[3] > o[2] for o in data['orders']) == late
+    delay_buckets=[0,0,0]
+    for o in data['orders']:
+        if o[3] and o[2] and o[3]>o[2]:
+            days=(date.fromisoformat(o[3])-date.fromisoformat(o[2])).days
+            delay_buckets[0 if days<=2 else 1 if days<=5 else 2]+=1
+    source_buckets=db.execute('''SELECT
+        SUM(CASE WHEN julianday(shipped_date)-julianday(required_date) BETWEEN 1 AND 2 THEN 1 ELSE 0 END),
+        SUM(CASE WHEN julianday(shipped_date)-julianday(required_date) BETWEEN 3 AND 5 THEN 1 ELSE 0 END),
+        SUM(CASE WHEN julianday(shipped_date)-julianday(required_date)>5 THEN 1 ELSE 0 END)
+        FROM FactOrders WHERE shipped_date>required_date''').fetchone()
+    assert delay_buckets == list(source_buckets) == [3811,502,0]
+    order_ids={o[0] for o in data['orders']}
+    snapshot_orphans=sum(f[6] for f in data['facts'] if f[0] not in order_ids)
+    db_orphans=db.execute('SELECT COUNT(*) FROM FactSales s LEFT JOIN FactOrders o ON s.order_id=o.order_id WHERE o.order_id IS NULL').fetchone()[0]
+    assert snapshot_orphans == db_orphans == 0
     assert sum((o[9] == 'Late') != (o[3] > o[2]) for o in data['orders']) == mismatched
     assert mismatched == 0
     assert db.execute('SELECT COUNT(*) FROM FactOrders WHERE shipped_date < order_date OR delivered_date < shipped_date OR delivered_date IS NULL').fetchone()[0] == 0

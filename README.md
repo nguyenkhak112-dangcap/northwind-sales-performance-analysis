@@ -32,6 +32,8 @@ See [Business Insights Power BI guide](docs/business-insights-powerbi.md) for th
 
 The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately varies order counts by year, category growth, seasonality and discount profiles, calibrates carrier late-dispatch rates, and generates delivery dates with an overall 4.5-day mean transit time. It also adds modeled unit costs, so the margin chart is a simulation rather than actual profitability. Customer risk weights are intentionally varied to demonstrate the customer distribution. These are engineered assumptions, not measured performance or evidence of causation; revenue changed when the synthetic sales scenario was regenerated. Separate warehouse event timestamps are unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
 
+Fulfillment shows the distribution of days between required and shipped dates for late orders; it is a dispatch proxy, not a verified contractual SLA or delivery delay. The VIP watchlist uses Tier 1 within the selected scope, compares the latest selected year with its previous year, and flags >22% late dispatch or declining orders as illustrative review conditions. Data Quality checks cover the complete BI snapshot regardless of dashboard filters and report missing delivery dates, unmatched order-line keys, date and status checks, and lineage. Source refresh time and Power Query execution are not recorded.
+
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 
 ## Run locally
