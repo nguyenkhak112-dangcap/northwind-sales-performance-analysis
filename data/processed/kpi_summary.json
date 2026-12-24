@@ -1,10 +1,10 @@
 {
   "dataset": "Synthetic Extended Northwind Dataset",
   "seed": 20261221,
-  "total_revenue": 455298652.09,
+  "total_revenue": 434699449.84,
   "line_items": 631400,
   "orders": 16400,
   "customers": 93,
   "countries": 21,
-  "late_shipment_rate": 0.2627
+  "late_shipment_rate": 0.263
 }

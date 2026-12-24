@@ -30,11 +30,12 @@ def build():
         # Rows preserve order/category/discount filter grain without duplicating orders.
         facts = [[r['order_id'], cat_index[r['category']], round(r['discount'] * 100),
                   round(r['revenue'] * 100), round(r['gross'] * 100), r['quantity'], r['lines'],
-                  round(r['discount_amount'] * 100)]
+                  round(r['discount_amount'] * 100), round(r['cost'] * 100)]
                  for r in db.execute('''SELECT order_id, category, discount,
                     SUM(revenue) AS revenue, SUM(quantity*unit_price) AS gross,
                     SUM(quantity) AS quantity, COUNT(*) AS lines,
-                    SUM(quantity*unit_price*discount) AS discount_amount
+                    SUM(quantity*unit_price*discount) AS discount_amount,
+                    SUM(quantity*unit_cost) AS cost
                     FROM FactSales GROUP BY order_id, category, discount
                     ORDER BY order_id, category, discount''')]
         output = {'orders': orders, 'categories': categories, 'products': products, 'facts': facts}
@@ -44,13 +45,13 @@ def build():
         with gzip.open(ROOT / 'public/bi-lines.json.gz', 'wt', encoding='utf8', compresslevel=9) as f:
             f.write('[')
             first = True
-            for row in db.execute('SELECT order_id, product, quantity, unit_price, discount, revenue FROM FactSales ORDER BY rowid'):
+            for row in db.execute('SELECT order_id, product, quantity, unit_price, discount, revenue, unit_cost FROM FactSales ORDER BY rowid'):
                 if not first:
                     f.write(',')
                 first = False
                 json.dump([row['order_id'], product_index[row['product']], row['quantity'],
                            round(row['unit_price'] * 100), round(row['discount'] * 100),
-                           round(row['revenue'] * 100)], f, separators=(',', ':'))
+                           round(row['revenue'] * 100), round(row['unit_cost'] * 100)], f, separators=(',', ':'))
             f.write(']')
         print(f'Built {len(orders):,} orders and {len(facts):,} filterable aggregates.')
 

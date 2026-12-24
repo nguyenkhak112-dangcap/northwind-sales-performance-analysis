@@ -7,7 +7,7 @@ test.beforeEach(async ({page}) => {
 });
 
 test('five pages show reconciled data and dispatch limitations', async ({page}) => {
-  await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$455.3M');
+  await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$434.7M');
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
   await expect(page.locator('.bi-kpi').filter({hasText:'Late Dispatch Rate'})).toContainText('26.3%');
   await page.getByRole('button',{name:'Sales & Products'}).click();
@@ -16,15 +16,32 @@ test('five pages show reconciled data and dispatch limitations', async ({page}) 
   await expect(page.locator('.bi-kpi').filter({hasText:'Transit Time'})).toContainText('4.5 days');
   await expect(page.getByRole('heading',{name:'Order Processing Breakdown'})).toBeVisible();
   await expect(page.getByText('Delivery dates are simulated.',{exact:false})).toBeVisible();
+  const processing=page.locator('section').filter({has:page.getByRole('heading',{name:'Order Processing Breakdown'})});
+  await expect(processing.locator('.recharts-area-area')).toHaveCount(1);
   const countryChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Late Dispatch by Country'})});
   const countryTicks=countryChart.locator('.recharts-yAxis .recharts-cartesian-axis-tick');
   await expect(countryTicks).toHaveCount(3);
-  await expect(countryTicks.nth(0)).toContainText('0.0%');
+  await expect(countryTicks.nth(0)).toContainText('20.0%');
   await expect(countryTicks.nth(1)).toContainText('22.5%');
   await expect(countryTicks.nth(2)).toContainText('25.0%');
   await page.getByRole('button',{name:'Customer Insights'}).click();
-  await page.getByRole('button',{name:'Cohort',exact:true}).click();
-  await expect(page.getByText('First order', {exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Customer Cohort & Order Frequency'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Late Shipments Impact by Customer Count'})).toBeVisible();
+  const impact=page.locator('section').filter({has:page.getByRole('heading',{name:'Late Shipments Impact by Customer Count'})});
+  const bins=impact.locator('.recharts-label-list text');
+  await expect(bins).toHaveCount(6);
+  expect((await bins.allTextContents()).reduce((sum,n)=>sum+Number(n),0)).toBe(93);
+  const activity=page.locator('section').filter({has:page.getByRole('heading',{name:'Customer Cohort & Order Frequency'})});
+  await expect(activity.locator('.recharts-line')).toHaveCount(7);
+  const segmentation=page.locator('section').filter({has:page.getByRole('heading',{name:'Customer Value Segmentation'})});
+  await expect(segmentation.locator('.recharts-pie-label-text')).toHaveCount(3);
+  await expect(segmentation.locator('.recharts-pie-label-text').first()).toContainText('%');
+  const customers=page.locator('section').filter({has:page.getByRole('heading',{name:'Top Customers by Revenue & Dispatch Risk'})});
+  await expect(customers.locator('tbody tr')).toHaveCount(6);
+  const first=await customers.locator('tbody tr').first().innerText();
+  await customers.getByRole('button',{name:'Next'}).click();
+  await expect(customers).toContainText('Showing 7–12');
+  expect(await customers.locator('tbody tr').first().innerText()).not.toBe(first);
   await page.getByRole('button',{name:'Data Model & Details'}).click();
   await expect(page.getByText('0 selected orders', {exact:false})).toBeVisible();
 });
@@ -34,7 +51,7 @@ test('combined filters reconcile to independent SQLite totals and reset', async 
   await page.getByLabel('Country',{exact:true}).selectOption('USA');
   await page.getByLabel('Category',{exact:true}).selectOption('Beverages');
   await page.getByLabel('Carrier',{exact:true}).selectOption('United Package');
-  await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$91.7K');
+  await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$116.9K');
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('20');
   await page.getByRole('button',{name:'Data Model & Details'}).click();
   await expect(page.locator('.bi-kpi').filter({hasText:'Fact Table Rows'})).toContainText('150');
@@ -79,8 +96,12 @@ test('requested chart scales, quarterly trend and map controls adapt to filters'
   await page.getByLabel('Country',{exact:true}).selectOption('USA');
   await expect(trend).toContainText('Revenue axis starts at $0');
   await page.getByRole('button',{name:'Sales & Products'}).click();
-  await expect(page.getByRole('heading',{name:'Margin',exact:true})).toBeVisible();
-  await expect(page.getByText('Actual product costs are not present', {exact:false})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Margin by Category'})).toBeVisible();
+  await expect(page.getByText('Costs are synthetic.', {exact:false})).toBeVisible();
+  const discountChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Discount vs Sales Volume'})});
+  expect(await discountChart.locator('.recharts-scatter-symbol').count()).toBeGreaterThan(10);
+  const marginChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Margin by Category'})});
+  await expect(marginChart.locator('.recharts-bar-rectangle')).toHaveCount(8);
   await expect(page.getByText('Order quarter')).toBeVisible();
   await expect(page.getByLabel('Map zoom')).toHaveText('170%');
   await page.getByRole('button',{name:'Reset filters'}).click();

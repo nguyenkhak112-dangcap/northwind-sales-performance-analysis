@@ -5,11 +5,11 @@ An end-to-end BI portfolio project by **Dac Kha Nguyen**. It uses a reproducible
 ## Verified results
 |Metric|Calculated|
 |---|---:|
-|Stored line revenue|$455.3M|
+|Stored line revenue|$434.7M|
 |Order lines|631,400|
 |Orders|16,400|
 |Customers / countries / carriers|93 / 21 / 3|
-|Late dispatch rate, date-derived|26.3% (4,309 orders)|
+|Late dispatch rate, date-derived|26.3% (4,313 orders)|
 |Synthetic transit time|4.5 days on average|
 
 The design mockup and resume figures are not authoritative. Run the pipeline and validations for exact synthetic values.
@@ -28,7 +28,7 @@ flowchart LR
 ## Dashboard
 The website has five views: Executive Summary, Sales & Products, Fulfillment & Logistics, Customer Insights, and Data Model & Details. Shared filters cover year, country, category, carrier, discount and dispatch status. Charts and the map support filtering or drill-through; the details view searches, paginates and exports filtered order lines. The choropleth uses Natural Earth country boundaries.
 
-The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately calibrates Federal Shipping and Speedy Express to approximately 30% and 19% late dispatch; it also generates delivered dates with an overall 4.5-day mean transit time. These are engineered simulation assumptions, not measured performance or evidence of causation. Some previously generated dispatch dates were adjusted to meet those targets, and status flags now agree with the dates. There are no actual product costs or separate warehouse milestones, so profit and warehouse prep time remain unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
+The synthetic SQLite database contains 631,400 lines across 16,400 orders. At the user's request, the scenario deliberately varies category growth, seasonality and discount profiles, calibrates carrier late-dispatch rates, and generates delivery dates with an overall 4.5-day mean transit time. It also adds modeled unit costs, so the margin chart is a simulation rather than actual profitability. Customer risk weights are intentionally varied to demonstrate the customer distribution. These are engineered assumptions, not measured performance or evidence of causation; revenue changed when the synthetic sales scenario was regenerated. Separate warehouse event timestamps are unavailable. Revenue tiers rank customers by selected revenue, and year-over-year retention requires a year selection. The detail file is loaded only when that page is opened.
 
 Live URL: https://northwind-sales-performance-analysi.vercel.app/
 
@@ -57,7 +57,7 @@ Open `http://localhost:3000`. Use `npm run generate:data` and `npm run validate:
 - `docs/`: method, model, validation, Power BI setup, findings, and interview guide
 
 ## KPI definitions
-Revenue is `Quantity × UnitPrice × (1 − Discount)`. Orders are distinct order IDs. Average order value is revenue/orders. Late dispatch is shipped date later than required date, among shipped orders only. It does not measure final customer delivery.
+Revenue is `Quantity × UnitPrice × (1 − Discount)`. Modeled product margin is `(revenue − quantity × simulated unit cost) / revenue`. Orders are distinct order IDs. Average order value is revenue/orders. Late dispatch is shipped date later than required date, among shipped orders only. It does not measure final customer delivery.
 
 ## Source and license
 The public Microsoft Northwind sample schema is the structural inspiration: https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs. This repository distributes generated data rather than an upstream extract. Review the upstream license before reusing any source assets.

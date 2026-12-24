@@ -6,11 +6,11 @@ Run `python tests/validate_data.py` and `python tests/validate_bi_data.py` after
 |---|---:|
 | Order lines | 631,400 |
 | Orders | 16,400 |
-| Stored line revenue | $455,298,652.09 |
+| Stored line revenue | $434,699,449.84 |
 | Customers / countries / carriers | 93 / 21 / 3 |
-| Late dispatch | 4,309 orders (26.3%) |
+| Late dispatch | 4,313 orders (26.3%) |
 | Federal Shipping late dispatch | 1,622 / 5,408 (30.0%) |
 | Speedy Express late dispatch | 1,047 / 5,511 (19.0%) |
 | Mean simulated transit | 4.5 days |
 
-The carrier rates and delivery durations were deliberately engineered as synthetic scenario assumptions. They are not evidence of real-world performance.
+The category trends, discount distribution, unit costs, customer risk variation, carrier rates and delivery durations were deliberately engineered as synthetic scenario assumptions. They are not evidence of real-world performance.

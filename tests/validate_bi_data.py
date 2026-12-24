@@ -19,8 +19,15 @@ with sqlite3.connect(ROOT / 'database/northwind.db') as db:
     assert sum(line[5] for line in lines) == revenue == sum(f[3] for f in data['facts'])
     assert len(data['orders']) == orders
     assert orders == 16400
-    original_count,original_revenue=db.execute('SELECT COUNT(DISTINCT order_id), ROUND(SUM(revenue)*100) FROM FactSales WHERE order_id <= 26000').fetchone()
-    assert original_count == 16000 and original_revenue == 44413125052
+    original_count=db.execute('SELECT COUNT(DISTINCT order_id) FROM FactSales WHERE order_id <= 26000').fetchone()[0]
+    assert original_count == 16000
+    cost=db.execute('SELECT ROUND(SUM(quantity*unit_cost)*100) FROM FactSales').fetchone()[0]
+    assert sum(f[8] for f in data['facts']) == cost == sum(line[2]*line[6] for line in lines)
+    assert db.execute('SELECT COUNT(*) FROM FactSales WHERE unit_cost < 0 OR unit_cost IS NULL').fetchone()[0] == 0
+    assert db.execute('SELECT MIN(category_discount),MAX(category_discount) FROM (SELECT AVG(discount) category_discount FROM FactSales GROUP BY category)').fetchone()[0] < .05
+    assert db.execute('SELECT MAX(category_discount) FROM (SELECT AVG(discount) category_discount FROM FactSales GROUP BY category)').fetchone()[0] > .20
+    cohorts=db.execute('SELECT COUNT(DISTINCT first_year) FROM (SELECT MIN(substr(order_date,1,4)) first_year FROM FactOrders GROUP BY customer_id)').fetchone()[0]
+    assert cohorts == 6
     assert sum(o[3] > o[2] for o in data['orders']) == late
     assert sum((o[9] == 'Late') != (o[3] > o[2]) for o in data['orders']) == mismatched
     assert mismatched == 0
