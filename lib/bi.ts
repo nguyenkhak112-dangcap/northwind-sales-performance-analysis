@@ -2,8 +2,9 @@ export type OrderRow = [number,string,string,string,string,string,string,string,
 export type FactRow = [number,number,number,number,number,number,number,number,number];
 export type LineRow = [number,number,number,number,number,number,number];
 export type RawBI = {orders:OrderRow[]; categories:string[]; products:[string,string][]; facts:FactRow[]};
-export type Filters = {year:string; country:string; category:string; carrier:string; discount:string; status:string; segment:string; customer:string};
-export const defaultFilters:Filters={year:'All',country:'All',category:'All',carrier:'All',discount:'All',status:'All',segment:'All',customer:''};
+export type Filters = {year:string; country:string; category:string; carrier:string; discount:string; status:string; segment:string; customer:string; riskTier:string; marketGroup:string};
+export const defaultFilters:Filters={year:'All',country:'All',category:'All',carrier:'All',discount:'All',status:'All',segment:'All',customer:'',riskTier:'All',marketGroup:'All'};
+export const coreMarkets=['USA','Germany','France'];
 export type SelectedOrder={order:OrderRow; revenue:number;gross:number;discount:number;cost:number;units:number;lines:number;late:boolean};
 type Group={name:string;revenue:number;gross:number;discount:number;cost:number;units:number;lines:number;days:number;ids:Set<number>;lateIds:Set<number>;customerIds:Set<string>};
 const makeGroup=(name:string):Group=>({name,revenue:0,gross:0,discount:0,cost:0,units:0,lines:0,days:0,ids:new Set(),lateIds:new Set(),customerIds:new Set()});
@@ -19,6 +20,7 @@ function selectOrders(raw:RawBI,filters:Filters,year=filters.year){
  const eligible=new Map<number,OrderRow>();
  for(const o of raw.orders){const late=!!o[2]&&!!o[3]&&o[3]>o[2];
   if((year==='All'||o[1].slice(0,4)===year)&&(filters.country==='All'||o[6]===filters.country)&&
+     (filters.marketGroup==='All'||(filters.marketGroup==='Core markets'?coreMarkets.includes(o[6]):!coreMarkets.includes(o[6])))&&
      (filters.carrier==='All'||o[7]===filters.carrier)&&(!filters.customer||o[4]===filters.customer)&&
      (filters.status==='All'||(filters.status==='Late'?late:!late)))eligible.set(o[0],o);
  }
@@ -36,6 +38,9 @@ export function calculate(raw:RawBI,filters:Filters){
  const customerRank=[...customerTotals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
  const customerTier=new Map(customerRank.map(([id],i)=>[id,`Tier ${Math.min(3,Math.floor(i*3/customerRank.length)+1)}`]));
  if(filters.segment!=='All')selected=new Map([...selected].filter(([,v])=>customerTier.get(v.order[4])===filters.segment));
+ const riskCounts=new Map<string,{total:number;late:number}>();for(const v of selected.values()){const r=riskCounts.get(v.order[4])||{total:0,late:0};r.total++;if(v.late)r.late++;riskCounts.set(v.order[4],r)}
+ const riskCustomers=new Set([...riskCounts].filter(([,r])=>filters.riskTier==='All'||(filters.riskTier==='Higher (>22%)'?r.late/r.total>.22:r.late/r.total<=.22)).map(([id])=>id));
+ if(filters.riskTier!=='All')selected=new Map([...selected].filter(([,v])=>riskCustomers.has(v.order[4])));
  if(filters.customer)selected=new Map([...selected].filter(([,v])=>v.order[4]===filters.customer));
  const categories=new Map<string,Group>(),countries=new Map<string,Group>(),years=new Map<string,Group>(),months=new Map<string,Group>(),carriers=new Map<string,Group>(),customers=new Map<string,Group>();
  const categoryYearly=new Map<string,Record<string,string|number>>();
@@ -70,7 +75,7 @@ export function calculate(raw:RawBI,filters:Filters){
  let retention:number|null=null;
  if(filters.year!=='All'&&Number(filters.year)>Math.min(...raw.orders.map(o=>Number(o[1].slice(0,4))))){
   const previous=selectOrders(raw,{...filters,segment:'All'},String(Number(filters.year)-1));
-  const priorCustomers=new Set([...previous.values()].map(v=>v.order[4]).filter(id=>filters.segment==='All'||customerTier.get(id)===filters.segment)),currentCustomers=new Set(customerData.map(c=>c.name));
+  const priorCustomers=new Set([...previous.values()].map(v=>v.order[4]).filter(id=>(filters.segment==='All'||customerTier.get(id)===filters.segment)&&(filters.riskTier==='All'||riskCustomers.has(id)))),currentCustomers=new Set(customerData.map(c=>c.name));
   if(priorCustomers.size)retention=[...priorCustomers].filter(id=>currentCustomers.has(id)).length/priorCustomers.size;
  }
  return {selected,revenue,gross,discount,cost,units:total.reduce((s,x)=>s+x.units,0),lineCount:total.reduce((s,x)=>s+x.lines,0),orderCount:total.length,late,lateRate:total.length?late/total.length:0,statusMismatch:total.filter(x=>(x.order[9]==='Late')!==x.late).length,avgDays:total.length?total.reduce((s,x)=>s+x.order[8],0)/total.length:0,avgTransit,avgDispatchForDelivered,deliveredCount:delivered.length,category:values(categories).sort((a,b)=>b.revenue-a.revenue),country:values(countries).sort((a,b)=>b.revenue-a.revenue),year:values(years).sort((a,b)=>a.name.localeCompare(b.name)),month:values(months).sort((a,b)=>a.name.localeCompare(b.name)),carrier:values(carriers).sort((a,b)=>a.name.localeCompare(b.name)),customers:customerData,tiers,hist,frequency,cohortYears,cohorts,discountPoints:[...scatterGroups.values()].map(x=>({...x,discount:x.gross?x.discount/x.gross:0})),categoryYearly:[...categoryYearly.values()].sort((a,b)=>String(a.name).localeCompare(String(b.name))),retention};

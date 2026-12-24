@@ -6,7 +6,7 @@ test.beforeEach(async ({page}) => {
   await expect(page.getByText('Loading dashboard data…')).toHaveCount(0, {timeout:30000});
 });
 
-test('five pages show reconciled data and dispatch limitations', async ({page}) => {
+test('dashboard shows reconciled data and dispatch limitations', async ({page}) => {
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$435.7M');
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
   await expect(page.locator('.bi-kpi').filter({hasText:'Late Dispatch Rate'})).toContainText('26.3%');
@@ -21,16 +21,20 @@ test('five pages show reconciled data and dispatch limitations', async ({page}) 
   const countryChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Late Dispatch by Country'})});
   const countryTicks=countryChart.locator('.recharts-yAxis .recharts-cartesian-axis-tick');
   await expect(countryTicks).toHaveCount(3);
-  await expect(countryTicks.nth(0)).toContainText('20.0%');
-  await expect(countryTicks.nth(1)).toContainText('22.5%');
-  await expect(countryTicks.nth(2)).toContainText('25.0%');
+  await expect(countryTicks.nth(0)).toContainText('0.0%');
+  await expect(countryTicks.nth(1)).toContainText('25.0%');
+  await expect(countryTicks.nth(2)).toContainText('50.0%');
   const positions=await Promise.all([0,1,2].map(async i=>(await countryTicks.nth(i).boundingBox())!.y));
   expect(Math.abs((positions[0]-positions[1])-(positions[1]-positions[2]))).toBeLessThan(2);
-  await expect(countryChart).toContainText('Axis: 20–25%');
+  await expect(countryChart).toContainText('Axis: 0–50%');
   await expect(countryChart.locator('.recharts-label-list text')).toHaveCount(8);
-  const countryLabels=await countryChart.locator('.recharts-label-list text').allTextContents();
-  expect(countryLabels.some(x=>x.includes('↑'))).toBe(true);
-  expect(countryLabels.some(x=>x.includes('↓'))).toBe(true);
+  const carrierChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Carrier Dispatch Comparison'})});
+  await expect(carrierChart.locator('.recharts-label-list text')).toHaveCount(6);
+  await expect(carrierChart).toContainText('30.0%');
+  await expect(carrierChart).toContainText('19.0%');
+  await page.getByLabel('Dispatch',{exact:true}).selectOption('Late');
+  await expect(countryChart.locator('.recharts-label-list text').first()).toContainText('↑100.0%');
+  await page.getByRole('button',{name:'Reset filters'}).click();
   await page.getByRole('button',{name:'Customer Insights'}).click();
   await expect(page.getByRole('heading',{name:'Customer Cohort & Order Frequency'})).toBeVisible();
   await expect(page.getByRole('heading',{name:'Late Shipments Impact by Customer Count'})).toBeVisible();
@@ -55,6 +59,14 @@ test('five pages show reconciled data and dispatch limitations', async ({page}) 
   expect(await customers.locator('tbody tr').first().innerText()).not.toBe(first);
   await page.getByRole('button',{name:'Data Model & Details'}).click();
   await expect(page.getByText('0 selected orders', {exact:false})).toBeVisible();
+  const schema=page.locator('section').filter({has:page.getByRole('heading',{name:'Data Structure · SQLite Relationships'})});
+  const details=page.locator('section').filter({has:page.getByRole('heading',{name:'Detailed Order Lines'})});
+  await expect(schema).toContainText('FactOrders');
+  await expect(schema).toContainText('FactSales');
+  await expect(schema).toContainText('order_id → order_id');
+  await expect(details.locator('tbody tr')).toHaveCount(6,{timeout:30000});
+  const [schemaBox,detailsBox]=await Promise.all([schema.boundingBox(),details.boundingBox()]);
+  expect(Math.abs(schemaBox!.width-detailsBox!.width)).toBeLessThan(2);
 });
 
 test('combined filters reconcile to independent SQLite totals and reset', async ({page}) => {
@@ -82,6 +94,32 @@ test('line search and CSV export preserve detailed rows', async ({page}) => {
   const csv=await readFile(await file.path(),'utf8');
   expect(csv.split('\n')).toHaveLength(40);
   expect(csv).toContain('Order ID,Date,Customer,Country,Product');
+});
+
+test('business insight filters and report reconcile to the selected orders', async ({page})=>{
+  await page.getByRole('button',{name:'Business Insights'}).click();
+  await expect(page.getByRole('heading',{name:'Business Insights & Strategic Recommendations',exact:true})).toBeVisible();
+  await expect(page.locator('.bi-strategy-card')).toHaveCount(4);
+  await expect(page.getByRole('heading',{name:'Customer Risk Matrix'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Category Growth & Margin Matrix'})).toBeVisible();
+  await expect(page.getByText('not approved targets',{exact:false})).toBeVisible();
+  await page.getByLabel('Analysis Scope',{exact:true}).selectOption('2023');
+  await page.getByLabel('Market Group',{exact:true}).selectOption('Core markets');
+  await page.getByLabel('Risk Tier',{exact:true}).selectOption('Higher (>22%)');
+  const dispatch=page.locator('.bi-strategy-card').filter({hasText:'Dispatch risk'});
+  await expect(dispatch).toContainText('47 late of 117');
+  await expect(page.locator('.bi-strategy-card').filter({hasText:'Core market exposure'})).toContainText('100.0%');
+  const download=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Export report (CSV)'}).click();
+  const file=await download,csv=await readFile(await file.path(),'utf8');
+  expect(csv).toContain('3259881.09');
+  expect(csv).toContain('Not estimated');
+  expect(csv).toContain('Synthetic scenario');
+  await page.getByRole('button',{name:'Executive Summary'}).click();
+  await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('117');
+  await expect(page.locator('.bi-active-filter')).toContainText('riskTier');
+  await page.getByRole('button',{name:'Reset filters'}).click();
+  await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
 });
 
 test('requested chart scales, annual trend and map controls adapt to filters', async ({page}) => {
