@@ -1,14 +1,13 @@
 export type OrderRow = [number,string,string,string,string,string,string,string,number|null,string,string];
 export type FactRow = [number,number,number,number,number,number,number,number,number];
 export type LineRow = [number,number,number,number,number,number,number];
-export type DailyData = {version:number;batches:{date:string;createdAt:string;orders:OrderRow[];facts:FactRow[];lines:LineRow[];plans:{id:number;ship:string;deliver:string}[]}[]};
-export type RawBI = {orders:OrderRow[]; categories:string[]; products:[string,string][]; facts:FactRow[]; daily?:DailyData;dailySource?:'live'|'snapshot'};
+export type RawBI = {orders:OrderRow[]; categories:string[]; products:[string,string][]; facts:FactRow[]};
 export type Filters = {year:string; country:string; category:string; carrier:string; discount:string; status:string; segment:string; customer:string; riskTier:string; marketGroup:string};
 export const defaultFilters:Filters={year:'All',country:'All',category:'All',carrier:'All',discount:'All',status:'All',segment:'All',customer:'',riskTier:'All',marketGroup:'All'};
 export const coreMarkets=['USA','Germany','France'];
 export type SelectedOrder={order:OrderRow; revenue:number;gross:number;discount:number;cost:number;units:number;lines:number;late:boolean};
-type Group={name:string;revenue:number;gross:number;discount:number;cost:number;units:number;lines:number;days:number;ids:Set<number>;shippedIds:Set<number>;lateIds:Set<number>;customerIds:Set<string>};
-const makeGroup=(name:string):Group=>({name,revenue:0,gross:0,discount:0,cost:0,units:0,lines:0,days:0,ids:new Set(),shippedIds:new Set(),lateIds:new Set(),customerIds:new Set()});
+type Group={name:string;revenue:number;gross:number;discount:number;cost:number;units:number;lines:number;days:number;ids:Set<number>;shippedIds:Set<number>;lateIds:Set<number>;customerIds:Set<string>;countryIds:Set<string>};
+const makeGroup=(name:string):Group=>({name,revenue:0,gross:0,discount:0,cost:0,units:0,lines:0,days:0,ids:new Set(),shippedIds:new Set(),lateIds:new Set(),customerIds:new Set(),countryIds:new Set()});
 export const money=(n:number)=>!Number.isFinite(n)?'—':n>=1e6?'$'+(n/1e6).toFixed(1)+'M':n>=1e3?'$'+(n/1e3).toFixed(1)+'K':'$'+n.toFixed(0);
 export const pct=(n:number|null)=>n===null||!Number.isFinite(n)?'—':(Math.round(n*1000+1e-9)/10).toFixed(1)+'%';
 export const number=(n:number)=>n.toLocaleString('en-US');
@@ -50,7 +49,7 @@ export function calculate(raw:RawBI,filters:Filters){
  for(const v of selected.values()){
   const o=v.order;
   for(const [map,name] of [[countries,o[6]],[years,o[1].slice(0,4)],[months,o[1].slice(0,7)],[carriers,o[7]],[customers,o[4]]] as [Map<string,Group>,string][]){
-   const a=group(map,name);a.revenue+=v.revenue;a.gross+=v.gross;a.discount+=v.discount;a.cost+=v.cost;a.units+=v.units;a.lines+=v.lines;a.days+=o[8]??0;a.ids.add(o[0]);if(o[2]&&o[3])a.shippedIds.add(o[0]);a.customerIds.add(o[4]);if(v.late)a.lateIds.add(o[0]);
+   const a=group(map,name);a.revenue+=v.revenue;a.gross+=v.gross;a.discount+=v.discount;a.cost+=v.cost;a.units+=v.units;a.lines+=v.lines;a.days+=o[8]??0;a.ids.add(o[0]);if(o[2]&&o[3])a.shippedIds.add(o[0]);a.customerIds.add(o[4]);a.countryIds.add(o[6]);if(v.late)a.lateIds.add(o[0]);
   }
  }
  for(const [id,cat,discount,revenue,gross,units,lines,discAmount,cost] of raw.facts){
@@ -59,7 +58,7 @@ export function calculate(raw:RawBI,filters:Filters){
   const year=v.order[1].slice(0,4),key=`${name}|${year}`,scatter=scatterGroups.get(key)||{name,year,gross:0,discount:0,units:0,revenue:0};scatter.gross+=gross/100;scatter.discount+=discAmount/100;scatter.units+=units;scatter.revenue+=revenue/100;scatterGroups.set(key,scatter);
   const annual=categoryYearly.get(year)||{name:year};annual[name]=Number(annual[name]||0)+revenue/100;categoryYearly.set(year,annual);
  }
- const values=(map:Map<string,Group>)=>[...map.values()].map(x=>({...x,orders:x.ids.size,shipped:x.shippedIds.size,late:x.lateIds.size,rate:x.shippedIds.size?x.lateIds.size/x.shippedIds.size:0,avgDays:x.shippedIds.size?x.days/x.shippedIds.size:0,activeCustomers:x.customerIds.size,margin:x.revenue?(x.revenue-x.cost)/x.revenue:0}));
+ const values=(map:Map<string,Group>)=>[...map.values()].map(x=>({...x,orders:x.ids.size,shipped:x.shippedIds.size,late:x.lateIds.size,rate:x.shippedIds.size?x.lateIds.size/x.shippedIds.size:0,avgDays:x.shippedIds.size?x.days/x.shippedIds.size:0,activeCustomers:x.customerIds.size,activeCountries:x.countryIds.size,margin:x.revenue?(x.revenue-x.cost)/x.revenue:0}));
  const total=[...selected.values()],revenue=total.reduce((s,x)=>s+x.revenue,0),gross=total.reduce((s,x)=>s+x.gross,0),discount=total.reduce((s,x)=>s+x.discount,0),cost=total.reduce((s,x)=>s+x.cost,0),late=total.filter(x=>x.late).length;
  const delivered=total.filter(v=>v.order[3]&&v.order[10]&&v.order[10]>=v.order[3]);
  const avgTransit=delivered.length?delivered.reduce((s,v)=>s+(Date.parse(v.order[10])-Date.parse(v.order[3]))/86400000,0)/delivered.length:null;

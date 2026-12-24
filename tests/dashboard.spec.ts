@@ -10,7 +10,7 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Revenue'})).toContainText('$435.7M');
   await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
   await expect(page.locator('.bi-kpi').filter({hasText:'Late Dispatch Rate'})).toContainText('26.3%');
-  await page.getByRole('button',{name:'Sales & Products'}).click();
+  await page.getByRole('button',{name:'Sales & Products',exact:true}).click();
   await expect(page.getByRole('heading',{name:'Category Performance Breakdown'})).toBeVisible();
   await page.getByRole('button',{name:'Fulfillment & Logistics'}).click();
   await expect(page.locator('.bi-kpi').filter({hasText:'Transit Time'})).toContainText('4.5 days');
@@ -26,7 +26,7 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await expect(countryTicks.nth(2)).toContainText('50.0%');
   const positions=await Promise.all([0,1,2].map(async i=>(await countryTicks.nth(i).boundingBox())!.y));
   expect(Math.abs((positions[0]-positions[1])-(positions[1]-positions[2]))).toBeLessThan(2);
-  await expect(countryChart).toContainText('Values above 50% are marked');
+  await expect(countryChart).not.toContainText('Values above 50% are marked');
   await expect(countryChart.locator('.recharts-label-list text')).toHaveCount(8);
   const carrierChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Carrier Dispatch Comparison'})});
   await expect(carrierChart.locator('.recharts-label-list text')).toHaveCount(6);
@@ -35,7 +35,7 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   const breakdown=page.locator('section').filter({has:page.getByRole('heading',{name:'SLA Breach & Bottleneck Breakdown'})});
   await expect(breakdown.locator('.recharts-label-list text')).toHaveCount(3);
   expect((await breakdown.locator('.recharts-label-list text').allTextContents()).map(x=>Number(x.replace(/,/g,'')))).toEqual([3811,502,0]);
-  await expect(breakdown).toContainText('contractual SLA and delivery lateness are not available');
+  await expect(breakdown).not.toContainText('contractual SLA and delivery lateness are not available');
   await page.getByLabel('Year',{exact:true}).selectOption('2023');
   await expect(breakdown.locator('.recharts-label-list text').first()).toHaveText('374');
   expect((await breakdown.locator('.recharts-label-list text').allTextContents()).map(x=>Number(x.replace(/,/g,'')))).toEqual([374,46,0]);
@@ -46,11 +46,11 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await page.getByRole('button',{name:'Customer Insights'}).click();
   const watchlist=page.locator('section').filter({has:page.getByRole('heading',{name:'At-Risk VIP Watchlist'})});
   await expect(watchlist.locator('tbody tr')).toHaveCount(5,{timeout:30000});
-  await expect(watchlist).toContainText('2023 vs 2022');
+  await expect(watchlist).not.toContainText('2023 vs 2022');
   await expect(watchlist.locator('tbody tr').first()).toContainText('Customer 019');
   await expect(watchlist.locator('tbody tr').first()).toContainText('69.2%');
   await expect(watchlist.locator('tbody tr').first()).toContainText('-7.1%');
-  await expect(watchlist).toContainText('no contractual SLA is supplied');
+  await expect(watchlist).not.toContainText('no contractual SLA is supplied');
   await expect(page.getByRole('heading',{name:'Customer Cohort & Order Frequency'})).toBeVisible();
   await expect(page.getByRole('heading',{name:'Late Shipments Impact by Customer Count'})).toBeVisible();
   const impact=page.locator('section').filter({has:page.getByRole('heading',{name:'Late Shipments Impact by Customer Count'})});
@@ -75,7 +75,7 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   await page.getByRole('button',{name:'Data Model & Details'}).click();
   await expect(page.getByRole('heading',{name:'Data Quality & Lineage Checks'})).toBeVisible();
   const quality=page.locator('section').filter({has:page.getByRole('heading',{name:'Data Quality & Lineage Checks'})});
-  await expect(quality.getByRole('row').filter({hasText:'Missing delivered date'})).toContainText('0 / 16,400');
+  await expect(quality.getByRole('row').filter({hasText:'Shipped orders awaiting delivery'})).toContainText('0 / 16,400');
   await expect(quality.getByRole('row').filter({hasText:'Order lines without matching order'})).toContainText('0 / 631,400');
   await expect(quality.getByRole('row').filter({hasText:'Source refresh time'})).toContainText('Not recorded');
   await expect(quality).toContainText('SQLite → compressed BI snapshot → dashboard');
@@ -106,7 +106,7 @@ test('dashboard shows reconciled data and dispatch limitations', async ({page}) 
   const [schemaBox,detailsBox]=await Promise.all([schema.boundingBox(),details.boundingBox()]);
   expect(Math.abs(schemaBox!.width-detailsBox!.width)).toBeLessThan(2);
   await page.getByLabel('Country',{exact:true}).selectOption('Germany');
-  await expect(quality.getByRole('row').filter({hasText:'Missing delivered date'})).toContainText('0 / 16,400');
+  await expect(quality.getByRole('row').filter({hasText:'Shipped orders awaiting delivery'})).toContainText('0 / 16,400');
   await expect(quality.getByRole('row').filter({hasText:'Order lines without matching order'})).toContainText('0 / 631,400');
   await expect(quality).toContainText('independent of filters');
 });
@@ -139,7 +139,7 @@ test('line search and CSV export preserve detailed rows', async ({page}) => {
 });
 
 test('business insight filters and report reconcile to the selected orders', async ({page})=>{
-  await page.getByRole('button',{name:'Business Insights'}).click();
+  await page.getByRole('button',{name:'Business Insights',exact:true}).click();
   await expect(page.getByRole('heading',{name:'Business Insights & Strategic Recommendations',exact:true})).toBeVisible();
   await expect(page.locator('.bi-strategy-card')).toHaveCount(4);
   await expect(page.getByRole('heading',{name:'Customer Risk Matrix'})).toBeVisible();
@@ -166,9 +166,9 @@ test('business insight filters and report reconcile to the selected orders', asy
 
 test('requested chart scales, annual trend and map controls adapt to filters', async ({page}) => {
   const trend=page.locator('section').filter({has:page.getByRole('heading',{name:'Revenue & Order Trend'})});
-  await expect(trend).toContainText('Revenue axis starts at $0');
+  await expect(trend).not.toContainText('Revenue axis starts');
   await page.getByLabel('Year',{exact:true}).selectOption('2023');
-  await expect(trend).toContainText('Revenue axis starts at $34M');
+  await expect(trend).not.toContainText('Revenue axis starts');
   const trendTicks=trend.locator('.recharts-yAxis').first().locator('.recharts-cartesian-axis-tick');
   await expect(trendTicks).toHaveCount(3);
   await expect(trendTicks.nth(1)).toContainText('$36.0M');
@@ -187,8 +187,8 @@ test('requested chart scales, annual trend and map controls adapt to filters', a
   await map.getByRole('button',{name:'Reset view'}).click();
   await expect(map.getByLabel('Map zoom')).toHaveText('170%');
   await page.getByLabel('Country',{exact:true}).selectOption('USA');
-  await expect(trend).toContainText('Revenue axis starts at $0');
-  await page.getByRole('button',{name:'Sales & Products'}).click();
+  await expect(trend).not.toContainText('Revenue axis starts');
+  await page.getByRole('button',{name:'Sales & Products',exact:true}).click();
   await expect(page.getByRole('heading',{name:'Margin by Category'})).toBeVisible();
   await expect(page.getByText('Revenue − synthetic cost', {exact:false})).toBeVisible();
   const discountChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Discount vs Sales Volume'})});
@@ -196,11 +196,11 @@ test('requested chart scales, annual trend and map controls adapt to filters', a
   await expect(discountChart.locator('.recharts-reference-line')).toHaveCount(1);
   const marginChart=page.locator('section').filter({has:page.getByRole('heading',{name:'Margin by Category'})});
   await expect(marginChart.locator('.recharts-bar-rectangle')).toHaveCount(8);
-  await expect(page.getByText('Order year')).toBeVisible();
+  await expect(page.getByText('Order year',{exact:true})).toHaveCount(0);
   await expect(page.getByLabel('Map zoom')).toHaveText('170%');
   await page.getByRole('button',{name:'Reset filters'}).click();
   const category=page.locator('section').filter({has:page.getByRole('heading',{name:'Category Performance Breakdown'})});
-  await expect(category).toContainText('Axis starts at $20M');
+  await expect(category).not.toContainText('Axis starts at $20M');
   await expect(category.locator('.recharts-label-list text')).toHaveCount(8);
   await expect(category.locator('.recharts-xAxis .recharts-cartesian-axis-tick').first()).toContainText('$20.0M');
   const markets=page.locator('section').filter({has:page.getByRole('heading',{name:'Geographic Sales · Top Markets'})});

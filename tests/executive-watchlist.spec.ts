@@ -1,0 +1,37 @@
+import {test,expect} from '@playwright/test';
+
+test('annual KPI trends and action links follow the dashboard scope',async({page})=>{
+ await page.goto('/');
+ await expect(page.getByText('Loading dashboard data…')).toHaveCount(0,{timeout:30000});
+ await expect(page.locator('.bi-kpi').filter({hasText:'Total Orders'})).toContainText('16,400');
+ await expect(page.locator('.bi-kpi-trend')).toHaveCount(5);
+ const revenueTrend=page.getByRole('img',{name:/Total Revenue yearly trend/});
+ await expect(revenueTrend).toHaveAttribute('aria-label',/2012 to 2023/);
+ const watch=page.locator('.bi-action-watchlist');
+ await expect(watch.locator('.bi-action-row')).toHaveCount(3);
+ await expect(watch).toContainText('Federal Shipping');
+ await expect(watch).toContainText('United Package');
+ await expect(watch).toContainText('Speedy Express');
+ await expect(watch).toContainText('Beverages');
+ await expect(page.getByText('Revenue axis starts',{exact:false})).toHaveCount(0);
+ await expect(page.locator('.bi-sidebar-footer')).not.toContainText('Reproducible snapshot');
+ await page.getByLabel('Year',{exact:true}).selectOption('2019');
+ await expect(revenueTrend).toHaveAttribute('aria-label',/2012 to 2019/);
+ await page.getByLabel('Country',{exact:true}).selectOption('USA');
+ await expect(watch.locator('.bi-action-row').nth(1)).toContainText('USA');
+ await watch.getByRole('button',{name:'View Fulfillment'}).click();
+ await expect(page.getByRole('heading',{name:'Fulfillment & Logistics',exact:true})).toBeVisible();
+ await expect(page.getByLabel('Country',{exact:true})).toHaveValue('USA');
+ await expect(page.getByText('Days after required date',{exact:true})).toHaveCount(0);
+ await page.getByRole('button',{name:'Executive Summary'}).click();
+ await watch.getByRole('button',{name:'View Sales & Products'}).click();
+ await expect(page.getByRole('heading',{name:'Sales & Products',exact:true})).toBeVisible();
+ await expect(page.getByText('Order year',{exact:true})).toHaveCount(0);
+ await page.getByRole('button',{name:'Executive Summary'}).click();
+ await watch.getByRole('button',{name:'View Business Insights'}).click();
+ await expect(page.getByRole('heading',{name:'Business Insights & Strategic Recommendations',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Data Model & Details'}).click();
+ await expect(page.getByRole('heading',{name:'Measure & KPI Dictionary'})).toBeVisible();
+ await expect(page.locator('.bi-dictionary tbody tr')).toHaveCount(23);
+ await expect(page.getByText('New Simulated Orders',{exact:true})).toHaveCount(0);
+});
